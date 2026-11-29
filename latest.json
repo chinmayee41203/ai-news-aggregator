@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timezone": "America/New_York",
-  "generated_at": "2026-11-28T13:33:11+00:00",
+  "generated_at": "2026-11-29T13:33:56+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "OpenAI sues Apple, claims iPhone maker rehired ex-worker to steal its secret AI device plans",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYXJSaHQxTmpBVlJKdFNMYmxBWDAwdEl6MnJGQldJYWwyVmo2YUdHTlRoUTJMeUlrWTQtUjNISjFTWGV2c2dGTU56eE5wOUpnbjdtd2tTQWdCcVN0cW5wdWt5R256akdLaGRZdHVlV1ZpNmhrbXBfQ3BqMnU0NUFmQXRMdzAtN1dHYWlIbERudmJYaVc4RER2aUNNTFliNkQ4dGZBN3B0LU92Y29iZnFsZDh5OXIzSHpfMUh1MkducW9ORmdKYUlsVWlBZVFKRDBCWS05a1VUVzFGRi1iOURiN05xbkY3cHVSenV1d2hOakQxRVJIclBFVWxPMzc0dVhHaDNDctIBigJBVV95cUxQZGd0b2hZNWZxRm16QlQ4ZGI5bWthNXBWSlItOTR1b3ZnVW9EcENtNlRWMnpFMlZibzU3Q2hsc3VNZ2JUUjE2dWJndy11VDVfWnhCMmxFdkxXV01JdnBnV3gtU2pwYkt1NWY5d093RXh5LXRYWWYtQjg2a3FuWXdNZzYxeDRabFpnMVlZSDNyWFFhLXJOMFQ4QXVjVUxmWklvM1ZxQW1aaHU3M1VBNk9JcjB6bGNyV1VKMUdPRGRpVmlYZmN5ZU9sSnRQRmt4MTcyWGF5bWlUczBaVnk5SjlreV9nc0dNTXVqUzRfNWQxbUNPdkw0TDR3eGFpR3RER1JMTjhOdjM3TkhRZw?oc=5",
+          "title": "Elon Musk backs Demis Hassabis' idea for keeping superintelligent AI agents in line; Tesla CEO says: The",
+          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNSXBhV1ZKeUljQzVYTVVZV1VzcE53QjJNeUhUaV9pcVZQbGRvVmRkUkNXMFQtYmdaampyNXZ2ZnVJY29iT3h6clhlSWlJak5QQk5GT1pnZzRnejBSanFaRExjQjFmdWpoZHVFZE0tQmdoY3BBeWo2WWltOG9FaUdsWExjY0VHVFZqN1VpM3lBa1dQdUdTQVRBV2NmenBSZkhIZ2Y4QWllSnpzQzVzSmhxRDNtbjBDTWlJVDBGejU5OVZPOFZTVHluWjV3ekFNTjgzZnE4MXd4b3ZmZ0ljY093d2sxNzd3aUxNdjZfN3B3WDRPZHVMbFZDUERvamxEblVoLWlPNFdoUkZCQVEtSHJCaHV4ZkZyaE1wZGl5X3ZtV1I2R3lnVW1FOTZVUjBUcmVwN1hnNlZNbEJWUkZPN3JuT3AySzk1VU1kVGM5SWZJTzZRb05veVRZYXloN2FzdnFY0gHmAkFVX3lxTFB0YUhERnp5UHd2bTVVWFIyNUY2Z1ZNb0FKWVpvNnIzUEJwYXdXclZMYXN2QlVYN3lzbnhkMm51M1BwdVZzVUE3dDhLWkh3SWFTY0Z1SEhWYjd4dHdoSUpnRmZsMmNUZ0FNTnU3bzhmZElxdEtJaEFfaVZpaEhaTjBTekhLakFUZ01Ja3JJT3Y2Z0JBMGpDRWtVbU9qZ2xHZkwwd1VobkV0NU1IcVZ4VC0xRXMxa3FCN19vRGpLUFZRd1BENHZ2Yk1weGVRWXN3S05pWXdUVWZVNXNYa1pFRk91a196YV9Hb1JMX0RISU9aQ3ZBcU1Sb216QWFxRnNubWNlbC0tbW9wQzh3WUt5NUdBMExBV1lJT1lkelJYN3ZRbzV5WkRyOFd6OVBsTlZpc0V5ZWg0enRVbGJpTDhqZTljZ29wbkl4STdwQ1VfWDBfdENGY2kyaHdYdVJsZEJXVTJKbUFzYVE?oc=5",
           "outlet": "The Times of India",
-          "summary": "OpenAI has filed a lawsuit against Apple, alleging that Apple rehired a former OpenAI employee with the intention of acquiring confidential plans for an AI device. This legal action suggests a dispute over intellectual property and competitive practices in the AI technology sector.",
+          "summary": "Elon Musk has expressed support for Demis Hassabis' concept regarding methods to control superintelligent AI agents. The Tesla CEO's endorsement suggests a shared concern about managing advanced artificial intelligence.",
           "about_india": false
         },
         {
-          "title": "Palantir signs $300 million deal with Poland to bring AI to military operations",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWlRFemhVTURpUU5yT1c5ZzBBNjA0blQtSjAtUkpCV3BMOUNqWHIybWFUa3FzU0ZsNGZwZHBsODhSX3FHOGVId2ZsTXA0bTNOdkxKT1FmYnV6UzZuc05JRkMzUUxyTVBoVnBubldTMzBxZlJyRm1fSW43LVJMa0tJMW9lTDk1S1hhdktOMHF4b3ROS1kzUmJTcWtkaVV3cWYzckFidjdXLXN2aDBfYnVBSmZueTlzcWNna2YxR0V3OXdqcHh1ZTFyNlBpbmpPbzg4SEtXQmstTE0zeUVIZ1plclF4MVhBWGtiMjQxT0lWMW1DZkXSAfgBQVVfeXFMTVp3UWQ1WUJwaUh5V0RjRG1BQ01ZMDNadzNELXlQN3FqMU8yZko0UWYwNmwxODlPNXRESW42TjZ4dUR0dUNxWXRXeEY3UlR3T3Vqekd3X1ZPVmxIMV9NZkZvVGNSX1F2dC1DUDhhYzdYT01RejREZ0VmUUMwNW1WOWIxa2p2RUxhNlJGby1KVWtrZzlWVUxoM0lCSl84UTlnaTFUMFliQ0xQZUNteFdnMzdVanozaGIzVmFlUHh2c050WENaeUJYd1lqT0pKTnpuZjVxVUFaaGNCY1lLcmJTMHBCU2ZMX3FuaEIzSklqUDRodXYtN210WFE?oc=5",
+          "title": "OpenAI files counter-claims against Apple, accuses iPhone maker of stealing its technology, pressuring su",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUW02V0wzWTMzQXBORnllVGdMWTZfeU83WFpGLURPNXV0RzBNUGl5a2xBZUpqSzJvanc0TDc0dGRWTlI4cHdodS1JT1lQRi03Y0VJcGN4SHdaSERqQXVfbFJCTW5MRWxTanpNLWJrTi1YMlUwWU9HT1JZZy1TNTRUSHh3aXRjN0lqUFBNTU16aUVxeVpTUGNMNF90ZTJHZXNBaHJaODNWQ1ZNV0xhT00tMmVWcm96dFlub0xUMEt2TUJsOXRKVEZzVUtoZDNwUDE2UHNQNHMyRGJaR0dTMTNJNkM3RXBZZzZqT3NNZnJpaWhFTGhrZGpoTkpJNFFCREdlMTNaMkgtcEZfb2MyLWY0TTZPV0hLdzdTZWs1REVRRGw5UFYtUDBRMTFrZVREXzhxNEpxVHB5Tm04SGFuWk5CVmxUYnTSAcoCQVVfeXFMTkl4YXhsMDNQUGEzYzJVQmJuS2RnNnpYbGNBSWpXeXRpbk1OZmpyb3pQVk9NQVNvelI0bEtxdVpsNDZUUjZ1Um9FVmVwSDRMX1pyZmNkZEZrazZCR2N6Zkh4VDFRR2FZMGhiVVBVY3JPWGRZRHRNb3RoWThSWGFlTWlYbWxoalVmRXRaeFQtWUotaGxtQXlrb2RpczVzZUtCOTZXbDZJZDFLN3gwcFNMZEVKNjgzM1J4WllXNDk2VzU1MFNUR0NRU2xZOF9MLWJURThkdEl3SFZSOG9Ham5jT3UtdXhqRkxFTDhUbWFWMlFMNlctMktfdGFyYmd2c1Y0NnFHMEpEcnBQQUVLemtCbEU3Z09BczFnYlFsWG5JNEprUWZ3YXRrMlBSelpMWV9Xalp0ZXBMU3o1a3ZfS1ZSOW8yS3llS3Y1Qi13?oc=5",
           "outlet": "The Times of India",
-          "summary": "Palantir has secured a $300 million agreement with Poland to integrate artificial intelligence into the country's military operations. This deal signifies a significant step in enhancing military capabilities through advanced technology and highlights the growing role of AI in national defense.",
+          "summary": "OpenAI has filed counter-claims against Apple, alleging that the iPhone manufacturer has stolen its technology. OpenAI also accuses Apple of pressuring its suppliers.",
           "about_india": false
         },
         {
-          "title": "Less than a week after Jensen Huang joining back as CEO, Nvidia sends message to manufacturing partners; strict instruction says: Stop shipping server chips to these four countries",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQV1F1N0lSWVhMV1NxUG1mdUZfQklhc2oxbEhSM0FZRWdfUTZOMy1rYmRuVFZ1SjQ1bzZWVTRPdDVLcjl2Zk04ejYzYWxBZ3dPc0xUc1ZGNWRFdkhBVU1ZMFlDdG9mRjR6RzBzeWxqNE5KdXdnMkktSHJpU3d6NVJHeUoxR0dCM3JHQWdkSU4zdTFSS09Oei1QRTZiTDNfYjQzN0IxWGYtTnI4ZERzVG5ScHE0ZS10cGg2cWdzbnRnTWotQWJCd1lLd0hHelE4WU9FcEN3YlpHTWVTVGJ1eVI5bEdSUkg4em5xWkZSeXBfTWhzaUp3aWZMR0NqZEZtbTQ1V2t1Si1WS3RsbV9CSXN2SjMxdjc3ZDNpRWpjVjNxVUVsWjdkUm5vYlkwZUhDNzhqYjVMTlBrN29mNDIzUjV6S2dnVm1TZ05hSm5XdFNMc0VybjJKR3FGanJkaFFobHBmVGJaQ3lBdTNGOTBLaWotWTZQcW1Dcms?oc=5",
+          "title": "Bill Gates says open-source AI can now break the software that runs hospitals, banks and power grids; war",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOUlhpZmFXS3lIM1NJMnUwcC13YnZ1WGJ3SVlYdk5KR3V6TW1PNGJjTUx0YWZvMGg4b0NTNEhQY0xKLWlUeXhvLXg5NjV4bjNYVXZvNzJoT1hkTHFEM0F0MWtlcjdYdkNSb2tadS1LdVo3M25TVmU4dndBRU14RjZDZWVGWVA4MGdsMXVvSEVQVTlBYkVUUkhqS0hNSzJPMWdqdU9nMndMZmJ2ckxiczZkMHhTQmVTZjMxRUtFTUliVm9hY3dlVFh0NGlaOU5sZ3dCZkxBYUhDajhtOHREQVhsSzMyOGlyTGpwTTQ0Q0h5bTFqTFd5WGNsTjQ3VnNyZlNQaGdlZHBpeTZadkc4THdjMGZlanZlaGxhbnkycDVTbldsclVrQ0kyLS01Y0RpdWU3cll0V2NhNmZ4bmNNTDVNSG1GdEhQaHVqZWxUaEhtTWTSAdYCQVVfeXFMTWJENkVITmFYR09WQzZBTmVUOUpsUHNhaU5paEZ4ZVVtb3BkMi1UN3ZSRjRUOHlUTm55WU1ObUNESWQyTXFTRGFXdGRUdGJ2cDhmRWVlZTRaLWVKT01Gc1ZGNFpUTnJDRjlLUkFuSExnTVZXQks0WElMU2VnOFdWNzVRNzJPUHIyYXYzUXpoUXFkdXV4RW9UVS1PbTBuZEJzR3QySldvWXN4czFzbHQ2eVQ5WnZrX2pjVlFHSmRTRVEwV0F5Y2s0MmVRYzRza3dERGsyZ3dhdGNFOTBXY1dWcThpTXhMM0Nnal9JZjBJdGlKMGdUckFRVjZtQWs3Z0dMSFZLUHFWR3RWcnRBNFFydG1YNzFmSUM2UzNmTmZ4NEFKRlZHQ0FPeWwtY3pTMTM5LUlLZFVpblI3ZkxVeXU2LVZMQkFzdS14RkhreDR3X1Fwa0R3VkdB?oc=5",
           "outlet": "The Times of India",
-          "summary": "Less than a week after Jensen Huang's return as CEO, Nvidia has instructed its manufacturing partners to cease shipping server chips to four specific countries. This directive indicates a significant shift in Nvidia's distribution strategy or compliance policies under its renewed leadership.",
+          "summary": "Bill Gates has stated that open-source AI now possesses the capability to compromise the software systems that operate essential services such as hospitals, banks, and power grids. This raises concerns about the security of critical infrastructure.",
           "about_india": false
         },
         {
-          "title": "Instagram Is Coming To Your Television, You Can Now Watch Reels With Family And Friends",
-          "url": "https://www.timesnownews.com/technology-science/instagram-is-coming-to-your-television-you-can-now-watch-reels-with-family-and-friends-article-156576183",
+          "title": "Clicked On Instagram Ad, Phone Got Hacked! Faridabad Man Loses Rs 1.22 Lakh",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRTl1ZXYxcnlvbUpzdkxaZW1kZmNpRmdZQzBFUzQzRHd5Ui1zNkJrSlpheGhBeXJ4QXBOVDBqcHpET3RUMVNFakVqTE5od29oUXdVV1pnX3dFaDl0TGFSWUsxUFd2bGh5VUs0cXdxOVhCYWdvWmdGb1RVbTVwZHVLX3JRV3ZTNFdIQVpuMFpUZXh2SzJZSzM0UWNMelJMQ21UZDdESkw3TGN0Y0RkTUVxeTdHVjlMYkVsZ29FaEYxOWQyaGdlaGFwN1dHbC1fc0twOTFLStIB1AFBVV95cUxPRTl1ZXYxcnlvbUpzdkxaZW1kZmNpRmdZQzBFUzQzRHd5Ui1zNkJrSlpheGhBeXJ4QXBOVDBqcHpET3RUMVNFakVqTE5od29oUXdVV1pnX3dFaDl0TGFSWUsxUFd2bGh5VUs0cXdxOVhCYWdvWmdGb1RVbTVwZHVLX3JRV3ZTNFdIQVpuMFpUZXh2SzJZSzM0UWNMelJMQ21UZDdESkw3TGN0Y0RkTUVxeTdHVjlMYkVsZ29FaEYxOWQyaGdlaGFwN1dHbC1fc0twOTFLSg?oc=5",
           "outlet": "Times Now",
-          "summary": "Instagram is now available on televisions in India, allowing users to view Reels, Stories, and content from creators on larger screens. This expansion provides a new way for people to experience Instagram content with others in a living room setting.",
+          "summary": "A man from Faridabad reportedly lost Rs 1.22 lakh after his phone was hacked following a click on an Instagram advertisement. This incident highlights the risks associated with online advertisements and potential cybersecurity vulnerabilities.",
           "about_india": true
         },
         {
-          "title": "Motorola Signature 27 India Launch Date Confirmed: Check Expected Price, Specifications",
-          "url": "https://www.timesnownews.com/technology-science/motorola-signature-27-india-launch-date-confirmed-check-expected-price-specifications-article-156576787",
-          "outlet": "Times Now",
-          "summary": "The Motorola Signature 27 is set to launch in India on December 9, 2026. This upcoming device is expected to feature a Snapdragon processor, a 200MP periscope camera, and a 7,000mAh battery, indicating a focus on high-end specifications.",
+          "title": "Invest UP officials trained in AI use for govt functioning",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaTlvd3J5Z3J1UlN3ZDBsNWh4R1MyTVhyNFI0WUJDeS1QUGVoZG05SVhlY0dVSUxpdlktNmNwdGwySTZHY0Zad3lDN2VPcktSbHhYVVFJVHNTbkNDQ2ZoY3hLb0JFZ0k0SjM4N2QtblcwQUF0QnJEejRnWm9hYVFKeVpqTjZzMlhpdnFReWRZR0lCQ0pkdWtHelFEdTAwd01id1V6UVJTdW53cWcwWEJyVlNTZzNEaFB1WGRnbl9OaWtCM2hEMDNCMFNMcmJQQdIB0wFBVV95cUxOMkF2UC1La2x6Q2tUUzQycDN4OEU5ZUVfX0RMRFVVdzNUajZ3amhVMlA1eGxKeGhDa0RtUFFrZzZlNk9nUG9iYXlYdGViaUphVlk0WUotbU1sdnFJczY3QzFGZ3VsSmtYN2FkMFowMFdTcnZ1aG40dHBVRVNCU2p6clJoeXhNbHJKN1NPUm51WGh1NFdCdkc2N04zRWptYnA5dnNaX2M1NlpFck9fRHk4RDRwTWpnUTNCSGY5eW1qQWZGbEFHNFA4eWQ0UXdLNjRybnJj?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Officials from Invest UP have received training on how to use artificial intelligence in government operations. This initiative aims to integrate AI into the functioning of government services.",
           "about_india": true
         }
       ]
@@ -49,39 +49,39 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRWd1ck1RS1Z5ZlpxampfYmdSRlk3VnJTYklVQlBSUzVCaUVycFF3WXBpd1J1M2wtbDVQcWFyNXZwTl9hSHdrUFE3RWltdEoyQ0M4dUxjb1NFT2lGRkRvak40U3FoYUFCUk5IYmlJY0tfNHdieFpYVnNwUHhLcGFGekdsNUtUVkJHMXdsYXBmaWt2U3ZYc1JoVXlHaGlORE9mdkdvelNfOHcyVldJb3VEdU1HeGtJTmJtSXZkOEE0aXA0Snd6a1FsVHgtakFHc2w3dEREbzFqOWVOYkdBTlhuYWdRbnBxeWt0LTc0?oc=5",
-          "outlet": "CNN",
-          "summary": "Federal regulators have closed a $6 billion lender in Indiana, marking the largest bank failure in over two years. This event indicates a significant development in the financial sector.",
-          "about_india": false
-        },
-        {
-          "title": "Adani Group Seeks Government Nod To Invest In India's Airline Sector",
-          "url": "https://www.timesnownews.com/business-economy/companies/adani-group-seeks-government-nod-to-invest-in-indias-airline-sector-article-156578865",
-          "outlet": "Times Now",
-          "summary": "The Adani Group is seeking government approval to invest in India's airline sector. This move is driven by an increase in air travel demand and the need for more flights.",
-          "about_india": true
-        },
-        {
-          "title": "OpenAI Accuses Apple Of Pressuring Suppliers And Restricting Employee Mobility",
-          "url": "https://www.timesnownews.com/business-economy/companies/openai-accuses-apple-of-pressuring-suppliers-and-restricting-employee-mobility-article-156579241",
-          "outlet": "Times Now",
-          "summary": "OpenAI has accused Apple of pressuring its suppliers, limiting employee movement, and misusing trade secrets. These accusations are part of an escalating legal dispute between the two companies regarding hardware ambitions.",
-          "about_india": false
-        },
-        {
-          "title": "Festive & wedding season demand may push India's retail inflation higher, warns govt",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/festive-and-wedding-season-demand-may-push-indias-retail-inflation-higher-warns-finance-ministry/articleshow/136243149.cms",
+          "title": "India has world's most vibrant capital market after US, says Jefferies report",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/india-has-worlds-most-vibrant-capital-market-after-us-says-jefferies-report/articleshow/136262065.cms",
           "outlet": "The Times of India",
-          "summary": "India's retail inflation is expected to rise in the coming months due to increased demand during the festive and wedding seasons. The government is concerned about the prices of food and non-food items, as well as potential impacts from geopolitical tensions and oil price fluctuations. Despite these risks, the economy is supported by strong domestic demand and improvements in manufacturing.",
+          "summary": "India's capital market is now considered the second most vibrant globally, trailing only the United States. This strength is attributed to a protected capital account that shields local exchanges from foreign investment fluctuations. The report indicates that India's equity market is robust, featuring diverse portfolios and a strong presence of mid-cap companies.",
           "about_india": true
         },
         {
-          "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-          "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+          "title": "Stock market outlook: RBI policy, GDP data & oil to drive Dalal Street this week",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-rbi-policy-gdp-data-crude-oil-prices-to-drive-dalal-street-this-week/articleshow/136264103.cms",
+          "outlet": "The Times of India",
+          "summary": "This week, the Indian stock market will be influenced by foreign investor activity and crude oil prices. Investors are also anticipating the Reserve Bank of India's Monetary Policy Committee meeting from December 2 to 4. Key economic data, including GDP and industrial production figures, are also expected to impact market trends.",
+          "about_india": true
+        },
+        {
+          "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+          "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
           "outlet": "The New York Times",
-          "summary": "The artificial intelligence industry is driving a significant increase in demand for office space in Manhattan, potentially making it the strongest year for the market since 2000. As available space becomes scarce, AI companies are finding innovative ways to secure real estate.",
+          "summary": "Despite budget constraints, consumers spent significantly on technology during Black Friday, leading to a 5.8 percent increase in sales. This growth was observed in both online and physical retail environments.",
           "about_india": false
+        },
+        {
+          "title": "State Power Utilities May Hit Dalal Street Soon As IPO Plans Gather Pace",
+          "url": "https://www.timesnownews.com/business-economy/markets/state-power-utilities-may-hit-dalal-street-soon-as-ipo-plans-gather-pace-article-156582572",
+          "outlet": "Times Now",
+          "summary": "The central government is encouraging state power utilities to improve their operational efficiency, with a focus on implementing prepaid smart metering. This initiative could lead to these utilities entering the stock market through initial public offerings.",
+          "about_india": true
+        },
+        {
+          "title": "Daily essentials may get costlier as festive, wedding demand fuels inflation: FinMin",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/finance-ministry-says-inflation-to-face-upside-risks-in-coming-month/articleshow/136257398.cms",
+          "outlet": "The Times of India",
+          "summary": "Retail inflation in India reached 6.1% in October, exceeding the Reserve Bank of India's target, primarily due to higher food prices and strong demand from festivals and weddings. While domestic economic activity remains strong, consumers may face increased costs for daily essentials, with oil prices and imported inflation posing ongoing concerns. Manufacturing growth is expected to continue due to increased orders and reduced input costs.",
+          "about_india": true
         }
       ]
     },
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Delimitation Explained: How Constituencies Are Redrawn, Who Decides And What The New Bill Says",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMlc1V2FwUnZtN0ozNUxjYVd5MTFJQkJxU0tZM0tqRFF1SGhSR29MMVBvdFQtRTJXVlhTbjZaZ2hnZDVrTVJMcDJtRXlEVTdOYjJ5VUY5Wmp1NEh2Um9oX2JzWUhnX2Q0U3ZrdkdKT3d2NnJMUXc2Q0xOV0tvRGZxWTJJd1NzRXZmaS1NU1owSTZsZVlTbVdlNzc2YkF3V0phS2V0M3JUUmJUODBkdFNheUU1bjdiSGZnS0tENExwRGJ0Qm9VRXotY3JrUGhwNUh3WFJUNW9sWkkwenU0SGfSAeMBQVVfeXFMTmlnelJqeTNkeGNFeXI4Ulh6Ri1lVHNSNHNRcGNkTEswTHhfR09KUXZma29QeWlEdlpCckVHYkY0Q3FwNW9wdG9ObUFQQmtNY1c5X1AxT3NGcDFTYU9Yb0V4QXk3bHJpM3dJNjFneWxtbFlSVzhvYnQ1QS00WThYanUtRlk5ZmdTY3hSRTA4c2pjUkladHh4aVJJSUtHS3pxeGk5SnVpdEtVSDFuZlFya3FNMWVaYjlSTVJCMzAtelMyOVN0bVBzTHUxUDlEeHQ2TlVQMDlQOHVHVm5FTEx4MFFlSFE?oc=5",
-          "outlet": "Times Now",
-          "summary": "The headline reports on the process of delimitation, which involves redrawing electoral constituencies. It also explains who is responsible for these decisions and what a new bill proposes regarding this process.",
+          "title": "Delimitation Bill, done bro? How it could remake India's political map",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS09qbXVfOFVITGlfR1ZYQ29fRnZsbDFyTjl3cjFLTENsbW1PUnQ4Q0dDVWpBQnZWX3NUT1pwelR6bTFVaDZKRjJaZ0pNYXcxTXkyUW1ST0w3emF4VTkwajQyaEFhdll2WkRKWGdmUHdJSGVOeXpNYmhncVl1V3dFY1ZMT3dSeXhuVzNxeWZFUVJfUmpLNS1wREcycHRMdXc4cEtray16ZlJvN0pWcng0NFgwQldoRGxHcGVyOVFfd3JKYWttQllBUURNMi1CMllMZ0RjOUJtVVJvLXc2XzJ4ZE5CXzUzd2NEVXN5VnZfTmxTalAtRlE?oc=5",
+          "outlet": "The Times of India",
+          "summary": "The Delimitation Bill has the potential to redraw India's political boundaries. This process could significantly alter the country's political landscape.",
           "about_india": true
         },
         {
-          "title": "Millions of Children Are Losing Food Stamps",
-          "url": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html",
-          "outlet": "The New York Times",
-          "summary": "Millions of children are losing food stamp benefits due to recent policy changes. Republicans stated these cuts were intended to combat fraud and encourage adults to enter the workforce, but the result has been a significant reduction in aid for children.",
-          "about_india": false
-        },
-        {
           "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPTW10OWRySDlzNlJkLTFFSS14cnJuM0tNZmlRU1FmQXRxazJEMzR2dUVoeVcwalhMVlVVeUg3MHlUZnNWZklNUmpFS1lTLWR0WE5rWnBpUE1kMlRQZG03M3dNeGNLekdZNEEzWUJ1c0NqRXJfbjZ1LQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXVRSzNwZlJsTWRLRTVXMEN3ZTVCNUlWOFBnS3Q1VmxaLU4zVmJMQkthVktCSWNMU2RGeUJ1MVBLeFk3ZWNDS2hndVpEY3pmOElZdHR1WDl3QmxRb3pLVnpFNXFjaDI5V0o5U29sdkx4RGRoM0h4UUVJSmhSNFZ4Q0pvX0ZZcWZGM2puTkdRMGo4dk1mNlFfLXBn?oc=5",
           "outlet": "CNN",
-          "summary": "Doctors Without Borders expressed strong disapproval after two of its workers were killed in an Israeli strike in Gaza.",
+          "summary": "Doctors Without Borders expressed strong condemnation after two of its staff members were killed in an Israeli strike in Gaza. The organization stated it was outraged by the incident.",
           "about_india": false
         },
         {
-          "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
-          "url": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
+          "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+          "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
           "outlet": "The New York Times",
-          "summary": "Some China critics in Washington are surprised by Trump's positive remarks about Xi and Huang. These critics have become more vocal, particularly concerning the competition for dominance in artificial intelligence.",
+          "summary": "A significant conflict is developing within the Republican Party regarding the future direction of the political movement initiated by former President Trump. This internal struggle follows recent election results.",
           "about_india": false
         },
         {
-          "title": "Supreme Court raps TVK government, orders lamp lit at Tamil Nadu site today",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbHdWdV9Ja1BCTndfdEhnc1I4NE9UM3h5SXBpVS14UGlSc1p3NktUd2NXekhIbEY0V0RBbHNlQkZuakhqRW5zSnl0bWNlT1h2bjFxR2oxMUg0YWw0WkVZaG5WT3h0MjZZLW1ZLWpQZ2wxQU40cmZJbU9tbjA5Q0xVcExpZjJ4R1dvVU1QUDBnYjFOZUw5VkxHLXptY1NvRS1FVFhmVUhJZGR0eThVNmxoQ1kwby1hUG9DVHhLbkt0dDZfMWwxUEc1N083YjUwcW14S3RETDFDSzUyd9IB3wFBVV95cUxPTXVEQ08xZ2tKTzhBV0UyTnBqMm5tQ1c5ckZVcVFyQndCWDQ0SkNsb3V4MkdrVElkcTFCd3hnejZoT0Y2RkxPM1IzNEFPY21hTlB5Mnd3NEN3eERMSGxXUTM2U2ZReGhKVkNnMmxLRnY2SXJ2OGVyNlhobk41VVNQZ1JSbm1qSE8wZlZuUTFhOUJEazA3S29fQkdwbmQ2OVV1YWItWm9vOFRqRmU0QndDQ2JyYVA4ZkpJVHExN0NsaW84R19Ecnc1WUxLM2FmTGx4YkNpLWVpb2tnRElLb2Jj?oc=5",
+          "title": "16 Point Slump: Trump’s Approval Takes Hit Among Voters Without College Degrees",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZExRNkF2Ui1QVnRDbXAxckNoLUFjaXlNZXN5UzBCZXNwX25aeTRBYW4yWkM3M0VPNmVOcmVFc3RERXVPdWZBcnMzaHhENmNzTEhiTlNCcDNUOWluMzBXdzUwdTZVU0oyVWQxM1hCM3dJbGl2MFVWQXBlenNJRVdJS2VwNGZGdXNiSnRmdHEtcHZwU3RiMzJ4Sml3ODdvTjhYVS1jbFpsWVVlSFRJQTQ0Z3RONHQ1d2hlVy1OdWNCR1VIREdUU1ZYZHMwR1U0UzVJbXdLY3dFRTLSAd4BQVVfeXFMTk5Ib3hGd3lEb0VhVDU3Yk9Wb1psa05ON0lLbUo0RTEzY1laT3pyZm1KZ2xsUFA1Q09qLUpjXzFwZ1RneVM0UzZVRmZTQWt0N0l1U0lJSFgwNnhETmRkQTVsVmJyNDN5X1V1ZFRqV25GSU5xVVhXSERwbXJjejNPU1FpSHY2R1RDS19RQWdMSFZmNUpGVE1pQVIwcTREb0lURGpqRmQ1M01IcWhfOGdUTkFOaElyQkY0bDdIdWJEVlF3bU5MVDZCbWw5REIzNURuQjdiR1JWM0FiMVpWM1Z3?oc=5",
+          "outlet": "Times Now",
+          "summary": "Former President Trump's approval rating has decreased by 16 points among voters who do not hold college degrees. This indicates a notable decline in support within that demographic.",
+          "about_india": false
+        },
+        {
+          "title": "Cricketer Mohammed Shami meets BJP's Nitin Nabin, minority morcha chief Basit Ali, sparks political debut",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdHJpZ0phS2dKSjV1S01SdnRNd1Z6MHJqT1dIeXBRZTNmaVFKTEdjaWl6NGpKV05ad01sQ04yTjRvblVyUXV0TE9nZXkzdHk2SW12cS1aZHE5TEdoQ3l3Z29oeWtxeWJPUWJXYnc0Z1N4aXpOWW9Ec1ZJRnNWZEZvSHp2VDJkUWd1VktGSHRuWVVSM3pUNlZRVFo2YThSQVRlanB3eWFIRFZBVGlHbjFIellsa2Ewa29NQUk2RG50RDMtT2FPVVZEQnJLWm9UMUtDdTYxMWh6X3BaZ1lXS2F0bW12MzFlMWlYYm9jWWlGZDdzYjBWUF9YQdIB_gFBVV95cUxNUkFaWVpHb1BicG9rcExpTHdpNkptWEVmWnM0VzF1aFZtNHlYeHZHdDE3WlhCaG5zYXF5Z2lIQnlkdUNEdnYtVnJsUlAxd212ZUU4VVI0VXhORFBLbW9JTjIyMW5UZGpiakduaVBtbjFDWXVFbXJvRXRsOGxCbkxySjhBV1RqUEJQMl95c1hyaVpabWxhTDlwTTVMRkdGWDZTcFdaeXQ0dW5peGRuV0ZEekgxZTRZdnAyZUpsYlpueXlIR09oTnFfRGFMTGNhU2dwSzcyaFNvTzRJZjRwY2xFSng5TnBuRFZBd0ZYWEI3aXY1NXNKQXE0dnBwTVNIZw?oc=5",
           "outlet": "The Times of India",
-          "summary": "The Supreme Court has criticized the TVK government and issued an order for a lamp to be lit at a site in Tamil Nadu today.",
+          "summary": "Cricketer Mohammed Shami met with BJP's Nitin Nabin and minority morcha chief Basit Ali. These meetings have led to speculation about his potential entry into politics.",
           "about_india": true
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "IBM halts H-1B, green card support; asks Indian staff to move to India or resign",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHc0SDN6aV9UOWRKaTQ4eU1IN3hHcUpZRko5QjA2d0RDZXNmRmJWWG1jbDM2ZVByblY4UmpLSlRNOExHOXZ4dUxyV1hyQTY3eUdObXRSU0hoSkp4VEk5bVFCSlZYSGszWGp6a0NXT0stMFNBMVRWTnJxdWdNZ002b3ZCRW9qT2liU0M5Q0pteGo2NDRlS3hEY3pnbHlqOXhHclp6TnI1Uk8?oc=5",
-          "outlet": "FlipItMoney",
-          "summary": "IBM has stopped sponsoring H-1B visas and green cards for its employees. Indian staff have been given the option to either relocate to India or leave the company.",
+          "title": "US government is proposing one sentence change in its visa form that will impact H-1B, L-1, O-1, TN, E, a",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOLVVfd0MtVkVDS09mVFZacnhpQ1Vpa1JRcktuOF9OWDJIMHBUVy1XclpoSzluRHlXc1B6V2hiUDRITkN1VE03YVp0Y0w5TDNOUXIwaTdJUWJmZVBLNndZaFhCY3ZSUWIxUjNiNUllY19HeW1LWEU5c3JsLUxZWGlIR1hkVTVpZlByZ1h6NDlXYlRDd1NnMlNQYjZqZWtlQnI1TV9yd0d2UzZhcnBpdlFQaDVWejc5bzlHSEUyQzdOU09oSkFvQUdoMEVuMWtuVS1lV3lGU1RVZWJCUEFmTFhxYkRTNHhNemxVaE51dmtTNDFjX2luem5mNTlSOEwyY1pjd2ZGV3dtUmU5dEVnRzJ6V3pKQlhsX2FVUUhBanZzX2JWU1lxNnZyelQ0XzFjSGpNNDAtQ1FzeW5NNE5NTlRkOW5GLVQ3Nng4SmJfbURUM3E1Zk92V0VVQmVxTzcweUY1Y1pNNGN5VkhCaXlrcWxOd0VYSEvSAfoCQVVfeXFMTTRnUmxPZE9XUEVuVzdYNXI0aUs3bm05VUZjWS1oclItQWZwdGh2OHZwNjZaNVZLNVk5bF9lQkl1UlBFUjJjSjdCQnd0QUhSdW1Ya2dRdXVvcFluM3NIZ2p6c1pYdVMtUFBXMXBYUTBPVnh2WFdMMGRPNWNvN2tVZXExUjBIQk5HQXJzdG1NWFM2QWZoWFdaWF8zUGhPS3lCR2RBZnY0YWg0eUYxVThOeFJ0bzdpaUdjVmsybGx5WWc2cEVzRXFnd2EwbU1RVlMyVGk5NTVTZFd3ekRfU01YeGRhYTVicHBiU1lZaXJPMmFrS1JNb2ljc1pYbnV6WlhYTG5IWmpYLTF5bVVCa25KbjZvckRQOU5Md2xFNnA3Z00zSlRfQXFJMmI5WmJtTVloVWdxRElUYl9tVGs1QXdNbmdDMHlmN05wZmw2MUN2ekxRcVdQVzJCMnFPR29Mc1FYeGt3YjhoWWpoWXpsQmhjQzlIc3h5SjcyYTZB?oc=5",
+          "outlet": "The Times of India",
+          "summary": "The US government is considering a minor alteration to its visa application form. This proposed change could affect various non-immigrant visa categories, including H-1B, L-1, O-1, TN, and E visas.",
           "about_india": false
         },
         {
-          "title": "Barnard College resumes CPT approvals for international students after US court blocks stricter work authorisation rules",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOaFBDVjNYRUVPTERTQ1VmcGZ5WkpoMDFLTXFxZE9faTdDWjlZdDZXTjEyNVJYU0poN3pWem9VaTMzLWFmTHhXRGxQcnhVUWVuX2Y4RGR3aTM3ZWZjUGxOYlVvUmJyUU5Ub21fVkdObTB4NWVJdWJwbXRSTGJvV2hEeDJNSDZFRUJPeW9hTjg5UWpzTDVOVXNFMHZaNHhjV3llLWlMbk9fOUtuVnFxVm03a25mYkdDWmsxejBCMm1BU0xFUmVKUDYzQVF2eUp4VzhPaEVUVXJ5Znp0Y0trOGVDMC1uUW9Qc2NVdGJNWTZSeVdUU3JFRml3UFdaWTRDN21ZRWduYWc2VE5PYVZJWkE?oc=5",
-          "outlet": "Moneycontrol.com",
-          "summary": "Barnard College has restarted approving CPT applications for its international students. This decision follows a US court's action to block stricter regulations regarding work authorization.",
+          "title": "US December 2026 Visa Bulletin out: What Indian green card applicants need to know",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPby02SGZRM25SamE1RjVneVdXZWtNdF81N3loTWN0T3hlM2lIOTZxU0ZRZFItbHl2MHNfODBubGVfSnI3TnNiTHVLcVRoWkk2ZkZteUNHbDJlRmNscHItUGtVTW5aWVlyMUYtVjh4UTdIRjdrVVZXazk0N1htc01qVk9sYWpoYnhPYU1vVm1tM3FxMTVGYWNlTmI4REpnb1h0ajFXN2doU2tLYjdwZGZ2MHp6S2hGWllaT1pPaENBeGpNZmhkOVNfVlZWdVY3NTRS0gHXAUFVX3lxTE92allMbGh1MnpYRm5feThGQXZJN0I1WGRfRV90bDB1MFhIU1dSb3pCUGh0blBXSEpHT19lNldsZmxUSkJfVDBKNWROR1psZGszZnZ3MDRPaUdxcXUtcm5laFVHM0ZFZWE4T2dydGsxWUt5eUNPQzQ0WVRwcmFfa2VsUWtqeTNPN3MzT3N3WVctT25sNUp0Y2xzNkpSZEFLclI4RGktd1I1YnBlZ05CcFJuMDBjYXZBUmx5TlN3T19zcmdoQzI4VVc1MzI4dzlXOVpPWWpZVHlz?oc=5",
+          "outlet": "The Financial Express",
+          "summary": "The US December 2026 Visa Bulletin has been released, providing important information for Indian applicants seeking green cards. This bulletin outlines the availability of immigrant visas and helps applicants understand their potential wait times.",
           "about_india": false
         },
         {
-          "title": "Infosys sees eightfold jump in US H-1B approvals to 2,088 in FY26 as Texas plans to lift hiring curbs: Rep",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRmFqMF9HR0tWU3huRjJZZnNxTWw3OUJrU21tekZYVzk4VXBEcEtOSHlWRG5xZlQzU05ZSmFHX0w2ekVEdGRaN2Uwci1FejhTUVE4a253SVJvRE1wdTM2dFhwSGRmSWYwMjJkbUVNa1BwUjhnMGg4dEJDaWs2aF9jeXhFc25rM2FOSHk2SmJrWXNFS0l1V2VxQ0tFOHVoV3k2ZDB6OHo3TzdQTVdqVWVJTXRrU2lIT0Z2ZjNVaXcxZ2xKbF9TNXQ0MWlTYlBzWHBCZ2hOSmFwMnVTWGNzZTJrV2tEcV96MXZETjRxTEZqVGxYSHA0S2dxd1RtZm1XTlXSAYQCQVVfeXFMTzdHSm5LM0ZSd3lFSGNMb2swZ05HN24wVUFPS29zTF9RQlpxbzdnT1FhWDk1blFoMVFFdnktblhXZnBUclpoQ3hXeklDWEZnM184RzRLV1FwOEVVckliaktqQkV6U0ZGY001a3ZfNm9tbFFmTVFfLWx6QnRLSDhYQkN1VHhidm55OXh0b2pGN0phSndoTlF2dWVEcXhLOFJMQWhnVFA5eFpSM3BXX2RTVEhSSEpQVG52cEVYS1RtcDJibjVPeHNvZ2xvVFY4SC1ISm9LeVpIb0tFYmRNMHRHb3FaREZkbV9iQXF0dmxpU1JaNUZETmxacEoxY3A2UmZSOXRPVGc?oc=5",
-          "outlet": "The Economic Times",
-          "summary": "Infosys is projected to see a significant increase in its H-1B visa approvals, reaching 2,088 in fiscal year 2026. This surge is anticipated as Texas plans to remove restrictions on hiring.",
+          "title": "US lawmakers divided over H-1B visa reforms, Indian professionals in focus",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2pkV2hYUXVNdXA0ZGFTUDNpaEFLS0NTaERNVjN3eWtxdHBSRmVibWotMy1hUGdDdGZPaU9YdFBRLXE4VUdjQnU3a2FOU1Z0YUp3RE5UUW9ZdjVvWlJMdG0yajFNczg5MU02VDduTndzanhnSWxodGNnalNlZ1FPWDhZLTlpbGlrTW5ncnVWQ3pGY01SOUljcFF4MmpNZ2p4aHNvV2I0cDVtSnZ2X1lGb2MxX0lOWVQ2NkVJQjNTLUfSAc4BQVVfeXFMTjU5UERKQ0sxeVNray1UUmh5NGdCeUN5dm5UdHhZU2RORk5sd296M09DREEteEdoc0EweU1TVHJLU3VxVEx3Z01OMkZNMFpDT0Ewa2FoUjRSX2Q0Wnd5eFN4UGcxUEpHYVBTZ0dkSXI0bkU3VGZ1bkJFZ0l0OGpFU2t1WTdYZVByVXF0TlFPQUNCLTl5cm1pTFNOTXpHYXhhaXQwcWNycWVuN3d2ZTNFZTNGaTNaMU1ETDVNeWVuQ25LX0JVYWpERDkyMWx4WUE?oc=5",
+          "outlet": "National Herald",
+          "summary": "US lawmakers are currently in disagreement regarding potential reforms to the H-1B visa program. These discussions are particularly relevant to Indian professionals who often utilize this visa category.",
           "about_india": false
         },
         {
-          "title": "Thousands of international students in Connecticut could face new work hurdles under Trump proposal",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSmtISFJpaGtzQ2ZhNzVPWkIzM1BoWEl0TkdLU2doaWFWRTZ1UEZoVm56UXFEdExtOTlBSjBtRXNuTTVENVh5YmR0bUhKcHdIbnhSNjNyOVNGdmcyOVlSSnVYOUJHdXRfM3loS25rQkc5QUZfQmdibk9OOXNPUG5qeWUwd0RJUGhiaC15ZklqcmVudV9ua0V2ODlVQURaSXdnUVJ1dG9lSUE0MHdjc1I3bE1xWnVid3hfaHo2RHhVUlhWVy1UOS1PUVJnSTRDSzhES2lhdElhNHd1N2hLWi1zVTFZNkoxVzBWUGp1d0U3YnRkWDFB?oc=5",
-          "outlet": "NewsBreak: Local News & Alerts",
-          "summary": "A new proposal from the Trump administration could create difficulties for thousands of international students in Connecticut seeking work opportunities. The potential changes might introduce new obstacles to their employment.",
+          "title": "Infosys records 2,088 US H-1B approvals as Texas governor-elect Gina Hinojosa plans policy shift, says report",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTGZ0RUJhYW1tbUxoejh3VnNQRlFlOWJqUUVCdTZqUUh5cFFSdGNuR2g0dUFxcElfV3JKaS1YN1R2TXBmdFhld2trdnRacVI1RnM3cnVPVmRoWkdEbldtU3RVbVFtZVRRQUlUX25YcmN4TE54cGNCZVV3T1ZaZlpOZlZRdTZYbTdKc0ttZXpqaS1renpIRllSYTd5NEpkaXc1MS1XOUM4TjNoWGpBV2VxMUN2dUhtSG1waHlWMHRBcTdPU0NJYXFOWWtvcFEyM0RRVHlIS1htMkNFZXBMdzJUdGRNUm9zUGJHZ3pGNnBOMWRJRW5QZXhMNDlyVy3SAYICQVVfeXFMTUhMMUVJY0pPZkcxZjMxZkJnZDhWOXdFOUlRZGZmR0xNVHpjcjA4R0NzeDJkemlUY2pFc0ZSRGRZRUdCemNwMnlwd0VscXB3SmpYVHZwRlpnV2pDWS1lVGdaWkFKaWVPSmFibi1YbnRCUmFYblBtTnNwcTRQVC1GWWpHMlRzSWNOZnVFNUFaem9LZmp1cEl2SHlSWXQweHpSanJNUTY0dklzUmp5ejdmUTQzUk5Oa0RMYmlEcGRRbGtEUHRMZWZra1NEN2lqMXk1Nm1Nak82V0NtYkZoNWVIVnlRdlVuZ25nR0JfMFBSME01dUZTYkVtOW5kX2Jld1Y1MndR?oc=5",
+          "outlet": "Livemint",
+          "summary": "A report indicates that Infosys has secured 2,088 H-1B visa approvals in the US. This news comes as Texas governor-elect Gina Hinojosa is reportedly planning a shift in policy, which could have implications for such visa programs.",
           "about_india": false
         },
         {
-          "title": "Mississippi Senator-elect Scott Colom calls for H-1B visa reforms, says Americans should get priority for tech jobs | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdlFEVGhtVHRzRFNGX3oxZ2Q4SzZPZFlzREZpUXd2OHJQTzhOX0c0Y2NZMVk4dld5dE1pak9OWTZDdUtKc3pUNlVRNUlrel80cHF6bXRuZk55eWJrUWdNYXRXYjV1QW1TVEZJQkllcTdNcktUZmZwa1NGUzNUb2ViclVSTU1ad2dBekxRclQyM1VmQ0xiZGJrbGE2SGxFVzlpdHZ1Uk8xQmh5QU9VaGt2LWc4QWphVFJoYWZrSVIzUmUxY3pkWkc2N0pDTUx5UXNsLTk3TERVdS1SVndDRHRvTGU5WlBseHo5YURaeGp5eWpiNXNySHhJWHJELXpqbWpRWTZ3azdiaWVZV05iUDVqYklYSdIBmAJBVV95cUxONVk1NUxyOWtLX1VwV0lKUmVocXl1dWdackZUSF9YNzF6alNSUTRlbk1xZHFsNFQtWnlaT296aWVSUGJoX2hzY2JFcXlxQnRoanBWaEg3a0NwVnRsTThzS1otdHNlSUxQV3FDaUVmNkRXRzRUTlpFRXVKR19MeDlJN3N4Sk96SGJBT2ZnMDlWZ09vVmkxaTlLNFpHaUx3MG9QSmpmeDVsSEotQXZXQi04bEZqSUcxeGlQcEhYdjQzaVNlRmp2TWwtTU5mUm9NRVJXVU03M0RnZlNBWjhRMm9ZVkgwZ0xfajFvVTVGVzduYVNGUDVtakRpZGRITWttYnRNendibDJPZ2NQU3IzOVV6MEd1NG1zcWpU?oc=5",
-          "outlet": "Hindustan Times",
-          "summary": "Mississippi Senator-elect Scott Colom is advocating for changes to the H-1B visa program. He believes that American citizens should be given preference for technology sector jobs.",
+          "title": "IBM ends H-1B Visa, Green Card sponsorship for most consulting roles; employees asked to relocate or exit",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeDRfQUdlaU9qdjRlLVRMdHdacXVITF9wd21tdi1SVFFQbkVHMmVoczlsUGR0aTViM3NiUXg5ZE9ITG1xVkJiMzRZODJWc2dlMGxKTTJvWU1SMFp6bThOUHI5TDNoZ05tZlAxV2I4ckpwcmhWdlI5NWVkRlVLR29IRkpNVVdmdy1QbU54M1VFUmZCWGE5aUg0RG8xYTBMbGdvbEpEUjk1WmhrTGN1SWRkekdDQXlIdlpQSWlYMl9oVG15b1l0anc?oc=5",
+          "outlet": "indica News",
+          "summary": "IBM has stopped sponsoring H-1B visas and Green Cards for most of its consulting positions. Employees in these roles have been given the option to either relocate or leave the company.",
           "about_india": false
         }
       ]
