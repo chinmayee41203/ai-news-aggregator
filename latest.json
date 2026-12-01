@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "timezone": "America/New_York",
-  "generated_at": "2026-11-30T13:33:36+00:00",
+  "generated_at": "2026-12-01T13:33:22+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "OpenAI vs Apple Explained: Why ChatGPT Maker Is Countersuing iPhone Giant Over Trade Secrets",
-          "url": "https://www.timesnownews.com/technology-science/openai-vs-apple-explained-why-chatgpt-maker-is-countersuing-iphone-giant-over-trade-secrets-article-156586351",
-          "outlet": "Times Now",
-          "summary": "OpenAI has filed a countersuit against Apple, alleging that the iPhone manufacturer engaged in trade secret theft, limited employee mobility, and deterred hardware suppliers from collaborating on OpenAI's future AI products. This legal action highlights growing tensions and competition in the artificial intelligence sector.",
+          "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+          "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+          "outlet": "The New York Times",
+          "summary": "Nvidia reportedly prioritized its business operations over U.S. policies aimed at restricting China, even as concerns about Chinese chip smuggling increased. A review by The New York Times suggests the A.I. chip maker overlooked warning signs related to these issues.",
           "about_india": false
         },
         {
-          "title": "OpenAI vs Indian Publishers: ChatGPT Maker Wants Court To Limit Copyright Protection For AI Training",
-          "url": "https://www.timesnownews.com/technology-science/openai-wants-indian-copyright-law-out-of-its-way-why-chatgpt-maker-is-fighting-publishers-in-court-article-156588405",
+          "title": "The Internet's Security Could Be At Risk, How Anthropic's AI Discovery Raises Concerns",
+          "url": "https://www.timesnownews.com/technology-science/the-internets-security-could-be-at-risk-how-anthropics-ai-discovery-raises-concerns-article-156593825",
           "outlet": "Times Now",
-          "summary": "OpenAI is challenging Indian copyright law, seeking a court decision that these laws do not apply to its AI training activities conducted outside of India. The company aims to clarify the legal boundaries for using publishers' content to train its AI models.",
+          "summary": "Anthropic's new AI model has identified potential vulnerabilities in advanced encryption technology. This discovery raises questions about the future security of the internet.",
+          "about_india": false
+        },
+        {
+          "title": "Apple Claims Sam Altman's OpenAI Stole 481 Trade Secrets, Says It's Just The Tip Of The Iceberg",
+          "url": "https://www.timesnownews.com/technology-science/apple-claims-sam-altmans-openai-stole-481-trade-secrets-says-its-just-the-tip-of-the-iceberg-article-156591757",
+          "outlet": "Times Now",
+          "summary": "Apple has accused OpenAI of stealing 481 trade secrets, alleging that former Apple employees unlawfully provided this information to the AI company. This claim marks an escalation in the ongoing legal conflict between the two tech giants.",
+          "about_india": false
+        },
+        {
+          "title": "Google expands Andhra Pradesh partnership with AI manufacturing, logistics hub and Gemini-powered communi",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQRjFYVC1HZmdmTDhhdVlQU1BSU1JPd09YTU1NZ2hQZUhxbW1qYjlHTFZuWGJ5Tlh5aDBIR1d2RFlsQnVqeWZrTG5YRE02MmZxUXBEV1F3djV4NGlLaklYQTlXUi1yRFlkbXlWaC1Qd3Q1UDZJbElZMVdkSy02TlQxbE5GZWRiYW9sX3Z6S0NVVHdiWmU0NnZPNlplNFlweWZscXNXSWlkVlpidDEtSmg3ZF9HdWYwNGVIdEZXcU96Y3Fxa3lyT1JNMEtxekoxbFlpN2ppT3ZnZEY0TkpYbDR0Vlp5UUxjcHlHaEZGRVp6NGphbEhKcUpnX1V0d3ItMlR0bUNhamcyakk4MXVPZTBMUTl5TGY1NEE0QUdGcTdWSm5iS3Jma1Fr0gGsAkFVX3lxTE9YUXBNUHY5REV4Wm1JdXZ1T0pCMTBEd1BMSXRLekx1UU1KeXQ5QUlqUE9JY3RNeVJPek9yY0pHWU5OMTFxbHl1Q1ZXVDgwamZmUW16Q2RGWlhzamZIbEhQNTJ5dWVZYldfU2ZNVVdCaWN3dFhNQXJBdF9vSWNtaDNwNHd3MFZMblY5c0x2QWRnOFNJLTlKLTdZQ0swNUF1UTE0RG9IWmVidG1UUzRFZ1F2cVI2WDZSbU5Dam5IandNZkN5YUcwYUUwT1FFQWF4czZ2cEpBSzROWlpLSzVKYXZYQ1lUUE1TanF3M0pnMVpqdTJFTTJSNmNtR3l2azYyVFFuZHZvWTduNUJNOUN0bnVQQi12MDFvbjhJZ1N1ZEtLYVZCNl9KT3ktaUwxcg?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Google is expanding its collaboration in Andhra Pradesh by establishing an AI manufacturing and logistics hub, and introducing Gemini-powered community initiatives.",
           "about_india": true
         },
         {
-          "title": "Can AI Hack Your Bank Account? Anthropic Engineer’s Post Sparks Internet Security Fears",
-          "url": "https://www.timesnownews.com/technology-science/can-ai-hack-your-bank-account-anthropic-engineers-post-sparks-internet-security-fears-article-156586227",
-          "outlet": "Times Now",
-          "summary": "A post by an Anthropic engineer has raised concerns about the potential for AI to compromise internet security, including banking and Bitcoin. This has led to discussions about whether artificial intelligence is nearing the capability to break current encryption systems.",
-          "about_india": false
-        },
-        {
-          "title": "Why A.I. Is Pitting Schools Against Google",
-          "url": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
-          "outlet": "The New York Times",
-          "summary": "Some major American school districts are considering removing Google from their classrooms because the company will not separate AI features from its search services for students. This issue highlights a conflict between educational institutions and Google over the integration of AI in learning environments.",
-          "about_india": false
-        },
-        {
-          "title": "Rajya Sabha Data Breach: Hackers Allegedly Leak MPs' Personal Details And Health Records",
-          "url": "https://www.timesnownews.com/technology-science/rajya-sabha-data-breach-hackers-allegedly-leak-mps-personal-details-and-health-records-article-156586492",
-          "outlet": "Times Now",
-          "summary": "A hacker group claims to have stolen approximately 10GB of data from the Rajya Sabha, which reportedly includes personal details and health records of Members of Parliament. This alleged breach, along with claims of targeting Assam Rifles and GAIL, has brought renewed attention to cybersecurity concerns.",
+          "title": "From US to Rayalaseema: Techie turns sarpanch, plans AI and green governance for villages",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORmZYS3FDS2dKN3V2Z3Fyd3o0dzc4Mi1VYjk5Wkh6ZkpvUU1EZTJFdGVYaUJsZFlQOGJtdDU4SWdEOVVod1M2STRkWVRWN3ZkZHM4c1QyMTlYMDJqck9Ea2RXME9TUXlzaGpBSktfbi16eEoyZGxlYUFlTTN5MWI2Mk91M1lOYmJ2UHlYRnFoODBEcEJCYjJNRmdkX2ktS0sweFpwQnh6VERjVlVzLXRoZ3BFRnMwZUFsV1FOZWpJcVR2dm55dlVncUxNME13NGZEWXBFa3ZZQlJSNFBMd3JhV3lzcXp0X0xMTEFrSXV2ZlozVlF5bVZsQtIB_gFBVV95cUxNcm1fTkJWa2J5MTQ4dlJBbHhCUzMzTXNYazFxN2RManhFM2RtTFVvbHMyWndPMTg3Snk5Vld5akM3OXBISzVyY3NpZXdWcEJyX09Rb3VBNGtwX3RNcTA3M2NMYVpOblp4OTVhM3d4QXd5UnNyaV9HMW1FbFVxbnl3MzQxVDJYaC0yZ3JNM25jMV9zd29EdXFuWldXcTVnNDJyMk1fNUNmNGJ4VFNqc3Z6ZU4yYUpiNzE4TVRGekxLZnJNQU9SaGozam55NjBUdkRueWtQU1d5Qk85TmtrM0dfam1xQTFfeHBpMnYzdE1lQUNFNWZzUVdxOGY2bWhydw?oc=5",
+          "outlet": "The Times of India",
+          "summary": "A tech professional has become a sarpanch in Rayalaseema and plans to implement AI and green governance strategies for villages.",
           "about_india": true
         }
       ]
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Strong Banking, Public Spending Drive India’s GDP Growth To 7.9% In Q2: Nirmala Sitharaman",
-          "url": "https://www.timesnownews.com/business-economy/economy/strong-banking-public-spending-drive-indias-gdp-growth-to-7-9-in-q2-nirmala-sitharaman-article-156588630",
+          "title": "India's GDP Growth Pegged At 7.3% In FY27, But Cost Pressures May Slow Momentum: Crisil",
+          "url": "https://www.timesnownews.com/business-economy/economy/indias-gdp-growth-pegged-at-7-3-in-fy27-but-cost-pressures-may-slow-momentum-crisil-article-156594541",
           "outlet": "Times Now",
-          "summary": "India's Gross Domestic Product grew by 7.9% in the second quarter of the fiscal year, a slight increase from the previous quarter. This growth was primarily driven by strong banking and public spending, with manufacturing and services also contributing positively, despite a slowdown in agriculture.",
+          "summary": "Crisil forecasts India's GDP to grow by 7.3% in fiscal year 2027. However, the agency cautions that inflationary pressures, increasing costs, and disruptions from weather events could impede this growth.",
           "about_india": true
         },
         {
-          "title": "Tata Sons Moves Towards Historic Listing; Board Approves IPO Proposal",
-          "url": "https://www.timesnownews.com/business-economy/companies/tata-sons-moves-towards-historic-listing-board-approves-ipo-proposal-article-156588668",
+          "title": "India's GST Collections Jump 27.2% To Rs 2.16 Lakh Crore In November 2026",
+          "url": "https://www.timesnownews.com/business-economy/economy/indias-gst-collections-jump-27-2-to-rs-2-16-lakh-crore-in-november-2026-article-156592170",
           "outlet": "Times Now",
-          "summary": "Tata Sons is moving towards a public listing, with its board approving an Initial Public Offering proposal. This decision is partly in response to a mandate from the Reserve Bank of India. The move has created disagreement between Tata Trusts, which opposes the listing to protect its legacy, and the Shapoorji Pallonji Group, which supports it for financial reasons.",
+          "summary": "India's Goods and Services Tax (GST) collections saw a significant increase of 27.2% in November 2026, reaching Rs 2.16 lakh crore. This rise was primarily due to stronger domestic revenue and higher income from imports.",
           "about_india": true
         },
         {
-          "title": "Jensen Huang in the Hot Seat",
-          "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
-          "outlet": "The New York Times",
-          "summary": "Nvidia's chief executive is scheduled to testify before lawmakers this week. The inquiry focuses on how advanced Nvidia chips were acquired by entities in China.",
-          "about_india": false
-        },
-        {
-          "title": "Bulls Storm Dalal Street: Sensex Soars Over 1,600 Points; Banks, IT Shine",
-          "url": "https://www.timesnownews.com/business-economy/markets/bulls-storm-dalal-street-sensex-soars-over-1600-points-banks-it-shine-article-156588164",
+          "title": "Tata Stocks Add Rs 7,756 Crore In Market Value As Tata Sons Listing Buzz Lifts Sentiment",
+          "url": "https://www.timesnownews.com/business-economy/markets/tata-stocks-add-rs-7756-crore-in-market-value-as-tata-sons-listing-buzz-lifts-sentiment-article-156593910",
           "outlet": "Times Now",
-          "summary": "Indian stock markets experienced a significant rally, with the Sensex index rising over 1,600 points. This surge was fueled by improved investor confidence, an increase in foreign fund inflows, positive international market signals, and a hopeful outlook for corporate earnings in India, particularly in the banking and IT sectors.",
+          "summary": "Tata stocks gained Rs 7,756 crore in market value due to speculation about Tata Sons' potential listing. This proposed listing is also influenced by a regulatory requirement from the RBI, which designated Tata Sons as an upper-layer Non-Banking Financial Company.",
           "about_india": true
         },
         {
-          "title": "Stocks Set to Climb, but Not Enough to Offset Another Monthly Decline",
-          "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-          "outlet": "The New York Times",
-          "summary": "Stock markets are expected to see an increase, but this rise will likely not be enough to prevent another monthly decline. The S&P 500 index is currently headed for its most significant monthly drop since March, despite a recent rally in the past week.",
+          "title": "SBI Research Calls For 50 Bps RBI Rate Hike In December 2026, Raises FY27 GDP Forecast To 7.7%",
+          "url": "https://www.timesnownews.com/business-economy/economy/sbi-research-calls-for-50-bps-rbi-rate-hike-in-december-2026-raises-fy27-gdp-forecast-to-7-7-article-156592616",
+          "outlet": "Times Now",
+          "summary": "SBI Research recommends that the Reserve Bank of India increase its interest rates by 50 basis points in December 2026. This recommendation is based on robust GDP growth, increasing demand for credit, and improving economic indicators, leading to an elevated GDP forecast of 7.7% for FY27.",
+          "about_india": true
+        },
+        {
+          "title": "Billions poured in AI, but will it payback? US stocks slide as investors confidence fades",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/billions-poured-in-ai-but-will-it-payback-wall-street-ends-november-in-red-as-investors-confidence-fades/articleshow/136312369.cms",
+          "outlet": "The Times of India",
+          "summary": "The US stock market experienced a decline in November, marking a third consecutive month of losses for investors. Concerns about the profitability of significant investments in the AI sector contributed to this downturn, though late-month gains in the S&P 500 and Nasdaq offered some relief. Investors are now awaiting the US employment report to gauge its potential impact on interest rate decisions.",
           "about_india": false
         }
       ]
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Delimitation Bill tabled in Parliament; opposition protests in Lok Sabha - top developments",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRF9rTUktdXhrUjdLcmE1Z0s2Uk1heFE0OUhSaUJ1XzVueHM1Y1hqQ1ZyZ09IanBDQ3RwUVQ5OTBDUVU2amlQcVBPcTEyQTNUQUVaUzV2YzE4OTd3ZjZGVmxVX3ljMzVRaG8yZmktTl9zQWN5V19TbnRWOExvMHhkTlJlajZZcmt1N0lhczJpaHlzRk1keTlEUVpUc2FUcDIyUVFrUWtvdDhfYmdiNGZFRV9MRm8wRDU3amhwdGFQUkxPTmxaMDRQb25UVVM3bXYxbHpB0gHYAUFVX3lxTFBHZDZyYzZQRUFoal9BYjd4OF9CRmJWcjBsc2ZhLTE5aDZTNk82a21Bam5CbWk5Zk05S21mUHJjTmpnSFY2VXZ0bFBrcDB0TUk2N2E5T2t5eXFONDVUU08yU0FvY1lCdm5HVGhXM00yVThzcVZTTXhOUV85QUN2eEFGeFNjelZYU3Y4cGtsUUcwR3dHY2pSSGZEZU9XcVc5a0kyTFBkeDhfUlFnal9BVGhpNk1xSmpMYjRWNlFXZEpCVlMxbU1SNU1IM082S0hNQkE2T3h1YWI4dQ?oc=5",
+          "title": "Delimitation vote: Opposition claims threats; MPs face hurdles as political tensions soar",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbkc0d0ZkWHhQN2JvVmRIeXp4VHNYZXNhM0hWanVZSmpHY083M0xhZEFwdjFoRG0xRG1tQlctbmJkR1BsMk1wdlpEejZfSlpRN0o4MUpodUxqeERDczMxc0ZtdzlLdHNvNm1aNFpXbFdCRkptYmRoY2JYVGhxNHhjUzVqN3ZxSDRYaUpoYU05dnRTWUdXZVNMU0dTcVJWTGl2M1ZmUGNieHFpT1RJZWx4ZjJHY0JPSGlMdDg0NC0tR2tJYW0wTkh4YXM2UjE3dXZmQ0FGZDR3NGpQczR3akg2TU9ha9IB6AFBVV95cUxQdTJEMEtOcWxQVWFfQVZvLWl1OHBLdVlpS3NfUy1wUGR1M2dEdFVPZENwQVFLS2twUVBxRlZ3Wld5b2dkdC1RLTRfNWJSN2lTTlQ3Vk54a3hkUzc4aHBuZjFkbUxJdVQ4SzNmZmFDaVJkdUhWblVYTlFHTGFQVjNBSWs4NVc2bm1TRnJiZWp6TDJ4cmdDNWxKSTIxR2VoN3VnWjFNQ2lJNWQ4ZXQ2dGNIOXhIYnZ6UHlFcVNwNXFMWUZnaU8wSDcxd3R5eExzQ1FsTG9DenFUZmhJanM5M1E3RjRKV1J5M1Zk?oc=5",
           "outlet": "The Times of India",
-          "summary": "A Delimitation Bill has been introduced in Parliament, leading to protests from the opposition in Lok Sabha. This development indicates significant political disagreement regarding the proposed changes.",
+          "summary": "The headline reports that a delimitation vote is causing high political tensions, with the opposition alleging threats and Members of Parliament encountering difficulties.",
           "about_india": true
         },
         {
-          "title": "Conservatives win Spain’s election but need far right to govern, ending 8 years of PM Sánchez",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQW14WkJsYUN5WGJLNGFGQjBRa2h0ckRHSEVla291UlNsQWhTOExFN3JHdnpnbmI1NmtnTkpqT19HTTlieHI4Q29kYWVMMTB4bjVVa1dTamdQZGpPZm9QQjlZMHpxeXNBVkhzRHRlYVZPNnJTTjJTZmdoREU0a3UtXzNEZw?oc=5",
-          "outlet": "CNN",
-          "summary": "The Conservatives have won the election in Spain, but they will require support from the far-right to form a government. This outcome marks the end of eight years with Prime Minister Sánchez in power.",
-          "about_india": false
-        },
-        {
-          "title": "Philippines former leader Duterte goes on trial at ICC for crimes against humanity",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmLTNXSUNEb2VPM0V6Qi1sNm00Q3RZUm1BR3pnR3hVeTBJeS1KQ2dWS25ZUmVxT1ZqWE1CMi1GS0dtQ2N4Nm05VGc3RUs3VnBqN2hsZ1Axb2ZiOGRMdUxxTkVfYUpIQnNVTm4yWFY4UWI2UFc5Z2NN?oc=5",
-          "outlet": "CNN",
-          "summary": "The former leader of the Philippines, Duterte, is facing trial at the International Criminal Court. He is accused of committing crimes against humanity.",
-          "about_india": false
-        },
-        {
-          "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
-          "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+          "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
           "outlet": "The New York Times",
-          "summary": "A challenge to President Trump's preferred candidate for the Republican National Committee leadership is testing his influence within the party. This situation will show if Republicans are prepared to go against President Trump's wishes after a difficult midterm election.",
+          "summary": "Lawmakers are preparing to question Nvidia CEO Jensen Huang regarding an alleged affair and the redirection of chips to China. There is bipartisan concern that his personal actions may have compromised national security.",
           "about_india": false
         },
         {
-          "title": "Statehood 'Hum Hi Denge': Amit Shah's Promise To Jammu And Kashmir",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFZ4VEVURjAycE5XbGJPZGFRZE9DV29xaEVHNEswaDM4eFJEU3RDaFpDTVRPaXBuVGpnZmZDcUJnQlpfSzM0SkNWMjAxaGttZlowUHo5RGVFZmFWSHhtLTFjQ0Y1cVI4eXJCQmpKZmd6MTFNUjczdGNkSHFqUzR5cXhhbWo0LXVNa2dnYU41OTdXQ25iMC0xTUY1LXhQQXY5dWhRWk9oT0dvOEJjc2FjQUFBOWxxUHgyTXBfd2NhcFPSAcYBQVVfeXFMTkNRUEZDU0hFUXVnNUl6eGtqVlFGTXlJaDgyRjJUdWx0VDIzdzRreGRBSm1rVEJQeE1MejNlekFtT1JkVF9fdk9udGRDcGVKT2RENWNqWjBRbUpWZmdHbFZIQzVwZkRtTWZwQVJKemJHWko1OWFGMEphYkdzbDhxR01GRWg2OUFHZS0tR2dKQ1BhbDU5a09QYndTb2lRbDNpX3FCWG9zMURZX05ialcwNG5OdnJsb2I2cXhDMWZyMzRjaU5ZdXNR?oc=5",
-          "outlet": "Times Now",
-          "summary": "Amit Shah has promised statehood to Jammu and Kashmir. This statement addresses the region's political status.",
+          "title": "Kim meets Xi in Beijing as China and North Korea seek to strengthen ties, regional clout",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS21WVllpdVR0ZG1iS0tONVE3Z0VlanNVMnZnR0JZaGVrU09XWDN6R25hbUotSHp4M0ROaE1lN3VVMHpkR214RER2X2JYeVJGelk4enpBLXZlemNuNFdkYU10MjUzV0xYczRFNlR4alZzSEZUUWRsdW5ZSlFkYzRuQmJ2TlhHYnRoMER4czd6eUk4ODQ4V2dsVzh4Mk5Hb3plZ0pKY3lyR0VPbUxjb0RSRllNcThkMjd4c0lsZXFvUFk5Q05NMjVhaW1ZNV9JWnJCNHRLTGFRZjVlSXNlbkh4Y0lGRFFhN1ptS2ptX1VKZS1uQWRnSl9acNIB_gFBVV95cUxOU3dCZUljcnFZTTBST0tQWXVJWnJQSEthbW1TVUpiN0N3clJoNnR3YVYyNEpPOWVfWk1qZkdvbFA1WDV6bmVwUVZxUE0zN2F4d1dGWFM1bmJRd2R3cWxJZDRZdm1jak9KbjdnczlVQ3RGQV9tNWI4THE4UW5BWmlYVF95Y1V6YjRTTkFPV2JuSU5CYVNtRGxzN1pkSU9NM3Vsd0NOMXd3dFZRTU44aE1vWHRDTWNrNHBxRGVuR2pNRldGd2t1bFBHTHFJLVpCc3hkQ1J6dlJYa0VrYm1WMTVNZVl2WVZMSFExdUU0bGRUcHRrdjN5OVdKVmtKdkstQQ?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Kim Jong Un and Xi Jinping met in Beijing, indicating an effort by China and North Korea to reinforce their relationship. This meeting aims to enhance their influence within the region.",
+          "about_india": false
+        },
+        {
+          "title": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes.",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+          "outlet": "The New York Times",
+          "summary": "The Supreme Court will consider arguments concerning laws that prohibit semiautomatic rifles. A key issue is whether these weapons are in \"common use\" and therefore protected under the Second Amendment.",
+          "about_india": false
+        },
+        {
+          "title": "Why is Ladakh protesting in -12°C? Polls, statehood and the bigger fight",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdVJPbVM2VnB3U0NNOVpNakx5eXdlejhIOU1kSjc1cGl2NGlSbk1JSmpvMmJ1djhOS3QwZEhBR1ZTbzM2dTBZYkhoLURiSDVZRW4zUVdfOU05NDVGMFRQRnduUVZzeTVfRGN3RFhzcFloU1ZuemVXNVNoV1Y2YkFpM19YVVdrUW03Z1hFYVJpem1jaE4zcjlnMWV0WmZoYXJJX0liQlRITW9yUWx3UkRBR0ZSTUVZU2c4eDQzbjY2ZElMaUF2V0s0RUo3R0RfTE5rY3fSAdcBQVVfeXFMTVVfZnZUd21rd1RaVHBVWGMwVENiV0FZZVFiejFFS1dkVnBIOVJsakI5T3F6a183NXREX0owZ0dWempzcnBlZXhIQ0lkY2lsZVljUTJLcHpNT2trRjUybGlNYXdhdU45bjRINVh5VVVjRXF3clUzbHQyUE1ydWlEdkJGQV9seXVCZXN5STUtelNZSFNVZTlxUFFtdUg2Q2JDUUtMYnNGSTRDa1V0ck1OY3hqREtyS2NzaGpfdUZTVHNMaUExbGQ2d0paS0p1SU9VMWdteF9ydm8?oc=5",
+          "outlet": "The Times of India",
+          "summary": "The headline reports that Ladakh is experiencing protests in extremely cold temperatures. The protests are related to elections, demands for statehood, and a broader struggle.",
           "about_india": true
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "US Proposes New Work Visa Extension Rule: What H-1B, L-1 and Other Visa Holders Should Know",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU1ljU1VCUWRISGdHczNXMmdzd0s4NUV1dkRYMFk2VkFwQ0lhZ2ZDbWFjNXZpRmpRdzV3aWNvUjhvZVlZTklSdkkxelk0VXRsSWhtZFNwRmFHcEpoRGxqVHA3aUs4TmU3S0hlX2Vsa0Rud04wdjVUTC0zd3BvcEs3SW52NVowSk1fNG1fNDEzVXkyakE?oc=5",
-          "outlet": "IndianEagle",
-          "summary": "The US is proposing a new rule regarding work visa extensions. This development is relevant for individuals holding H-1B, L-1, and other types of visas.",
+          "title": "IBM H-1B Visa Exit: IBM Tells Visa-Dependent Staff to Relocate Abroad or Leave by December 31",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVlKdm5Ma0tVY1lLcU5vZ1BnUVhLZ0UyNk51bkxTZzMtblF5c3pRNjJuNWl0cTdFMkRhWW9rRHJYSWZEYVRwaDZrU2ZjcWdUMzktZkl1RF9jMm9OOTdRQjRQNWFoWnZvYzM1bVFOR2Jwd1FRWnVDN2xnd0hLcmE4RnNFbXZ0LW1KSFp4STVabkl5UGM?oc=5",
+          "outlet": "theopenpress.in",
+          "summary": "IBM has informed its employees who rely on H-1B visas that they must either move abroad or leave the company by the end of the year. This decision impacts staff whose work locations are not near a client site or an IBM office.",
           "about_india": false
         },
         {
-          "title": "IBM to end H-1B and green card sponsorship for most US consulting roles",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWZlTnFlcVJzbkRVc1huSDBocDhQUG1ncVBUSW0tMF82eVp2dWVhUjh4NE1jLW1lbFdjWGxMV1U1S09PWTYyWGNxSzZsRnlaVjc4R3pnXzRzM0hzanU3OGhPcGZiYlBhcVVzWUo0bEZ6MHBURTZXRTBLbVY3REZYWGQtQ3AyR0tJTEJaemg2M3hzbHpCX2V5SlJVTWxqNnhKVGk1YjRjUlI3cVRLbmc?oc=5",
-          "outlet": "The Business Standard",
-          "summary": "IBM plans to stop sponsoring H-1B visas and green cards for most of its consulting positions in the United States. This change could impact foreign workers seeking employment in these roles at the company.",
+          "title": "Sector angered as Australia imposes additional $1,500 fee for onshore student and graduate visas",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajJoU3NJbTYyRURBTF9sRTBvdUNINkR1RGZuRXk1OFhDMmNEME1zSVBKdzM3YTItUDNyLWFYWnNVd3NPVUZNQkRXOVBXZ1pXN011Sm01RkwyZTB4YWZCNXhXTlF0Z1hwaHltRXZhb0tCNm1mX1JHbmVXd0NLQUtCWnkwU21YM2tUS0tObW5HRGpERm1nSkhSMkg2NVhwb2EtdUduaVk0d1p2VWduakd5YkI1a3E3b1o4UmVLdS1udHRmUGsyNFh6clhGbmJJRnhpRTMtSjdLczZVUDJsUzduTzZialJyaWJjN3Nr?oc=5",
+          "outlet": "StudyTravel Network",
+          "summary": "Australia is imposing an extra fee of $1,500 for student and graduate visas applied for within the country. This new charge has caused frustration within the affected sector.",
           "about_india": false
         },
         {
-          "title": "Judge blocks federal restrictions on international student work authorization, UF yet to resume approvals",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0R2Wm1vSHhUX05odzd1U3AxZHh0bUsyaHZoN3lSS2pFXzJxbTBHMlJKa1p5VFBRTi1sdWc1VV8tM2M4ZW1wU1RIRmo2WGRnbVl1cFI3Ui1YSGZ3NXlUUzZCM3N1ZHFZNWpNOVNPZmtNMG5fSHBlRTN5THRuQ2tScjV1NE56bEhwMFYyeVJ0ZnJETi13ZHhTTnhjSGFSbHhTbXJhUVRLU1Fkdm50WVNaUS1qR1BGOVdKYnZOQ3ZjbjNvalVkWmo1d3p0WkIydU5MQ19TTmJLN3NkMW80ZXZj?oc=5",
-          "outlet": "The Independent Florida Alligator",
-          "summary": "A judge has stopped federal restrictions on work authorization for international students. However, the University of Florida has not yet restarted approving these authorizations.",
+          "title": "Proposed US H-1B Visa overhaul pushes India-US trade pact to the brink",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjJmZ05nbFlscm1tQzZ1Uk5TdC1zU2h6cy15YmRqMkN1M3hJVmFRd0dRX1Z1b1hTdURfckxuQ0RXWEg5VFdYb1FvTm5GSVFvVWlIOWstcUJacFBpQUZkTzBQVG1RNGhKRUxlTGZxZ3NWLU5oU0tIaXh4VU82eWxEUFl6Wl81b3BKMXVSSzRveG1WRm92UmhVaWpmSDJfUktuYktSZ2VUU3FXUlF2LWc?oc=5",
+          "outlet": "Whispers in the Corridors",
+          "summary": "A proposed overhaul of the H-1B visa program in the United States is reportedly jeopardizing a trade agreement between India and the US. The changes to the visa program are creating tension in the trade relationship.",
           "about_india": false
         },
         {
-          "title": "Planning to study in Australia? Student visa fee rises 463% in two years, while post-study work visa now",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQRVFyOTEyOG94QTlOZGxlR2tMc0psR19QazNBc0FwNjBYeUd4b3ZobEFUMmVsb2tiM2tsWmJVZlpvd2tLekQxVFR3S3Bycld1WVRRNHJjX2F3WWpnMndOekMzcGpUYVBYN1poRHV5LXZkb3dMR2V6U3hnWEQ2cnVDbnp6MWNXZFVPWWZoSEttV0NtNFBvaG0tS3lGNnV2UWtuRDIycl93ZXkwMWVNUi11QTBqUjJ3YUxMTWxZVDR5azkwZWpYLUJHZGtyQWdrcTBfcTN3REUyaTVsaExPdlN3dFROb2pId1VpRU5nTWpobjU2cS1BOHJaVThmZF83cG8xcWJ5U2R6STVCbXNCSjN4ZXdkVWpSdVBmOWgtVmEzZWRvaXMxa0VtcGgzaFZoMFJzWmF2Zno5X3V4SzVtTVB3UWJtR3PSAcoCQVVfeXFMTVozcEFmRmpESW9mTFpfZ2xJbUZ6TmV5T2Y5bG9GYjBVb0VORDdRd0xXeEhCYUR0eDkyQ3pJZnE4aEt6QjY2X21DVVJvZW45Sk1LMmxlOE5HMVRRT1dTNy1DXzZTMzdUbVlRZkgxSFkxS1A3Slh5VVpfbm0wQWVnQWVzZVR3bXNjUDgxNDhORUZiRFZuTHRfRTViS21mNVJRUlhqdEZkYUdPclFVNzNlc1otdjNLb2J2WEN4ZEU2RTVkaGdhRmVLb1Q3LVowMFUzTUlzZEh0eWczcEN4MDQwVkM4Yk5yd3BmZF9KZm5GaHF6SXhsTm45TGwzc3lFWTR3bFdVeEgzb0xkU2xaYzBUcDZuYXVORUppQVdRM0JMbTIxMFZhelhIVUJKdEhYZXAtd2gtalFiU0NpUGtJOXpBaGxZNXhvS05tcHdn?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Australia has significantly increased its student visa fees, with a 463% rise in two years. Additionally, the post-study work visa is also affected.",
+          "title": "US proposes stricter review of H-1B extensions: DHS plan to end deference to prior approvals could hit Indian workers hardest; what the proposed rule means",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQMGdielJoYlRfZnZzU0dPenNiNERTb1VneG80NktaNXN0eE9kN0xPZlhhUEp1THc5OS14Nkt5a3lyVGs0d3RsWkczUVhBaXF5d1ZGNWdhR1k2TU9qTDhMSHUteUZvMWoyMDN6SW9DN1RYdkRRcUYzRkEwcnl2YVhlbkZ0dDFJM3JzR1Z3UFc4clM4VFJ0SVpmSkVXNXYtYzJ4amhUQTZOLUlnRGtPdUQ3MWowUk81MGpNYk92OC16U1lJOWdicW8zWjd0Uk53OGV6VXplSDRWR2pTR1o0Tm0wTU1sNDNoOXhxb3ZERnVYVjhwdmZtXzRQcExXU01XUUVzY3UxQXJ4ZmRULW1idWpIdkRnWTVleVpYcTRjSHZvUUpoeC1odmcyZHRNVGtlMnZua0NoNXREWkJMa3c?oc=5",
+          "outlet": "Education Times",
+          "summary": "The US Department of Homeland Security is proposing a stricter review process for H-1B visa extensions. This plan would eliminate the practice of deferring to previous approvals, which could particularly affect Indian workers.",
           "about_india": false
         },
         {
-          "title": "US Congressman Nick LaLota calls for lower H-1B visa cap, expanded H-2A, H-2B programmes to address labour",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNR2lxVzROWkZERkY5NnJJWmhua2dGRjdYRFZpVzBZdTVlazNhSHhjNms5WV95enJGZUp1UGZmZms4U0p4aG05SDBMWE9KODVSM1UtZkM4emdxakpGYmxIemYzcC0tTFE1QWxnOG1Ka1Q3eEU0YXNSWjJzZE16ZFNHcTIyTi1xSjgzaDdEUVMwRS1aSEc3eV9qX1pzSHVPbGdJSWxnR2NyYTNMdDBqaW9mdzk2dmZDR1Fzb1BuYjF0Vkx2U19oQWpYZFVmTS1DSFBveEgwR1lTTzUwdVFCbl9VeDJqenp1VjF3YUtpZWwzb3RISzhobTRrSnRnbnhad3gyR0VDTVZGbG95akd2bXpaTWgzVlhrUdIBmwJBVV95cUxQX0FDSWIzbmZLc2dIQkhVRjJ4WEdnRWgtRE53bU8ydEhPeU82OElmajhxWGRrUkJWRU5KaWZpZjFyUEdVYlhoTmwyV28wNm4wQjY4UnJRQzlTS1R1c3R6YlZWaVBBMUZPTzdJT19lLVJKcWh2R1FxM2NEbVNtOE8tVGtZT2RHYkx5RVBVb1E2V09nV1JYOG9Vcy1qaW1vYVZDdVh5dG9qMTVVZ1oyejh4RkkyMWZjVWdfNWhWSWlVWnNkdXpyY1dzenlkVE9hdE83NEduSm93MWFFV1Q3dmNYVVp1YTdrOEhSQ3lvcUhwUlVfemJMZC1la2QwZDNra0JRNDdlMnJNQklnVGdYUDhRdWtNNjU3bjBvS3lv?oc=5",
-          "outlet": "The Economic Times",
-          "summary": "US Congressman Nick LaLota is advocating for a reduction in the H-1B visa cap. He also proposes expanding the H-2A and H-2B programs to address labor needs.",
+          "title": "EB-5 Fees Take Effect as USCIS Posts Updated G-1055 Fee Schedule",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SN2RncjM5S3NPalNRWkExb09rTHROcnZacGlTb2M2aFNjVWY2RkVlREw3ZjZxTkZESm1XaXJLTHpIT3BwQ2JSMkJCQTFCaFhjOHJWUjZNMnRqbkZSckJGTGw0YlJST1ZCN3hkdnR2RkR5bDlaWVRBLWh4TUFhYzQ?oc=5",
+          "outlet": "immigration-analytics.com",
+          "summary": "New fees for the EB-5 visa program have officially taken effect. The US Citizenship and Immigration Services has published an updated fee schedule, G-1055, reflecting these changes.",
           "about_india": false
         }
       ]
