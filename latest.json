@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-03T13:34:46+00:00",
+  "generated_at": "2026-12-04T13:34:10+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "Jensen Huang Faces Senate Grilling in First Public Testimony",
-          "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+          "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+          "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
           "outlet": "The New York Times",
-          "summary": "Nvidia leader Jensen Huang is facing questions from two dozen senators in his first public testimony. Lawmakers are investigating allegations that an affair with a Chinese executive posed national security risks.",
+          "summary": "Nvidia CEO Jensen Huang faced intense questioning during a three-hour Senate hearing regarding an affair with a woman linked to Chinese intelligence. The executive struggled to answer questions during his first public accounting of the matter.",
           "about_india": false
         },
         {
-          "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
-          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-          "outlet": "The New York Times",
-          "summary": "European Union regulators directed Meta to better safeguard Instagram and Facebook users from deceptive artificial intelligence advertisements. Officials noted the company failed to adequately address fraudulent content used for financial scams.",
-          "about_india": false
-        },
-        {
-          "title": "Anthropic's AI finds a weakness in next-gen encryption, NSA asks organisations to upgrade immediately; Ap",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOQ1hRR0I4N3Rpajg1VTAxU3ZiSlRqbHk2LU92LVcyWkVQSDIyUmxzSXlXdFZtNjJpZTB6U2pURU04TnVscFlUOUZqT0dfbV9aSFZUQmkyV0tZYXRqWlhsT1ZwN3JYdVlpMjc3VHJfZFBNM1U0ZXRmcXlpX2l4dUN1MWUxc2lkaFZWWENkQ1pIVVlabk8xcGJIM0tLUVYxZlZJWDhDMzRnemFVWUh5ZloyRGRSQzJPQzZXNGZ2Tng1Tms5clR0eDFIdWNjTUloekQ5T00ydklnRFVtRV95LUhVLVoxVDBfRHNUS3RwdlJFX0MzSFZoYW1sdUxqakZUWEVYWGJfT2xfeE1hR3F3RUtEb25nc3pOLXhJNFB2WjhTNHlZQnFBcXMtMGREY1dxQ2diYmxUUkRSbVdqbTY2N1c5TEJqTGRJcW_SAcwCQVVfeXFMTWVJWkJ2Q2hwZUFMQlRmR3R2NGYydTVMSm5aVXg5T2xlQVVxWXl2a0RxZVhIX2VKWnNFM1F0M0R2ZGdXakIyZDlsdkVjYkszUlZQZHVaUDVPcVZfaExYbHk0RnFqSlpDb0xuQkFROXYtZEYzbXdRZWQ5UGNkb21MTzZFN3VUQzV5NlJGZmFZdXlCVDc2TXVhMUl5VkJ2NDBnM2JJRWk0QnQ1WXRGbkFfVUVJaW45b1RWckIxVlJlSlJxRVpGYkp6dnRKZTRXU2twV0gwQ29iWXdvcW1Sc19xZ1FCWl9sTkhycG1PYW94UnNBN3lsOVBCVzh4UDB5UURQbXU4a2JfeGRiMDNKVFF3bHVyc1JucnVpLXhxUG9QVlhtc0tVYVV1c3NNMjd0YlIzLWdTTkdWWE1FOUdEQ0R3bVpCTUlHX3J2RE5XZ1M?oc=5",
+          "title": "Apple, Google, Microsoft and five other tech giants have backed a US government call to upgrade encryptio",
+          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNVGZXbDcwYjRoSkhnZlB3SFdRc1MtQjhsa0FVTzdyVVBQYWJFWDB2cVRRM285S25YTm1lcnVWZW5pUFhueXlhT1hpeFMzcXZwdzJIbmdzSjV5UUlqUGw3OEM1WXo0SHNaRUhtY3NjS0pzcnlCTDVOaGtYM1hDTV9pXzZQakx0RTVFUkVMelhSUU1VQWZ4a1UyNlBVQXVlb2ptZm52WXhxRU9xU0syWUpxNTVlNVRlS2l4UW1zRUl3YlNINmt6Ukgyd0xKbUpENjV6NG45NDhmZzN1bzAtemdQMjEyamlMM05WZEFnQjNHMl9rd1dRSndJVWZQOU40a2VHQzhiQlQ0UzE3S2hUcXlEVl9MNmZHTzdGS2ptb2FfTExCRkFFUnluclAyNDlkVU96bTBCUHNLTUZvV1ZQMDBRTWd2Zm9mSXpEaHZMTUphM0hfY2UwN2tvUmFuWkZYTEZHR05WSjNGTDV2QVJZMXZLc0laSG1xQ29Yc3ZkcG1QbHBpc2I2bVpNNExBcHpDOFRONDJ6RGg0UE9fSy1aYmNoWm9OS1HSAaoDQVVfeXFMT1NqWWlOaFJldjJFWGZObm5iZlZIWTJKc3lPR1JyOXFkNEJxamd0NnYyb1luODMtamR6Y2FIdnJhcWlZM1FDLVBQX2RYV3FhQXdhamx0Zmg0T0dLVGtnLWdLbVpMR0RPSGMwTTV0X2tZQV9BcHpLUzdiZUpBMUZXcTJUZG1KdUNUYm9STldxWDgzTmJIR05ZZGo0UGthb19RakhfNm16U2o5dUNzT3RwLVRtYkhQV0ZtNXZCdEZSOFBscWFrcE9VdjhfTTRuOU8welVhejFQZFJrTEp0eUVEaXcyWUxrR1ZFajdMSGtpcG16X0hKNWY5bS1KZ25RaTNEWmRXT0hjby1hbWZPcWsxVmpiRlRVcTdoWmhMcUxyaGJ2Uzdwc3c0RUFiU2lfNENsTnY1X2kyOF9IdzRsR21VejFCcU5IOUU3NkJhellaaUJLVFZHdnF5Vmh5eTZfYUlOSDdJeldoUzA0UnBHVThjQnZEd2NhaGF6MlVWdlZZMHUyZ0F1amlLakZDV2RlVy1HYzU5TzV3WWpPcVhkS044blJld2FFZkJ4aDhn?oc=5",
           "outlet": "The Times of India",
-          "summary": "Anthropic's artificial intelligence discovered a vulnerability in next-generation encryption, prompting the NSA to urge organizations to upgrade right away.",
+          "summary": "Apple, Google, Microsoft, and five other major technology companies have supported a United States government initiative to improve encryption standards.",
           "about_india": false
         },
         {
-          "title": "Accenture and Jio Platforms join hands to build a $480 million AI business",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaTNSdlVnWjBuYWZSM0tEUnN0dDAzYS1LODFyVzZwS3RQWDUzV2RpUjdLYXd0SW5YZVlzSVFaRmJCQXlqcUhMSVhpbWxDLUJEUjA0enZaYjNnVW8wNWVJOGE3MncycU5LeHdfUHdvV2hQWXNXT0lEMno2MW1nQTk3WUdJeVEwSzFrb080dnBMMVlNUXlfRkRucTdGamhacTA5T0ZLWXNBVmVsV0pyem1OdmU0Z2JpSG1FcDN1NzNEVGUxSXF6Z3ktREdILXFoUlJGa2JBWjBIa3JRaTlQNFhJTk84QmF3Y3VDRUFQY9IB8gFBVV95cUxPWk5KRHlYRUdQQm1WWWRtMW5RbGVkcjI1aWVRc0VzckNWblE2S0RmcG5zc0FaTWpnTnoxWFFTSWVXc2p1QVlpQ01YVkVDem85QWkyUDA0OHRxaEVnU0RoaGtubVRJOXd3UDlyRWRvb3lHTm1GbzBtYXpQTnZnQVQ4U2E3UG9BT0JTdVVveUhTR0NDZGxPYmN5V3JaNUQ4VXFoOVYtM3ZZTWJQOFFyUFRVUmlwUDdya1dWUE44WnVVVHE0M2EydXM0amtWb1o5TTR5Q1hCZ3lMNjQwQ1VyT1V5UTE4U1VMcjNfSEdfZnhkcDN4dw?oc=5",
+          "title": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQc3lPNWdqbUVycmgzR1ltblQxUXNkcEw4b3Ixcmx0R3BWLTlmaHJ3QzV0UzliNjUzMkh0enNCZjRnQTFISk1ROTdrM1ZKXy1sbDY4MEE0Y3ZPRHdOVWhQS3ZMOG00Mk41SWVBQkZSajljczRzQjliS0FyakR0ZkMwSnkzRGNNdUFYbGpPMTFEcHVFbzJocHl1WDVzUGhwck8ybzJ1NnZfY2R3NjhOMTZVbHdpQ2o2anBjWWI0SXR5UndzaHhlSDFpaGpFWFExQlFTOWJzMmhXMW1DWDRxTVFTRzFNeWNKZkJsNnlHN0lLZjZsV3VKallwTG1lZkhWTVplOTQzYzllUTdTSHZfZW9mQWF6eUZLY3ZIbjczU2xwZk5YazFRcTlwallWN2d6LUQ3VkYySlZlWFnSAb4CQVVfeXFMT216cUozVWZuOWl3akVQMldqRGJqY01hbWNmdTNtWDBRX2NYdmdIOUxzOV9mRHVuSHNObjFQTElZZ0k3Q2cxT0RidGpOdWdEeVpoUGpNUkVreC1BcENJX1FPZDFSQVN4Nlp3elQyTElTN3dCRHJUTml4U3lyamVCUHpRX0ZpMmVZdzhURC1ISEhvR2FtYVcwYnFYeFBiUG5xSC0xVTdUWW5ibFlzbnBSa1NHYVdaWU5sS0JWSHJuOFBWcUtHbEVfNm5tLW9ENEN6bmpESDNtUHhVS2QtaDllc19zbVVlaFdxNU5RUUluZTlmX09NdUYwcFVYTnhoQmQ0cE10V1JoVHQzQzZUUXBCZFVuWTBQZTA2SmtmUE9TYlliemc5OTBKQWtBeDJWM1U3UnlaNWhlaEN3UzdOb3dn?oc=5",
           "outlet": "The Times of India",
-          "summary": "Accenture and Jio Platforms are partnering to create an artificial intelligence business valued at $480 million.",
+          "summary": "DoorDash reported that hackers utilized artificial intelligence tools to gain unauthorized access to customers' contact information and home addresses.",
+          "about_india": false
+        },
+        {
+          "title": "Elon Musk's Starlink Says It Is Ready For India, So Why Is The Launch Still Delayed?",
+          "url": "https://www.timesnownews.com/technology-science/elon-musks-starlink-says-it-is-ready-for-india-so-why-is-the-launch-still-delayed-article-156608962",
+          "outlet": "Times Now",
+          "summary": "Starlink states it meets India's security standards and is prepared to offer satellite internet services in the country. The launch remains on hold because the company is still waiting for final regulatory permits and spectrum allocation.",
           "about_india": true
         },
         {
-          "title": "What Is Ether? Deepinder Goyal's AI Platform Can Build Apps Without Coding",
-          "url": "https://www.timesnownews.com/technology-science/what-is-ether-deepinder-goyals-ai-platform-can-build-apps-without-coding-article-156605472",
+          "title": "Your Mobile Recharge May Cost More In 2027: Jio, Airtel And Vi Likely To Hike Prices",
+          "url": "https://www.timesnownews.com/technology-science/your-mobile-recharge-may-cost-more-in-2027-jio-airtel-and-vi-likely-to-hike-prices-article-156611658",
           "outlet": "Times Now",
-          "summary": "Deepinder Goyal made Eternal's AI platform, Ether, available to businesses globally. Developed by Zomato engineers, the tool allows employees to build applications, automate tasks, and create AI agents rapidly without needing coding skills.",
+          "summary": "Major Indian telecom operators including Jio, Airtel, and Vodafone Idea are expected to raise prepaid and postpaid tariffs by 12 to 15 percent. This potential price increase could impact mobile users across the country in the second half of the 2026-27 fiscal year.",
           "about_india": true
         }
       ]
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Round 2 in Washington for Jensen Huang",
-          "url": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html",
+          "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-bites-the-bullet-raises-repo-rate-by-50-bps-hikes-growth-inflation-forecasts/articleshow/136441198.cms",
+          "outlet": "The Times of India",
+          "summary": "The Reserve Bank of India raised the repo rate by 50 basis points to six percent in response to high inflation. The central bank also revised its GDP growth forecast upward to seven percent.",
+          "about_india": true
+        },
+        {
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
           "outlet": "The New York Times",
-          "summary": "Nvidia Chief Executive Officer Jensen Huang may face additional questioning on Capitol Hill concerning chips and national security. This scrutiny on Capitol Hill addresses important policy and security concerns.",
+          "summary": "Nvidia's chief executive faced intense questioning during a contentious Senate hearing lasting about three hours. During the session, a senator told the executive that he lacked credibility.",
           "about_india": false
         },
         {
-          "title": "India, US wrap up 'positive' negotiation round; where BTA talks stand now",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/positive-and-forward-looking-india-us-wrap-up-fresh-round-of-trade-talks-where-bta-negotiations-stand-now/articleshow/136403335.cms",
-          "outlet": "The Times of India",
-          "summary": "India and the United States concluded a positive round of trade talks aimed at establishing a Bilateral Trade Agreement. The resulting interim agreement could lower tariffs on Indian goods and improve global market competitiveness.",
-          "about_india": true
-        },
-        {
-          "title": "More orders, stronger demand: India's services sector hits five-month growth high in Nov",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/more-orders-stronger-demand-indias-services-sector-hits-five-month-growth-high-in-november/articleshow/136407155.cms",
-          "outlet": "The Times of India",
-          "summary": "India's services sector achieved a five-month growth peak in November due to heightened sales and strong new business demand. A rebound in export orders and steady employment levels have also boosted confidence among service providers.",
-          "about_india": true
-        },
-        {
-          "title": "Stock Market Today (December 3): Sensex, Nifty Fall After Higher Opening; Investors Await RBI Policy Decision",
-          "url": "https://www.timesnownews.com/business-economy/markets/stock-market-today-december-3-sensex-nifty-rise-investors-await-rbi-policy-decision-article-156603130",
+          "title": "RBI Highlights Benefits Of Listing: Tata Sons Sets Up Dedicated Team To Prepare For Stock Market Listing, Say Sources",
+          "url": "https://www.timesnownews.com/business-economy/companies/rbi-highlights-benefits-of-listing-tata-sons-sets-up-dedicated-team-to-prepare-for-stock-market-listing-say-sources-article-156612142",
           "outlet": "Times Now",
-          "summary": "Indian stock markets initially traded higher before the Sensex and Nifty fell. Market participants are closely watching for the upcoming monetary policy decision and interest rate outlook from the central bank.",
+          "summary": "Tata Sons has established a dedicated team to prepare for a potential stock market listing. This development follows the central bank highlighting the benefits of public listings.",
           "about_india": true
         },
         {
-          "title": "One Nation, One KYC: Finance Ministry discusses plans to end repeated KYC paperwork",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/one-nation-one-kyc-you-may-no-longer-need-to-submit-kyc-documents-every-time-you-open-an-account-with-a-bank-or-financial-institution-as-finance-ministry-discusses-a-common-kyc-system-to-simplify-the-process/articleshow/136408231.cms",
+          "title": "Walmart Offers Flipkart Employees Share Buyback Amid IPO Delay",
+          "url": "https://www.timesnownews.com/business-economy/companies/walmart-offers-flipkart-employees-share-buyback-amid-ipo-delay-article-156612815",
+          "outlet": "Times Now",
+          "summary": "Walmart is offering to buy back up to 14 percent of eligible shares from Flipkart employees. This move comes as delays regarding an initial public offering cause employee discontent.",
+          "about_india": true
+        },
+        {
+          "title": "SpiceJet crisis deepens: Not a single scheduled flight on Thursday, uncertainty continues today",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-cancellation-crisis-after-no-flights-on-thursday-scheduled-operations-remain-uncertain-today/articleshow/136445407.cms",
           "outlet": "The Times of India",
-          "summary": "The Finance Ministry discussed a proposed 'One Nation, One KYC' system to eliminate the need for repeated paperwork across multiple financial institutions. Customers would complete the process once to receive a central number for records.",
+          "summary": "SpiceJet is facing severe financial and operational troubles with only six aircraft currently operational and no scheduled flights on Thursday. The airline lacks the funds needed to pay stakeholders such as oil companies and airport operators.",
           "about_india": true
         }
       ]
@@ -90,39 +90,39 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Delimitation, women's quota Bills passed in Rajya Sabha with 177 votes, 65 against",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQmgtNWE2MFNRemkyX0U4MnItcTRTQTBEN19kNmk3N3E2SWtaRmdBSC1hQlNUdkJaV1FkM3RSR1A4SThVV0kyMHpOU1cwRFczdFZHcy1XRDJWd1NSM2piYzJqbVRxZUhfX0tZUE1IVXgtY0ZpalFoa2F5SmxvS2x5Nk9WQUpnUnJQSkIzTGdvUUNWSDBGQUdlNmZUWDA1QWxDa1pZRzQydWxCbG5OTnV5UGZkQVB3d1lfZ3NzZ0FjbENSSXp6bzVFWkVmdFY1VzhuZS0xWTRoTFJLY1QwTFE1Mg?oc=5",
-          "outlet": "The Times of India",
-          "summary": "The Rajya Sabha passed the delimitation and women's quota bills with 177 votes in favor and 65 against. This legislative action advances two major political measures in the upper house.",
+          "title": "Parl Clears Delimitation Bill, PM Hails 'Nari Shakti'| RaGa Hits Back| I.N.D.I.A's Limitations Out?",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUmx4cVFmOEdtNUo3ajFQZm1lUTJ3RVN4dWU3UHNUQnk0YU8zUDRkdmFMMDZVWVVfendWcXFfOVBHMHRoSDQ1OWxmWmxoeXA4Vmt5TFdLZjZ1VldsZUNnVGgyNml0ODNtSHJhbXVMUHNkam5Hb2twQUFlTktwRFZKdmNJelU1MEhyb1NjQTVUVjZUNW42cGozXzhRSmwxTWlNa2p1RUxVZlhCZWhWU0xGcWlFNVBuOG04VHozRUQxc3hiSmlUWV9KR0hPSDRHX1dXUEppYUhmTXRHbWtSQVcwUnJMYw?oc=5",
+          "outlet": "Times Now",
+          "summary": "Parliament passed the delimitation bill, prompting praise from the prime minister and a response from opposition leaders regarding political limitations.",
           "about_india": true
         },
         {
-          "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-          "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+          "title": "Rahul targets RJD, NCP(SP), DMK over U-turn; they hit back",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUZFXzlsMkVZS0NNT1UwQ3NPUHYwSl9xN0VRbGxQSGJTSUdzNnhibnByc05XYnFkUzk5Rm9rczJJRmwzQVhlS25BRkhOOFVtb1dRemFWbkZZMC1jWTFtMF9BQzY5UWFOSmxLWXByQ1NlY3pTZjkwNThvUExZcFd2TWdNNHVGVWRZbG9DRlBQcWRyRUhPOGhDYi11QkFLVU9FUG1Nc1JOYy1TVE5qWmJIdGtGRTJNdHJhSnludmVn0gHDAUFVX3lxTE5leWVkTGhNZHppNV9qYTQxaXdCZFJ6ZmJvc2JQNGw3QTZjRlo4ZjQ5OE9kVEtBNUxEeXBjdm5BWHIxQTFqeERDQVJFQ0wxRTJuYWR5LXFYSGx6ZGtTNEEySmdITHJ1czl3NExWUk5CTTZCY09QUVg4R2RNZDZ4cjJ5eERXUHlJY1hwbGR3VURNdlhtd0pCUFhEMHFobVRIazZwczJmbExjNGtzdlFGQ25TX0hxUFkwTnVOT3djNUhwc004dw?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Rahul criticized several political allies over a policy reversal, leading those parties to issue their own responses.",
+          "about_india": true
+        },
+        {
+          "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
           "outlet": "The New York Times",
-          "summary": "Supreme Court justices discussed state and local prohibitions on AR-15-style rifles. The panel faced difficulty establishing a proper legal standard to evaluate if these restrictions conflict with the Second Amendment.",
+          "summary": "Recent financial filings indicate that a super PAC supporting the president spent nearly all of its funds on midterm election defeats. This leaves the group with minimal cash reserves as the administration enters its final phase.",
           "about_india": false
         },
         {
-          "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
-          "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
-          "outlet": "The New York Times",
-          "summary": "Congress passed a bill enforcing transparency regarding Epstein files, sending the measure to Donald Trump. Republican lawmakers bypassed party leadership to bring the legislation to the floor, overcoming previous administration resistance.",
+          "title": "Congress Gets Its 'Captain' Back: Amarinder Singh Rejoins Party Ahead Of Punjab Polls",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWowRlg3cWVRRTVvUTJudW9iOFE2Nk15SklkdERNWm55MTRqOGhTM2JMWnV4WFZJQ2NnNUExNVdBUzlKMXVaeWg4TFNoUlY1allCN21jS2Y1VU96ZFBhR2NkRlZ3T2lPQWVzZUI2N0preGFxY25vaTZzb2x6Q2VKVmh6eFNBOG82RllfUnA2QjVRcjJ5a0lsXzlVWTByQmdWZ0JuWWkwSmxPeDZtaDVWckpZRGJFS2dkTHJZS1JJN1VlUGg5eEpxWlVZR2VMSjRh0gHWAUFVX3lxTE93alhsLUhNendOc3k4dEZkU1lWQkNna1dmbmJjNUxMZWpqVkJhM296T2NWNDFCRk52OF9uc0FIRzRMTlVqd3NkSmxhWlZiRVFTWjJXVE1HMGpWSTlieTJ4RzNJN3hXcjNEU3o1SWdxNTZmZFQ2X2Y3aDkta1ozcmpDOEU5VmRhdW5XNE8ya0NYd3NxLUhrWlFoSWlxUWdNQXBIb0NPcUpBay1oVzhsNEVjZGtjU3d0V3pheFIzWTRKdXFQY3haZG5RbFo3S2lLWW4zMGVJQlE?oc=5",
+          "outlet": "Times Now",
+          "summary": "Amarinder Singh returned to the Congress party ahead of the upcoming Punjab elections.",
+          "about_india": true
+        },
+        {
+          "title": "Democrats just secured 260 House seats. Here’s what that historic majority means",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHNzZ1hFQUZhZmxzOG1qT2FHNlJSdlhELWdNS05UcFhBd1c2MF8tb2FJSXdxSTI0R0xsam5TT3pvRkp6N1Iwak0yTXhOdUpjRE9pX1FSSGZ4V3pBMzM1cmJJdDhIdVBWdm5saGNqRnk5OVplYXpTbm4yZzlVT19LczZuMA?oc=5",
+          "outlet": "CNN",
+          "summary": "Democrats achieved a historic majority by securing 260 seats in the House.",
           "about_india": false
-        },
-        {
-          "title": "Jailed Engineer Rashid’s delimitation vote triggers political storm in J&K after records show he switched",
-          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQOGc4WVZ4Tlk4T3dCNTJKYnB1LVdqTUxMNk93VFVjZmxZNHFfOVh6d2FPanNfeVNPcGpXVDNjMjA1R0diTVRBVkdBcTljYWd3Q1l0c21pQmVubHJ5MW01YTFlWlV1VGhkTC16dEtrZ0o0MDJSenBob28ybFZrQUpOaFU1VXBXbzYxREUxcHh2WERWTThuX0FjeXdrWmxkb2MxTHd3QTZUR21YcGFjTUFoM1oyVldHcURfemlsSWlKUlVVTHVCVW8wM09vTm11ZzRrRXI3eWpWdHM1NXh4UFZEYXZBSDk2bGtvbzRDQzIyaHM3WHM3WVF1cmxLMjVaZXlpX1hyY1lYS3dxdUhYNnhoM3EzeUJOaWF1c182R083S0NFVTM0NE5EeHQwUEljNG1NbURBd3RKcTBxMndrWGpic2JzUHphZjNiSEs1c3dxbWNQY3R00gHaAkFVX3lxTE9wUHR1U1dwbGU2TlEwOFgzRktmcUQ5YW5wSVhuOGdwYXY5ZWNhQnhXSXFhV0Vzc2NiTmh5aGR0Nm1zblF5UGctRmszZTZXM3hxQkFQWHdiWVZrMWxNTk5YZW5lZ0Z6YmlWcWpnVndrQ21ZN2hHRXlUQU52ekZhVHJRb1AwTU5yNU5oMzhVRjV0U1ZlRHFVVTlIcGZOVVp6aDdKYzg0QlRXLVNkS05FVnNIY0JqZXA1dmVNcjdVYm5KUUdsV1ZXTjR4LTJvSzVvZUxxREQ5MnFITUZMVmhWc2ZTZHFnb01IZHE3dS1nTUF6V2NsWVV4cXpyVkpKaXpmYmdTUXhMYlF1U08zeHdaR2VxbU5yaDFTMGNybGdyT3RWdWpCWkVOdTZfVUNhSHpGT0lxMmVoVlE3TG83MG1YaVFZR1UtUkVQQkNPNl8wT3Fxb0VlV284UEpmTUE?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Records showing that jailed engineer Rashid changed his vote on delimitation caused a political controversy in Jammu and Kashmir. The shift in his recorded stance has sparked intense debate among local political factions.",
-          "about_india": true
-        },
-        {
-          "title": "‘Kathmullahs Pressured...': Amit Shah Slams Cong In Rajya Sabha Amid Uproar Over Delimitation Bill",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ2U0UjNMT0NlbWdiWUI2ZzNqUjNSYWtRS0xNTTRZdy10Szl6eWZlb2w1bjJMUEVTUTFvLTVhdFNEOWhkZ2lPQnc1czlaRC1pTEliazVFYTBxeGJoUWhpcHg2d3JKTFR0cUpJbXE4UXBJSkh1NTd5M2NRSXZBbDZnSldFdnQzaWg4UHZWNHdITmNJaUVzS3RaZWxVcU9BS0E3YjliRXdLdGZxV2ZNbkpaWXJJMV9ENlUtODhsWG1Uc2VBVmdIT0JtZU9UR29pSTdnZnFBM183UnpZYllLUFIxVzJldEJwdjJUMy1vcE5yOTJXVW4wYnBN0gH8AUFVX3lxTE1scTRmZy1DcFBKbzdwZnI0RnVGR0lrUDMteS1kU3U0bzBwemx5NWk5LUlmX2ZJRzRuY1I0MlhGNHNIOEtwMTlCUjJSN3NRX3dlN3REZXN2UWNZN2hjbVlvRVhjZlhHNlBfNXFPUnZ2bUFEbTBfeks4ME1XVnF4WmVPd1F0UHFOZlBpVlUweUJoTkYzdy1fcFV2NGtsWWl3MVBra296d1FVY2gxWWtkcjRWYkhITDd1ekVSbHIxS2Fmd0c5TW5TYkVmODlwUEltVFBvRVByVlZqSkM5Y3BYeXV6SU80NVhrVlk2QWdNZkdtVU02WWFrcTA0S3N1TA?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Amit Shah criticized the opposition Congress party in the Rajya Sabha during a turbulent session concerning the delimitation bill. The remarks were made amid significant uproar and claims regarding external pressures.",
-          "about_india": true
         }
       ]
     },
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "USCIS Fills All 85,000 H-1B Slots for FY 2027",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHdDR3BGY09IdFB3T0owWndYNWo1M1QzMldNSU02RUtXUmVwdDdVVjM1emVnRGNjeU81TS1mMkRfOGxnRWlpbmdCaVM4OU9xUkw3RXZjb09HQjhuVnlFNndDY2kyaEdvQ1B2RFotSFVJUmJrdWYzRm5vSnNOM1VCZF95WQ?oc=5",
-          "outlet": "Wisevoter",
-          "summary": "The relevant agency has reached its limit of 85,000 H-1B visas for the designated fiscal year. This means the cap has been fully met.",
+          "title": "U.S. Senate Rejects Effort to Block Fixed Stay Limits for International Students",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHluYk8xMUZ1YjA0LWUweTI3TEl3UnE4OTNXSVhtLXFGZzR2dTFkRXJIcW5YY3AtLVhFRGZ3LUFRcHlMRlZmcUdNNTNsSEkzcjY0eHQyS3dZdmxqazRHeE02TVpPZlVILV9FSmlXRVdsblliR1RiZEhEVDlBM3ZRR2tIX2lHX2M2US1IX0tHX2FYT056dDhTMkMwWGFSRTN0R0dseS1vWUI0dmFi?oc=5",
+          "outlet": "INDIA New England News",
+          "summary": "The U.S. Senate voted down a resolution that aimed to prevent fixed stay limits for international students. This decision allows the current policies regarding the duration of stay for foreign students to remain in place.",
           "about_india": false
         },
         {
-          "title": "US Senate rejects bid to permanently bar fixed-stay rule for international students",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdUxoWEIwcWtiOEh6QkVYX3BnMy1mZnltUG55eW1Rc0Y1eW96Z1p1bndPSjdSeWhHdVo1Qmk5SXNxMWlBT19tajdXUFVSaWU2RmxMaDdWdnRSU1ItVnRrQWkzUV9BMVlMRW51RDl2OHpPQ0VsZ1R2NXRHVHNURWlPRGhkOC1zVDU2NVhpSUNUbmJNdHJXZG1lOTNLaXppeW54dVRZcVJ1Qm5SRlRGQ1l0bEMzOGhoTjBCWXVKeEp6Z9IBvwFBVV95cUxNdUxoWEIwcWtiOEh6QkVYX3BnMy1mZnltUG55eW1Rc0Y1eW96Z1p1bndPSjdSeWhHdVo1Qmk5SXNxMWlBT19tajdXUFVSaWU2RmxMaDdWdnRSU1ItVnRrQWkzUV9BMVlMRW51RDl2OHpPQ0VsZ1R2NXRHVHNURWlPRGhkOC1zVDU2NVhpSUNUbmJNdHJXZG1lOTNLaXppeW54dVRZcVJ1Qm5SRlRGQ1l0bEMzOGhoTjBCWXVKeEp6Zw?oc=5",
-          "outlet": "Social News XYZ",
-          "summary": "The Senate voted down an effort to put a permanent ban on the fixed-stay rule affecting international students. This keeps the possibility of such regulations open.",
+          "title": "Labor Department launches nationwide audit into H-1B visas",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sVDFxOTlQbS1SOTFvaHRUeS1BWFo5T0lKWjlGWHFPeFVKS1VoUE1NZWdZWWlnSWJncC1ER3VRSG55NmpsMmZveDBWb29zRkFLa29PSzNR?oc=5",
+          "outlet": "Fox News",
+          "summary": "A nationwide audit focusing on H-1B visas has been initiated by the Labor Department. The review is intended to examine compliance and practices within the visa program across the country.",
           "about_india": false
         },
         {
-          "title": "DHS Proposes Ending 60-Day Visa Grace Period",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWFRTjJ3SEIxS2ktMGZlYnNBV1RfaGtuZkJUNTZvb21TMTdFMDRnbmsyX2x3angwdDhmNVNncW9mMTlINFllMkhkT2d6TnBKdUI5OTgyM2RwZVQzSWtsNEhMd1pLekFZZGF6OWU5MG9oU2dDTmRLN1FsWEhfcTgxVzJ4OHcyMVRPcHhjOERnWQ?oc=5",
-          "outlet": "Wisevoter",
-          "summary": "The Department of Homeland Security has put forward a proposal to eliminate the established 60-day visa grace period. If finalized, this change would alter the timeframe allowed for individuals after their status ends.",
+          "title": "IBM’s Discontinuance Of H-1b Visa To Foreign Staff Hits Indian Techies",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGt3RURaMGpUeEliZ205Zy16WEp3S2pxWUFIajU4dHhweVFtb2twcFhMaEs2X1MyeGNtUVVwYTd0eWVkX0p6X2daY25aRkNSU05ac1o1MmNOVXE1MEtCdXZ5OE5PWEpYRmhFWmZleXV6Q3AtWWIzZTRYX25hRDNER0hZbE96WUlkSkp6T2FPaVpRcDJVM1ItN0ZIMWI4RWdBUG9B0gGnAUFVX3lxTFA2ZHRtZjFEWmlwRmo1LWkwUVhqQ3ZrOTBCeDZ4OHZ3cnR1Sy0zTVFOenJ5U3VvVHNOb1g1Yzkzam13OS05dFc3amNrYlFsLU9uR2VoaHFFVjdQcVdsd2ZERndZcWxaTzBadUlVLVQyTWM3NkFFcTFkX3dMTXBJZGM1bWJRLTdVdHhISzN5aUxVdHFVb1AwUWdmQzlheDhBT1lNd25FZS1n?oc=5",
+          "outlet": "Daily Excelsior",
+          "summary": "Technology professionals from India have been impacted by IBM's decision to discontinue the H-1B visa for its foreign employees. This shift alters employment pathways for Indian tech workers who rely on these visas.",
+          "about_india": true
+        },
+        {
+          "title": "US releases official costs for sponsoring foreigners to work in country",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkw3YmpXdlZtN1c4TWVFUERNbjZieFZlUmxIbnR1ci1NZzZZTDhsMW11ZVVONG9KNk53WndVSWMtYk0tVTdnRXhhR05UWlBXb1RJUUpZT2RZb0h3RFRNWW9EMFJ6NTdvdU05d2QwaGEzMVhhOWUxWU9NTEdOSmk0ODRzb1B6ZTBfUGkzcTB5YmtDcUxU?oc=5",
+          "outlet": "Legit News",
+          "summary": "Official pricing details for sponsoring foreign workers in the United States have been published. The release provides clear financial guidelines for employers bringing in international talent.",
           "about_india": false
         },
         {
-          "title": "Microsoft, Adobe blocked from green-card program amid visa fraud crackdown",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaFpnekprSExBZmEzZmJyVzlmR3ZMQUFFM3dOSEw4cmNNT0hFbFY2YkFrSHFtZEVZWTZQTTlwWHJqeWQtRjY0QzJGT1VnVEdtTUhkcUxFZGNYc3AzNDQteUtkY3o0ZHhRUjFTUFhvQUhxUlNPMkFrcjBaUlpUTU5HVzEzQjJ6TDRDeGVUTElVNG1yOElCU0JDWFp5YXZhYmVYeU94di1rMXdOQjFjMnh1b0NxN1Fval9mVXc0MW5RZ0xyWnJjTzh6dHdfWGFSaEcxTVhpNXNxUVNxcWpuQjkwb3hfb3poaEtqdmhraGc5VHhRQUVEczJxVmI1dGJKbG4xX3dVeE05MTVXazJZX0ZYcGhINmlmemNHUXhNSXdSLUZkWHRxZHpWVXRVRQ?oc=5",
-          "outlet": "KATU",
-          "summary": "Certain major technology companies have been prevented from participating in a green-card program. This action is part of a broader effort to crack down on visa fraud.",
-          "about_india": false
-        },
-        {
-          "title": "IBM job cuts: How H-1B workers can protect visas, green cards by Dec 31",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbG5hZlM3VE5jallCRGxpR1NVMjY4VkhqX0p6XzJwVEdUZGdkdlpJT3ZsQXpYUWE0ZE5PYzhwVGFTNm9lTmoxOTBLVEhxb1JxLTlNZTltNV92TXVIUjFpMVFEamVNQWU3T1V5UHMyZnA0eTFmd1RqdmVqUFJESmlyaFpwNkVxZjJpc3I3OHFHUGlEN050cXo3SDVsc0RsNnFRUUZXS05CdlIybmY5SUhmak5BczJPcGFIN1dtR1NSVHBwc2pBMk5TYWZMZU1BemFB0gHWAUFVX3lxTE56NWczNW9sejZIR2JFbDJpR1dfbGtlWC1ES0JOQzc2V0s5MnFmM3JRa0psTXVVLWt3Qnp1VUVSa2UyTy1EdWxTRHkzWGxycWd5bno5Nl94QVpOMDMyOVQtWnNiS0FjN21LZDFHTWJVTlF5N3J2VFZTcEJUeldFb2QzU1pmb1pVT3o2dmp0LUVWWHE1NHJjbzZBblU1WmpvQm0wR3ZsdDdWLUVsOENreVdEbl9FeUloT2VlaWRyWGdFa2l4dHZ0dUNDTkI2M1BpcGJpbmsxSHc?oc=5",
-          "outlet": "Business Standard",
-          "summary": "Guidance has been shared on steps H-1B workers affected by recent job cuts can take before the end of the year. Following these actions can help them protect their existing visas and green-card applications.",
+          "title": "EAD Automatic Extension Rule Faces Class Action in Boston",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOalYtYWRwSWRQdkN2STZ3WldjT0tray0tMlJfWXFrVkhMYXRxY29sdXp3V3pxVGFKSUtvRE9VcnpqNUVaWk9PV2p0U2lsVnFUQklHeVJJZXlxTndhVFdFclFkZzJvR2VYblljQi02R1hVY2RYUUtrM3dhamFseHdnM253VXc2NGpEZ1E?oc=5",
+          "outlet": "immigration-analytics.com",
+          "summary": "A class action lawsuit has been filed in Boston challenging the rule concerning automatic extensions for Employment Authorization Documents. The legal action addresses ongoing concerns over work permit extension timelines.",
           "about_india": false
         }
       ]
