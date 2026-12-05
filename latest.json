@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-04T13:34:10+00:00",
+  "generated_at": "2026-12-05T13:33:28+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
-          "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+          "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+          "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
           "outlet": "The New York Times",
-          "summary": "Nvidia CEO Jensen Huang faced intense questioning during a three-hour Senate hearing regarding an affair with a woman linked to Chinese intelligence. The executive struggled to answer questions during his first public accounting of the matter.",
+          "summary": "During a closed-door meeting with House members, Jensen Huang revealed he met with a woman connected to Chinese intelligence following a May trip to China with President Trump. This disclosure offers new insight into the chief executive's interactions during that period.",
           "about_india": false
         },
         {
-          "title": "Apple, Google, Microsoft and five other tech giants have backed a US government call to upgrade encryptio",
-          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNVGZXbDcwYjRoSkhnZlB3SFdRc1MtQjhsa0FVTzdyVVBQYWJFWDB2cVRRM285S25YTm1lcnVWZW5pUFhueXlhT1hpeFMzcXZwdzJIbmdzSjV5UUlqUGw3OEM1WXo0SHNaRUhtY3NjS0pzcnlCTDVOaGtYM1hDTV9pXzZQakx0RTVFUkVMelhSUU1VQWZ4a1UyNlBVQXVlb2ptZm52WXhxRU9xU0syWUpxNTVlNVRlS2l4UW1zRUl3YlNINmt6Ukgyd0xKbUpENjV6NG45NDhmZzN1bzAtemdQMjEyamlMM05WZEFnQjNHMl9rd1dRSndJVWZQOU40a2VHQzhiQlQ0UzE3S2hUcXlEVl9MNmZHTzdGS2ptb2FfTExCRkFFUnluclAyNDlkVU96bTBCUHNLTUZvV1ZQMDBRTWd2Zm9mSXpEaHZMTUphM0hfY2UwN2tvUmFuWkZYTEZHR05WSjNGTDV2QVJZMXZLc0laSG1xQ29Yc3ZkcG1QbHBpc2I2bVpNNExBcHpDOFRONDJ6RGg0UE9fSy1aYmNoWm9OS1HSAaoDQVVfeXFMT1NqWWlOaFJldjJFWGZObm5iZlZIWTJKc3lPR1JyOXFkNEJxamd0NnYyb1luODMtamR6Y2FIdnJhcWlZM1FDLVBQX2RYV3FhQXdhamx0Zmg0T0dLVGtnLWdLbVpMR0RPSGMwTTV0X2tZQV9BcHpLUzdiZUpBMUZXcTJUZG1KdUNUYm9STldxWDgzTmJIR05ZZGo0UGthb19RakhfNm16U2o5dUNzT3RwLVRtYkhQV0ZtNXZCdEZSOFBscWFrcE9VdjhfTTRuOU8welVhejFQZFJrTEp0eUVEaXcyWUxrR1ZFajdMSGtpcG16X0hKNWY5bS1KZ25RaTNEWmRXT0hjby1hbWZPcWsxVmpiRlRVcTdoWmhMcUxyaGJ2Uzdwc3c0RUFiU2lfNENsTnY1X2kyOF9IdzRsR21VejFCcU5IOUU3NkJhellaaUJLVFZHdnF5Vmh5eTZfYUlOSDdJeldoUzA0UnBHVThjQnZEd2NhaGF6MlVWdlZZMHUyZ0F1amlLakZDV2RlVy1HYzU5TzV3WWpPcVhkS044blJld2FFZkJ4aDhn?oc=5",
+          "title": "Days after NSA warning, Google and Mozilla stops using widely used encryption standard over AI threat",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOR1k3c2R0N25DbUFObGVxYzlHZ1g0UGRmRGVmZVdyc2o1UnVhY2loZmdIT1NQV09tcnJ5N2l1ZHhPT3dxYmhkV050emNPRWtTYWJSZGFXUFJIeXplMXpIY1NpTk9aeGdRajZxNkl6UHI1bVNYeVlsZkFrY1hfX3phOHdaSG1fak1wVEZGVmZzTW9zeHAzbnl6dkVtd25Jd3pFYlk2WmpUb1lFNjQ5Ym1yWm1idk5mRkRKaXVrRW8xQlFpMnFqaFNpanRMOGEtSEV3c3U1aWt6bE9ZYnlzbmlQMXpLaF9CM3B6bnRPNnRocy1ZTURFbmtpR0R6S29uaHhPUXJsN1c1ZGhKU3czMWJCUNIBlgJBVV95cUxQNUt2ODlVckpwTTZlZ0F1a19aOFFXZlozb2pWLTJmMlRQQ2lucGZXNFZVWmVPRDJYdzJwa3VIejFWS3J5bXFDUjVyQXJiNTZERm1Sb2FZZ2wxc1doX1gyR1dPZzNVaFFIT1UxZHNIME8yM2t1RUFMcmdVSkNfTFU1SWZuMDg1UHFvZVV4UVFtLWZ0dWkteUI3YzQ0VGN1Y3ZDSjlWLWxSX01ZTzloUnYwamtlSlZhaUd0UW9uelRFUkdkYWlFNHZsWEdZT1pMQ1NBVXhYY0o0andQNFpQWDd0Rm5wZXVvaHYwUk13NzdUODRzbU9SNG5RVE1LR3FJTm4zbElDcmlUMVpoYmFfMGRUald1SFlSQQ?oc=5",
           "outlet": "The Times of India",
-          "summary": "Apple, Google, Microsoft, and five other major technology companies have supported a United States government initiative to improve encryption standards.",
+          "summary": "Google and Mozilla have stopped using a common encryption standard due to potential artificial intelligence threats, following a warning issued by the National Security Agency. This shift alters how these organizations handle certain security protocols.",
           "about_india": false
         },
         {
-          "title": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what",
-          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQc3lPNWdqbUVycmgzR1ltblQxUXNkcEw4b3Ixcmx0R3BWLTlmaHJ3QzV0UzliNjUzMkh0enNCZjRnQTFISk1ROTdrM1ZKXy1sbDY4MEE0Y3ZPRHdOVWhQS3ZMOG00Mk41SWVBQkZSajljczRzQjliS0FyakR0ZkMwSnkzRGNNdUFYbGpPMTFEcHVFbzJocHl1WDVzUGhwck8ybzJ1NnZfY2R3NjhOMTZVbHdpQ2o2anBjWWI0SXR5UndzaHhlSDFpaGpFWFExQlFTOWJzMmhXMW1DWDRxTVFTRzFNeWNKZkJsNnlHN0lLZjZsV3VKallwTG1lZkhWTVplOTQzYzllUTdTSHZfZW9mQWF6eUZLY3ZIbjczU2xwZk5YazFRcTlwallWN2d6LUQ3VkYySlZlWFnSAb4CQVVfeXFMT216cUozVWZuOWl3akVQMldqRGJqY01hbWNmdTNtWDBRX2NYdmdIOUxzOV9mRHVuSHNObjFQTElZZ0k3Q2cxT0RidGpOdWdEeVpoUGpNUkVreC1BcENJX1FPZDFSQVN4Nlp3elQyTElTN3dCRHJUTml4U3lyamVCUHpRX0ZpMmVZdzhURC1ISEhvR2FtYVcwYnFYeFBiUG5xSC0xVTdUWW5ibFlzbnBSa1NHYVdaWU5sS0JWSHJuOFBWcUtHbEVfNm5tLW9ENEN6bmpESDNtUHhVS2QtaDllc19zbVVlaFdxNU5RUUluZTlmX09NdUYwcFVYTnhoQmQ0cE10V1JoVHQzQzZUUXBCZFVuWTBQZTA2SmtmUE9TYlliemc5OTBKQWtBeDJWM1U3UnlaNWhlaEN3UzdOb3dn?oc=5",
-          "outlet": "The Times of India",
-          "summary": "DoorDash reported that hackers utilized artificial intelligence tools to gain unauthorized access to customers' contact information and home addresses.",
-          "about_india": false
-        },
-        {
-          "title": "Elon Musk's Starlink Says It Is Ready For India, So Why Is The Launch Still Delayed?",
-          "url": "https://www.timesnownews.com/technology-science/elon-musks-starlink-says-it-is-ready-for-india-so-why-is-the-launch-still-delayed-article-156608962",
+          "title": "China Behind AI-Powered Cyberattacks on CIA and FBI Systems, US Officials Say",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQXJPeHdJRVlKSG1YUkd2MlF5UFpFNEFOSWNDZ1RVc2JNSUR0SGFvYWtZNmRpVkhXWUtRblBfZTJOdm95ci10MmJYMW02Z3JfenNCejlEdUZ2VnU4ck9VaHZoR1AzLUxxM3FKdWtESzdJSTk5cWpGeUNUdk5PcWxYV1U1THM1UjFYUzlYbWp6Y3U0UDQyekNOVk84Nm5oUG5hYzd1LXRnZ193YUZwU3c5NHotbWx3RGlrbW4zRUszajJNNFk4aS1DYkd2ZFp0Z2JwUHfSAdcBQVVfeXFMTlZKVG9PbkoxdDNKTl9ZSXZuQ1pUdnlaaFQyTkYwSDRTMDFsV2Y4OFhJU09kSzMwNmt3U1NCZTFuRkJYWjItQW9vYnJ0UENKNlhIc1pMS2p5aXlaUHhpcUZ3N2pXVnhvNmNzS00wUmhzNHcwOEpRV2RfbUVmeVM1bl9zcHFKdS1selppR1JMSzktdU5wZXBIai1PbjhDWTZrZ09HU0pwdkFMbnNYMzE2WkIyajN4emkzUGxidmxnUkJzZ1Y1MXNNdERGQlNsdnQxU3hyaHdlMWs?oc=5",
           "outlet": "Times Now",
-          "summary": "Starlink states it meets India's security standards and is prepared to offer satellite internet services in the country. The launch remains on hold because the company is still waiting for final regulatory permits and spectrum allocation.",
+          "summary": "United States officials report that China is responsible for artificial intelligence-driven cyberattacks targeting CIA and FBI systems. This attribution highlights ongoing digital threats between the nations.",
+          "about_india": false
+        },
+        {
+          "title": "Meet Ryan Nene, Madhuri Dixit's 21-year-old son, as he enters Silicon Valley, gets Y Combinator backing for AI startup",
+          "url": "https://timesofindia.indiatimes.com/world/us/meet-ryan-nene-madhuri-dixits-21-year-old-son-as-he-enters-silicon-valley-gets-y-combinator-backing-for-ai-startup/articleshow/136457100.cms",
+          "outlet": "The Times of India (NRI)",
+          "summary": "Ryan Nene, the 21-year-old son of Madhuri Dixit, is entering the Silicon Valley tech scene after receiving Y Combinator backing for his artificial intelligence startup. The support marks an early milestone for his new venture.",
           "about_india": true
         },
         {
-          "title": "Your Mobile Recharge May Cost More In 2027: Jio, Airtel And Vi Likely To Hike Prices",
-          "url": "https://www.timesnownews.com/technology-science/your-mobile-recharge-may-cost-more-in-2027-jio-airtel-and-vi-likely-to-hike-prices-article-156611658",
-          "outlet": "Times Now",
-          "summary": "Major Indian telecom operators including Jio, Airtel, and Vodafone Idea are expected to raise prepaid and postpaid tariffs by 12 to 15 percent. This potential price increase could impact mobile users across the country in the second half of the 2026-27 fiscal year.",
+          "title": "HAL’s Naval Helicopter Takes Flight: Can Indigenous UH-M Beat Foreign Rivals For Navy Order?",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVlgtTUtSQzlvcm1JSFNGYUluNmdaY2ViWUxZM29idzRSRzdhTHBadUdPdXFaZ2RWQkQyOVpuc3ZaMWxxOS1nR3BvX2t6NjBoQmp5TXBSUTk2a3RmR2lTRGFjLUNWcjZnclFfajBpNE1FQUtSdi1DaWRMRnhHc3FmQUFJdHp0ZkN1LWEzUFgwVHFsR1BTRWliYXRZdUR5UklSTEx1TThFNTBTSXdua2VHcm1VSC1FWWdybVZCSTdlNE9iQXljajZ2dHJPZnhvZnRYR20zdHMxLVNQTzNzVWpFYUpaWXd6TzJlUTUyZjFlSWJvR2dYVjlQQU5fUdIBgAJBVV95cUxPNUxmUnRDeVU5WW1zVnRoNXVoWHZYQk1PQjdya1c2UmdoTFJJQkdCSDNhRERBX08xN042SkFMcFNLTk5aM1ZTcEtHT3p3WjhqdElSV2ZQVUloMnNNYmlaZVBnWXpLM2M5QWx6QWFPMC1OdGxjdUZqYUlDTzJReTJZeTlrY2lFTzM5U3hONWltTmVUOXI1WVdxdncycGUxZlh5ZU1uNXkwLVlqSFlyR3FyT2tkZ21jX1JZTFdEaXdnQWhJX3pOY25Oc3RpV3pTcWU0cVFsYk5ZbVVyejhZU1pJdlNuRXN3TE5CeEhWUTllRnNyRUpWTVJKNmR2NTY4YWNv?oc=5",
+          "outlet": "The Times of India",
+          "summary": "HAL's indigenous naval helicopter has completed its first flight, raising questions about whether it can outperform foreign competitors to secure a navy order. The development marks a step forward for domestic defense manufacturing.",
           "about_india": true
         }
       ]
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-bites-the-bullet-raises-repo-rate-by-50-bps-hikes-growth-inflation-forecasts/articleshow/136441198.cms",
-          "outlet": "The Times of India",
-          "summary": "The Reserve Bank of India raised the repo rate by 50 basis points to six percent in response to high inflation. The central bank also revised its GDP growth forecast upward to seven percent.",
-          "about_india": true
-        },
-        {
-          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-          "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+          "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+          "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
           "outlet": "The New York Times",
-          "summary": "Nvidia's chief executive faced intense questioning during a contentious Senate hearing lasting about three hours. During the session, a senator told the executive that he lacked credibility.",
+          "summary": "The House published a transcript of an extensive closed-door testimony provided by the head of Nvidia. This release follows a lengthy questioning session regarding the executive.",
           "about_india": false
         },
         {
-          "title": "RBI Highlights Benefits Of Listing: Tata Sons Sets Up Dedicated Team To Prepare For Stock Market Listing, Say Sources",
-          "url": "https://www.timesnownews.com/business-economy/companies/rbi-highlights-benefits-of-listing-tata-sons-sets-up-dedicated-team-to-prepare-for-stock-market-listing-say-sources-article-156612142",
-          "outlet": "Times Now",
-          "summary": "Tata Sons has established a dedicated team to prepare for a potential stock market listing. This development follows the central bank highlighting the benefits of public listings.",
-          "about_india": true
+          "title": "November jobs report: US unexpectedly lost 6,000 jobs",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlNsamVJOXcyTjQwa1lLUTZ6clFSTjVVUWZPTVd4S3NXYlZfdm5jSTJqQUc3NFcyRnQ5ZGRHNzgzZ25PbFdwY09BMnZlSXpOaENDaVpaaVdXczlPa0NSLWo3WVBtNzJjb0hYY2Z2T2VfUEI2Q25zekM4dURyRHJWY2F5VzRwSkJrSkE?oc=5",
+          "outlet": "CNN",
+          "summary": "The United States unexpectedly shed 6,000 jobs according to the November employment report.",
+          "about_india": false
         },
         {
-          "title": "Walmart Offers Flipkart Employees Share Buyback Amid IPO Delay",
-          "url": "https://www.timesnownews.com/business-economy/companies/walmart-offers-flipkart-employees-share-buyback-amid-ipo-delay-article-156612815",
-          "outlet": "Times Now",
-          "summary": "Walmart is offering to buy back up to 14 percent of eligible shares from Flipkart employees. This move comes as delays regarding an initial public offering cause employee discontent.",
-          "about_india": true
-        },
-        {
-          "title": "SpiceJet crisis deepens: Not a single scheduled flight on Thursday, uncertainty continues today",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-cancellation-crisis-after-no-flights-on-thursday-scheduled-operations-remain-uncertain-today/articleshow/136445407.cms",
+          "title": "EMIs to rise as RBI ups repo rate 50 bps, biggest increase in 4 years",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/emis-to-rise-as-rbi-ups-repo-rate-50-bps-biggest-increase-in-4-years/articleshow/136465716.cms",
           "outlet": "The Times of India",
-          "summary": "SpiceJet is facing severe financial and operational troubles with only six aircraft currently operational and no scheduled flights on Thursday. The airline lacks the funds needed to pay stakeholders such as oil companies and airport operators.",
+          "summary": "The central bank of India increased its repo rate by 50 basis points to combat rising inflation and adjusted its growth forecast. This change will cause equated monthly installments to increase for borrowers.",
+          "about_india": true
+        },
+        {
+          "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+          "outlet": "CNN",
+          "summary": "Nvidia is postponing the submission of an important financial document while it conducts an investigation into its chief executive.",
+          "about_india": false
+        },
+        {
+          "title": "Indian stocks set to surge in 2027? Nifty could touch at 28,500, says Goldman Sachs",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/indian-stocks-set-for-strong-2027-rebound-nifty-could-touch-at-28500-says-goldman-sachs/articleshow/136473804.cms",
+          "outlet": "The Times of India",
+          "summary": "Goldman Sachs forecasts a strong performance for Indian equities, predicting the Nifty 50 index will reach 28,500 by December 2027. This positive projection is supported by anticipated improvements in corporate earnings and a resilient domestic economy.",
           "about_india": true
         }
       ]
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Parl Clears Delimitation Bill, PM Hails 'Nari Shakti'| RaGa Hits Back| I.N.D.I.A's Limitations Out?",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUmx4cVFmOEdtNUo3ajFQZm1lUTJ3RVN4dWU3UHNUQnk0YU8zUDRkdmFMMDZVWVVfendWcXFfOVBHMHRoSDQ1OWxmWmxoeXA4Vmt5TFdLZjZ1VldsZUNnVGgyNml0ODNtSHJhbXVMUHNkam5Hb2twQUFlTktwRFZKdmNJelU1MEhyb1NjQTVUVjZUNW42cGozXzhRSmwxTWlNa2p1RUxVZlhCZWhWU0xGcWlFNVBuOG04VHozRUQxc3hiSmlUWV9KR0hPSDRHX1dXUEppYUhmTXRHbWtSQVcwUnJMYw?oc=5",
-          "outlet": "Times Now",
-          "summary": "Parliament passed the delimitation bill, prompting praise from the prime minister and a response from opposition leaders regarding political limitations.",
-          "about_india": true
-        },
-        {
-          "title": "Rahul targets RJD, NCP(SP), DMK over U-turn; they hit back",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUZFXzlsMkVZS0NNT1UwQ3NPUHYwSl9xN0VRbGxQSGJTSUdzNnhibnByc05XYnFkUzk5Rm9rczJJRmwzQVhlS25BRkhOOFVtb1dRemFWbkZZMC1jWTFtMF9BQzY5UWFOSmxLWXByQ1NlY3pTZjkwNThvUExZcFd2TWdNNHVGVWRZbG9DRlBQcWRyRUhPOGhDYi11QkFLVU9FUG1Nc1JOYy1TVE5qWmJIdGtGRTJNdHJhSnludmVn0gHDAUFVX3lxTE5leWVkTGhNZHppNV9qYTQxaXdCZFJ6ZmJvc2JQNGw3QTZjRlo4ZjQ5OE9kVEtBNUxEeXBjdm5BWHIxQTFqeERDQVJFQ0wxRTJuYWR5LXFYSGx6ZGtTNEEySmdITHJ1czl3NExWUk5CTTZCY09QUVg4R2RNZDZ4cjJ5eERXUHlJY1hwbGR3VURNdlhtd0pCUFhEMHFobVRIazZwczJmbExjNGtzdlFGQ25TX0hxUFkwTnVOT3djNUhwc004dw?oc=5",
+          "title": "Delimitation Aftershocks: Modi, Shah, Rahul, Stalin, Pawar I How 2029 Political Math Has Changed",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWTd0U1VlTE1JMzdRc3ZwNG83NXRmaFByTkJtSkt4dWJ2d29HSi1mTlFjLWhHZXdRZGVuM1E2ZnFmTGprVnJJUkZEcEc4Q2NDS1M1YmgxRHdvTGZHblZuUkxORUdaNkZtb09PNnBuei1kMW81TExrWDlhLWtXU21TMHBYQjRHdnJSRngyRFREeDlGLXNNY1M2d21UbVBMR3ZqNGpaSjNERUlTRnVTNlNOSmMxQ2xGNVdFZ1F6TUpyakwwWEkxR2lfYW9YUElMWHdDX1dTR1JhbUR6bG1lcjFaQW9tVk1KcVpibHE2ZnlkbkZLclpSRXNkQlVjeWkxZ9IBgwJBVV95cUxPUlpXX0tnRkp5YmZLUEdoSXE1Mmp0ZmFNN25mam1nNERDUVV0NkZZZ0hyb3BsZXpxQVZUZ0xXQzFNR1p2ZlJwVjFEaVl0VnVIUllac1F6ZXhKMlFPZEo0TkY3RlBmZUw4dGNnR2hQYkJxS1lnRjN5OEllaDUtQXY0OWNXd2k5d1F1bk0yUHFmRHp0eHpCLWY2eG82Mmlpbi02ZFlRXzNxVlQwZ1M5dkgtSVdQcmN2anRDbXpTRW42MjZ6YXBQYm8wR3RkbHQ3N3ZMQkw3TU9BT3duUnlSV2RkUjZDV3FueDd3Z21FTXJkU19Rd3lodUMyazAtN0hNLU1nVnFN?oc=5",
           "outlet": "The Times of India",
-          "summary": "Rahul criticized several political allies over a policy reversal, leading those parties to issue their own responses.",
+          "summary": "Political alignments and electoral calculations are shifting ahead of 2029 following constituency delimitation discussions involving prominent national leaders.",
           "about_india": true
         },
         {
-          "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-          "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+          "title": "PM Modi To Visit Canada On December 11-12, First Bilateral Trip Since 2015: CEPA, Defence Ties In Focus",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQndYS0RFaUFCWnVjeTBIZ2t5bFRoTThSMzVxaC03aS1MNTJfWnJyb1JNekROTGYwT0tmSW5aeUhkWnFUQmhfUzFOVUp5MVA3V1JTV2tkWkZkdGFJMFhzeWdjZmpVbXVpNVhqaG1SMi1xeHlfZzJyZW1oenpPSjhSSjZGOUlWYWNTOUZIa09fdlhmcTlCX1hwOUtZREdHdGE5Q0pVWDNRckpmRDZJbEhraWw5WG9lMnA5RUkzYl85UXNoSUpsMF9vQnc0T0UxbjNBNDhZQlE2ZGo2bTFSaWYwSEEwN1FJMjBOTkhKSTFR0gHuAUFVX3lxTFBCd1hLREVpQUJadWN5MEhna3lsVGhNOFIzNXFoLTdpLUw1Ml9acnJvUk16RE5MZjBPS2ZJblp5SGRacVRCaF9TMU5VSnkxUDdXUlNXa2RaRmR0YUkwWHN5Z2NmalVtdWk1WGpobVIyLXF4eV9nMnJlbWh6ek9KOFJKNkY5SVZhY1M5RkhrT192WGZxOUJfWHA5S1lER0d0YTlDSlVYM1FySmZENklsSGtpbDlYb2UycDlFSTNiXzlRc2hJSmwwX29CdzRPRTFuM0E0OFlCUTZkajZtMVJpZjBIQTA3UUkyME5OSEpJMVE?oc=5",
+          "outlet": "Times Now",
+          "summary": "Prime Minister Modi is scheduled to travel to Canada for his first bilateral visit since 2015. Discussions will center on defense cooperation and the CEPA agreement.",
+          "about_india": true
+        },
+        {
+          "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
           "outlet": "The New York Times",
-          "summary": "Recent financial filings indicate that a super PAC supporting the president spent nearly all of its funds on midterm election defeats. This leaves the group with minimal cash reserves as the administration enters its final phase.",
+          "summary": "John Bolton received a six-month prison sentence for mishandling classified material. This marks a significant downfall for the former national security adviser who previously served under the Trump administration.",
           "about_india": false
         },
         {
-          "title": "Congress Gets Its 'Captain' Back: Amarinder Singh Rejoins Party Ahead Of Punjab Polls",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWowRlg3cWVRRTVvUTJudW9iOFE2Nk15SklkdERNWm55MTRqOGhTM2JMWnV4WFZJQ2NnNUExNVdBUzlKMXVaeWg4TFNoUlY1allCN21jS2Y1VU96ZFBhR2NkRlZ3T2lPQWVzZUI2N0preGFxY25vaTZzb2x6Q2VKVmh6eFNBOG82RllfUnA2QjVRcjJ5a0lsXzlVWTByQmdWZ0JuWWkwSmxPeDZtaDVWckpZRGJFS2dkTHJZS1JJN1VlUGg5eEpxWlVZR2VMSjRh0gHWAUFVX3lxTE93alhsLUhNendOc3k4dEZkU1lWQkNna1dmbmJjNUxMZWpqVkJhM296T2NWNDFCRk52OF9uc0FIRzRMTlVqd3NkSmxhWlZiRVFTWjJXVE1HMGpWSTlieTJ4RzNJN3hXcjNEU3o1SWdxNTZmZFQ2X2Y3aDkta1ozcmpDOEU5VmRhdW5XNE8ya0NYd3NxLUhrWlFoSWlxUWdNQXBIb0NPcUpBay1oVzhsNEVjZGtjU3d0V3pheFIzWTRKdXFQY3haZG5RbFo3S2lLWW4zMGVJQlE?oc=5",
-          "outlet": "Times Now",
-          "summary": "Amarinder Singh returned to the Congress party ahead of the upcoming Punjab elections.",
-          "about_india": true
+          "title": "The Key Moment of Jensen Huang’s Hearing",
+          "url": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
+          "outlet": "The New York Times",
+          "summary": "During a hearing, Jensen Huang attributed the illicit trafficking of Nvidia chips to China to a complex supply chain, shifting from previous statements. Lawmakers questioned this explanation regarding regulatory oversight.",
+          "about_india": false
         },
         {
-          "title": "Democrats just secured 260 House seats. Here’s what that historic majority means",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHNzZ1hFQUZhZmxzOG1qT2FHNlJSdlhELWdNS05UcFhBd1c2MF8tb2FJSXdxSTI0R0xsam5TT3pvRkp6N1Iwak0yTXhOdUpjRE9pX1FSSGZ4V3pBMzM1cmJJdDhIdVBWdm5saGNqRnk5OVplYXpTbm4yZzlVT19LczZuMA?oc=5",
-          "outlet": "CNN",
-          "summary": "Democrats achieved a historic majority by securing 260 seats in the House.",
+          "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+          "outlet": "The New York Times",
+          "summary": "The Supreme Court declined to halt the execution of former Major Nidal Malik Hasan, the Fort Hood shooter. His legal team had sought a pause to pursue further federal court appeals against his conviction and death sentence.",
           "about_india": false
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "U.S. Senate Rejects Effort to Block Fixed Stay Limits for International Students",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHluYk8xMUZ1YjA0LWUweTI3TEl3UnE4OTNXSVhtLXFGZzR2dTFkRXJIcW5YY3AtLVhFRGZ3LUFRcHlMRlZmcUdNNTNsSEkzcjY0eHQyS3dZdmxqazRHeE02TVpPZlVILV9FSmlXRVdsblliR1RiZEhEVDlBM3ZRR2tIX2lHX2M2US1IX0tHX2FYT056dDhTMkMwWGFSRTN0R0dseS1vWUI0dmFi?oc=5",
-          "outlet": "INDIA New England News",
-          "summary": "The U.S. Senate voted down a resolution that aimed to prevent fixed stay limits for international students. This decision allows the current policies regarding the duration of stay for foreign students to remain in place.",
+          "title": "White House approves USCIS plan to change premium processing for H-1B and OPT",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOU1MS29iYXpoc1lkS21oSVhDZHZwUjBvTU5jWS05bDBMUEl4OUUyVVcydTJjblpvVHI5T05EUEhZRTU3VmgwcHVGU2IySU5vaTV5RU13WGhUYkhiYjRNVVZHMmpKNjZDb2hndnMySHhjUEt0TnpCTWNNalBrX3ZyMjIzNE1HQU1QbHF3azUzcnpGQkhOeVVXTk45VnV3TENGOTlOOGpOaw?oc=5",
+          "outlet": "FlipItMoney",
+          "summary": "The White House has given approval to a U.S. Citizenship and Immigration Services proposal regarding alterations to premium processing for H-1B visas and optional practical training. This adjustment impacts the administrative procedures governing these immigration categories.",
           "about_india": false
         },
         {
-          "title": "Labor Department launches nationwide audit into H-1B visas",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sVDFxOTlQbS1SOTFvaHRUeS1BWFo5T0lKWjlGWHFPeFVKS1VoUE1NZWdZWWlnSWJncC1ER3VRSG55NmpsMmZveDBWb29zRkFLa29PSzNR?oc=5",
-          "outlet": "Fox News",
-          "summary": "A nationwide audit focusing on H-1B visas has been initiated by the Labor Department. The review is intended to examine compliance and practices within the visa program across the country.",
+          "title": "​US Labor Department Launches Nationwide Audit of H-1B and PERM Visa Programs",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0gwclN0T3JGNzBNc1pjbElpWmpPdGhnUk9ZQmtCQ1BEV25nTXRVcEJZa1FvSEpraWxmOUkyQjBEZzM0aHZxaFNpX3Rua1k5UnE2dG8yamQ5T05YMWZ6UWhkb2RkQnFDY2xqY09aTHdqaGdmYjZiZ3Ryd0hLMVZ3MWFpd2xIRGNUZWRfOTBTUEVaX0JlQ3hRQzlxTQ?oc=5",
+          "outlet": "The 420.in",
+          "summary": "The Department of Labor in the United States has initiated a nationwide audit focusing on the H-1B and PERM visa programs. This review examines compliance and practices within these employment-based immigration systems across the country.",
           "about_india": false
         },
         {
-          "title": "IBM’s Discontinuance Of H-1b Visa To Foreign Staff Hits Indian Techies",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGt3RURaMGpUeEliZ205Zy16WEp3S2pxWUFIajU4dHhweVFtb2twcFhMaEs2X1MyeGNtUVVwYTd0eWVkX0p6X2daY25aRkNSU05ac1o1MmNOVXE1MEtCdXZ5OE5PWEpYRmhFWmZleXV6Q3AtWWIzZTRYX25hRDNER0hZbE96WUlkSkp6T2FPaVpRcDJVM1ItN0ZIMWI4RWdBUG9B0gGnAUFVX3lxTFA2ZHRtZjFEWmlwRmo1LWkwUVhqQ3ZrOTBCeDZ4OHZ3cnR1Sy0zTVFOenJ5U3VvVHNOb1g1Yzkzam13OS05dFc3amNrYlFsLU9uR2VoaHFFVjdQcVdsd2ZERndZcWxaTzBadUlVLVQyTWM3NkFFcTFkX3dMTXBJZGM1bWJRLTdVdHhISzN5aUxVdHFVb1AwUWdmQzlheDhBT1lNd25FZS1n?oc=5",
-          "outlet": "Daily Excelsior",
-          "summary": "Technology professionals from India have been impacted by IBM's decision to discontinue the H-1B visa for its foreign employees. This shift alters employment pathways for Indian tech workers who rely on these visas.",
-          "about_india": true
-        },
-        {
-          "title": "US releases official costs for sponsoring foreigners to work in country",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkw3YmpXdlZtN1c4TWVFUERNbjZieFZlUmxIbnR1ci1NZzZZTDhsMW11ZVVONG9KNk53WndVSWMtYk0tVTdnRXhhR05UWlBXb1RJUUpZT2RZb0h3RFRNWW9EMFJ6NTdvdU05d2QwaGEzMVhhOWUxWU9NTEdOSmk0ODRzb1B6ZTBfUGkzcTB5YmtDcUxU?oc=5",
-          "outlet": "Legit News",
-          "summary": "Official pricing details for sponsoring foreign workers in the United States have been published. The release provides clear financial guidelines for employers bringing in international talent.",
+          "title": "Senate Republicans Vote Against Durbin’s CRA Resolution Of Disapproval Regarding Regulation That Changes How International Students & Journalists Maintain Immigration Status",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbkU4aWpvSDBJck45UEJQdVRDSWNPeFprRDQ2NzRXaFhoMVR6WFVQYkxLVXdDV1lqVUtrSG96WUxaa3dqX0lOUGphTE5TbTllLWNGMjdXMUZCSWxUeTBGeWpCZWQ5N25qNGpMNk5kUDdHaGpyb25pWHJxcGc5SktOanpXbHc3WU5zRFBUZUo0MV9SQTdaNXVBYUMxR0U0RTVPOGlZMXFoOWtNbnNRa0RqQVU1a1liLVZ2WV94NUxGNEhMeDk3eE50d1AzZUhkYzdwQWV0Nk1XYW43ZEJsc05NOVYta1d3ZHNRSWQ1TDNIMkRCMTJodUFtUVZFaG9pS3dzbkNaMGpxWGV3c0hwY1R3Y29tdWlRTzFFZ1l4WA?oc=5",
+          "outlet": "EIN News",
+          "summary": "Senate Republicans voted to oppose a resolution of disapproval introduced by Durbin. The resolution targeted a regulation that alters how international students and journalists maintain their immigration status.",
           "about_india": false
         },
         {
-          "title": "EAD Automatic Extension Rule Faces Class Action in Boston",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOalYtYWRwSWRQdkN2STZ3WldjT0tray0tMlJfWXFrVkhMYXRxY29sdXp3V3pxVGFKSUtvRE9VcnpqNUVaWk9PV2p0U2lsVnFUQklHeVJJZXlxTndhVFdFclFkZzJvR2VYblljQi02R1hVY2RYUUtrM3dhamFseHdnM253VXc2NGpEZ1E?oc=5",
-          "outlet": "immigration-analytics.com",
-          "summary": "A class action lawsuit has been filed in Boston challenging the rule concerning automatic extensions for Employment Authorization Documents. The legal action addresses ongoing concerns over work permit extension timelines.",
+          "title": "Federal judge orders release of Princeton PhD student in US detention case",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTVzdHRzcTVyV0ZjZERkYTlLeHpfM21KeG9LNko1TXMwYTU4VUlFR1B5em5QemoxSVRKa0ttN0pqTXo2UGN0OGViZVRqNVd5LS16YkxQMDBqTXlHQWVJREdMWjFWeVBYYXNVRUxJNHVZOThfa25qSTBtRHhmZHJ2cUZmOTNGNUhzSlIxdWlNRnlOVlVKb0ZJRjBzNzRwa0IzODNV?oc=5",
+          "outlet": "FlipItMoney",
+          "summary": "A federal judge has issued an order for the release of a Princeton doctoral student who was being held in United States detention. The ruling mandates freedom for the detained academic.",
+          "about_india": false
+        },
+        {
+          "title": "Trump administration launches nationwide H-1B, PERM audit to investigate visa fraud, examine hiring practices | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbWM2ekNIMW1MVnFUUXhfdVlBR1hWQ0VKT0V5V0Z4d1NVdHJVVkdSbXFsUUFIYW50RFhFcm1UNHVVQVlsT1l6VzNWZmtfVnZhdjlMZkVwaXdibEZreHJhWW9OVl8zWGFUd0ZMVVNFMERRby1HMy1GemdtM0JvakEtaTdGRFlYekJzdTU1MURqQ1RzUlpsVWR5Ty1yNmxINUEtZGhZdDl3TVZwdDJfN04waVhQaGZXZDZGQVB3S3djVTVKTjN4YWIzTVVZbFZ0MXNZMzF2blB2UkEzcWJUSldmV3ZiUk9wUjRzdm9SVVNzdV9PemdoLVFGbUxic09IS2RvVU9fNUNpU3BoZ9IBjwJBVV95cUxPb215TmtlQk9EZXVFZUdOU2k0ZlV2TDZIYXZkVVZFMHNReUh4aXZKM2p6VVZNQllvNzBTT0hDUDkzNEx5bXB0STRsc3NWa2Vyb0NWVG5iNURKQnA2X1ZKSkFCM0VqZHV5VnMtUkJ5RUFOdUxzalh4cnNxSEx1bUNGUlJXUXg1aDNjOXVySnEyc05QemxPVzNOc3AtNzJqVW9wZWR5NHdyZ0t6b2VOaDdidl83WnlMU2VRWFJYeFVTamI0cy1KVlZsV211LVFGNGEtb200M1V0bzdvcllkMllLWExhd21HbWp5ZzlXbjlwODByMXowS1pVU1hpQmNPWHp4VWYtRS1JMlh5QVZobkRz?oc=5",
+          "outlet": "Hindustan Times",
+          "summary": "The administration initiated a nationwide audit of H-1B and PERM visas to investigate potential fraud and review hiring practices. This effort scrutinizes how employers utilize these programs.",
           "about_india": false
         }
       ]
