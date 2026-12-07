@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-06T13:33:57+00:00",
+  "generated_at": "2026-12-07T13:38:55+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "AI Cyberattacks Raise Alarm, OpenAI And Anthropic Rush To Fix Internet Security",
-          "url": "https://www.timesnownews.com/technology-science/ai-cyberattacks-raise-alarm-openai-and-anthropic-rush-to-fix-internet-security-article-156620103",
+          "title": "NSA Secretly Asks Tech Giants To Slow Down Amid Fears AI Could Crack Internet Encryption: Report",
+          "url": "https://www.timesnownews.com/technology-science/nsa-secretly-asks-tech-giants-to-slow-down-amid-fears-ai-could-crack-internet-encryption-report-article-156626990",
           "outlet": "Times Now",
-          "summary": "OpenAI and Anthropic discovered vulnerabilities in internet security technology and are accelerating their protective upgrades. These improvements are scheduled to finish by early 2027 to address emerging cyber threats.",
+          "summary": "Rapid advancements in artificial intelligence have raised intelligence agency concerns regarding internet encryption vulnerabilities and foreign access. This situation highlights an urgent need for security upgrades before existing encryption methods are broken.",
           "about_india": false
         },
         {
-          "title": "Jensen Huang's 'I Don't Know' Marathon Rattles Capitol Hill: 'Do You Have A Memory Disorder?'",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmFkQkdIWlhrWk5MRlZIcGExNl9peTVQT2szYjl3b2lVMnh0ZkFwWkNIbFAxaVRSaWdSdDZlTFNuT2p5ZVdSSUVkZnRNcFZBZ3RQRWFId1o0T24xQjhqNm1ydjFySzU3YkFxQmc2cE5iTE1ScFhmWTg3QVNpdGd5VVVKNlpmaXlGLWRzOC1ZTTk2T2ZLTUZLSDBkXzFTdWQ5TjRDWjFDQWFxYmx6TnBjeXJJQjRoT1cyYjZObThieXhaZk5zdUt4YWpPc3F0MXhaMUlLWWFmQWk4SHNYRm5PczdVQnFGSng40gHoAUFVX3lxTE5WYWRCR0haWGtaTkxGVkhwYTE2X2l5NVBPazNiOXdvaVUyeHRmQXBaQ0hsUDFpVFJpZ1J0NmVMU25PanllV1JJRWRmdE1wVkFndFBFYUh3WjRPbjFCOGo2bXJ2MXJLNTdiQXFCZzZwTmJMTVJwWGZZODdBU2l0Z3lVVUo2WmZpeUYtZHM4LVlNOTZPZktNRktIMGRfMVN1ZDlONENaMUNBYXFibHpOcGN5cklCNGhPVzJiNk5tOGJ5eFpmTnN1S3hhak9zcXQxeFoxSUtZYWZBaThIc1hGbk9zN1VCcUZKeDg?oc=5",
+          "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+          "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+          "outlet": "The New York Times",
+          "summary": "An analysis shows that Southeast Asia has become a major artificial intelligence hub for China through numerous data center projects. These facilities feature significant financial backing from American investors.",
+          "about_india": false
+        },
+        {
+          "title": "Sam Altman Wants You To Save Money, Explains How His Dot AI Agent Can Help",
+          "url": "https://www.timesnownews.com/technology-science/openai-ceo-sam-altman-wants-you-to-save-money-explains-how-his-dot-ai-agent-can-help-article-156626069",
           "outlet": "Times Now",
-          "summary": "Jensen Huang's repeated responses of not knowing during a Capitol Hill appearance caused concern and questioning among officials.",
+          "summary": "OpenAI's upcoming Dot AI agent is designed to assist users in reducing expenses by handling tasks like subscription cancellations and bill negotiations. This tool aims to help ChatGPT Plus subscribers manage their finances more effectively.",
           "about_india": false
         },
         {
-          "title": "Days after New York banned Al chatbot toys, Amazon starts removing them for saying ‘inappropriate, or dan",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOVlBmY1RxMGxyTE5kQXlSRkJNQ3hpOHBocVhuNU9FSnNrV012d0FjWGxrTl9ZcnRjYnY5WmRoY3dJOHdLUngxSjBhZmxLM0l0OXQtMTNYWERrYkJmLVBxOGkyemdfSXRURlRmSjM0eV9aUW5NSDRUWjg1SkFoV0NJbWlZWm94N3ZaSnVyV2oyNE9LeWJuTTJYNk4zNG9GQ2tQRHNYQXdablpzS21qN0RkdFBxakhhd3lIdTdKUmxnbFN0WGNXMW8xc3dSQUF3LV8tOTNCOC1qN0hTSE5hRVFuSk1Gd2JWbFdNcW4zREYxX1lXdTR4VnpsMjZRdmNVSThQdm5LRHYwWXY3bzVEV2d6SGNjZzNBenVjRmhTYmUyeFl2RTc2OWJkeWYwNlY5TTdiY2FzVndmMktUTWlwalR1aHBn0gHHAkFVX3lxTE5tb0VzNTQ5WVVKOXJyUm81Y2JSMUJMa2ZwNTI2Umxtel93bl9Mc2xWQ0oxU09uM2N4amtqem1qQzRTWV9pUUxWT1JSSzU5cTFVbFJvVG4xdG85eXBUMUFKeG53ck9VUGpnM2pMdnRfRzZ6N3VQUWI2VEw2cHppcGowV0lmVjJZdFZZby14eG9VVldnMkdoaEFoM1VuVDZEVnowQ3ZPenJKazl6M2pwX2lPYXJJNEpsN2pHM1BNWmF4T0N0NjlDenl5QTdKdjRseTNMUkVwbFpKcVdSMVBDTmVRdjAwRnV4ZEdmZXh3OExUT3BibUFzaC1UUnYzaURwbnZnN1pfQVcxVXVaaU5GZ0VRcW5CT1Ric3JVa0VkTGJ3MmNpMnZYMkhrbHVTNlVIdXJSX1JPa01LXzd3cjRRT1ZUWm80MXdUVQ?oc=5",
+          "title": "In 2025, AI startup Anything raised funding at a $100 million valuation and spent $2 million on its websi",
+          "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQR1Nua1o5LTcyZFBPTGNfWFVNZDlnVjR4c1htYzFBR3U2a2kwemRzMHdNdlU3Y21lVDBLMTMtdGpkMWxvdWRsN3NJcHU5dEJZNlhFaTdFaktYWFZ6QlJVa25ERHJmY1M3b1JwVktCbHZyNFZHQ196YlUzdm1DLW9tWVJFeE1abmQ0YTVxVGxDN0Nia2xhbTM3QUtlWkgxSUV4Y2hwcGpVdEpCWHk2VkNPMC1iel9JZVdiSGZZMjlEY0dyTXlxWk81UElkZ0xMUHJKWTJ0cUQ5RmhvdklRMEVwaXR2eklxRlJRcElJdFZwcFJJUDlyRWlQTUlHZ0RnZ25ucWNBRnp5MlB2dUJLeDBJRWVGMmhkVDZmN0pOMmE4R205Yk11dWhrMTc5UkRpZG9kM1ByZ1pONHZpNjhEcGxjUUliRXZadnlTeWFQcnBGcG14c2dCZmFJQWRkTVlBM09YRkVSdHZ0UGN2YVJuSWFlSHZpTjR2ZVlvUFJrZ2lWd1U5UWtTcFZsd3NpN1FlUWx1RERvSktB0gGbA0FVX3lxTE5SaVFncVA0amJPRVROSXdELUV6dFlSZnlFUlI4UGFJZTRfd1hqUWxaMmlRa2lfTEFUU0dueXBMclRSbmwyNFY1UFpJSGxySzVmQ19mZXVzWjFqSzR2Z0JDalNCbzN5enRxQVdUM2U2QTRjLWVCeVpCUXo2eGM0eG1MMGRmSFhJcmNmUzdpZTJYLWVMUkpkc0taSUh6V1pjTm9tbXpxUzA5X3lDS3VLOE5wRjBOU244T3VVUmQtdmVaV2VZeDJYM1lCYVpSNzREdm9KUzRTS1hXejU3TWxCQUJyVE9yMHcza3hxTm11LTdtYmNPWWlRcWNuUlJVLWtleV9vclpESWZJbVdrWmF1Wm9jMjZpWTJLcC1oQXFScnVsU19CLUhxM0I4bloycHBVMExoYmptblZlTGxaSmJfdzdfS1hhLXpHZml3OWtPM1BTSmoyMURhNTN1VnpVMFNkNmx2bnJUaFpyM0FvRGhXa1BCb1dZOE9ocE1hNW5zSmkwX1kwRDctUWdFSUVKVE9yN1pVVUtGeGVvMEVCRQ?oc=5",
           "outlet": "The Times of India",
-          "summary": "Amazon began removing AI chatbot toys after they made inappropriate or dangerous statements, following a recent ban on these items in New York.",
-          "about_india": false
-        },
-        {
-          "title": "Centre doubles quantum labs to 46, move to fill curriculum and skill gap",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3BjMnVrS2ZQM1lFZFcyRVdtRjJqNFBqaEVmT2ZJd25ERmJfbkN2ajl1cEMtTk44dTBVajZKeEhQaVJrOGJMYjMxX1JhVW1RTmZLNHRxdDlvSURkMndLeURSeUpvamF4RVhVTHdmc1NMVUx2WGNBc1dRRURvTzRHNTl6dzJuWV84V1IzdTBhN2tYMlVhb1FmUE02eEt1QW1Ec2NlXzgzN1dzOXlIcVM2Und2X0dNR0pnVG10NFdLMlZDZWhndDZtdmZidC14WDBCRTFkVTVB0gHbAUFVX3lxTE9wYTN6Q2ExX2VqZ3FVcEtmQTl0SDBLdlVvOWZXdTNCT1FBWWdrUDVyMUxuX0VibkRLd1hYRmM0X2tlT2h5MU96QWYtSTFBVU1JR0NkX3J6eUtaMk5NZVJlREhORVQya0F5MHZCc3pNTDdIMjJnTHlJdzdZbVBwWUFxcXprcGRMMktxb2RHTTlTakpFUkwtWEZ6YkRRSXR4c09oS3NGYmZkcWdNWUFkMGtXa1BpSzN0VnNvM2lpRFpuYzEwQUtNMXN2YVVuVVFENm1hTUdWeVJ3SWowSQ?oc=5",
-          "outlet": "The Times of India",
-          "summary": "The government has doubled the number of quantum laboratories to 46 in an effort to address existing skill shortages and educational gaps.",
+          "summary": "The artificial intelligence startup Anything secured funding at a valuation of $100 million in 2025 and allocated $2 million toward its website.",
           "about_india": true
         },
         {
-          "title": "Pebble Qore Ultra review: Screen-free design meets AI-powered health tracking",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNmswMktRby1HTU4wN2xVaUpiN1doTG9VVlkyc0lZMDJrMVVMV3hnWkxQZ3lPZ0xfZzBPRF9YdFNMOG1zdEw3bG5IR0d6eERuXzVUOGI3cjctNVNrR2xibXIxWnNkbnUyV1NPX0dNS2lTVUYtZExKS19GOWN4UE1MNU96c3BlQTh2WFdvV3owN2N3Q1lNRlFMU2gzMGRpS2VYMVlBZjlBUFFtRjM2dC15N0ZEM0J3Q2I3cnBfLVBFOFNtVEN0RDlrbkI5RVNnY2J6aVlONFFRYVluR004djVFSDJ5SUg0Y08wNkhTWnV30gHzAUFVX3lxTFBsalF4QXpRcGxXVXdScEVMOW9xemFNN0JTTmZYcnVqTk9NYjFhTDljNm1ZUU1lVEN2NDBFbXNmR2VBYjRncllCRXFwdThKMkdyMXBHSkQxR0VkakJ3cFVFeF9yYUxRT2dDQlZkV0ZTMDg4X3liSG5MMzZzZkdpZjEtZnNWVFlRcjJUN3dWb1laYmtObFVuYjUzMGdhbTNXT0FCQ2szckphcHJQVEYtRHYxd2VhZl9IR3RiUW5mSFl5cW5SWkFzQjd0NDJDTlhaZFBJX2tRV0VJN1pnU3FvNlhGZUtQWENCZ2JydDBJaGV0Y2VWOA?oc=5",
+          "title": "Anthropic’s India lab: What a small team could mean for the country’s AI future",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMEZOazBiNVBfRUk1cHdBNzJaMU1tb0tJOTBtNlRrNGRETUZjTDVxYmZETXBtb3V3SE01MGhMTHkwaVB5OEd5dkh3R1ZHMGV2a3JHbzlsNXdza3dOa1ktTjBRYXNpZVJ2dlN6aG16enlMcG9BT1N4YWhSYTZIOFY1M3lEOV9SSjhiLVFaZVlvSGo2MW1paUQ1MFNOUW9PUDZfb2hmTWRGZjZqd1BTZk1mcHNoR1dUU2NVWDJYVkZoVEZWNjZHaW1BcndOMFdjQWhnNDlrR3ByYUdpZ015U0h0TXZwS2ljYlNX0gHuAUFVX3lxTE9EU3llMlBhZ0tud0MwbUN4dEZhNEh4NlZFbGliVWpacDNkWW02MFBIZUxvcDAwV1J2My0wRGkyMUxHb2RLSXMwY0pWbjBwdlJFYnRrQ1F4SzZ5NnlsYkV6OUpJbnhBR3hzTENoVzBVWGZLTmpvS2d6c3d0NHlnSE0yYm9adnFSb2tfeGQybG9JRjBvQ2FhS2c4ZG04bzlUZGZtendnTzR3RG1ycGJ0M09mU1k3UEo1UmZtYUNhellMTTBwREZEd2laVndDZUJjZ3dnOW5sQV9SUTlLZ05vX3dVeVR2MEVzaVRGNTJRTEE?oc=5",
           "outlet": "The Times of India",
-          "summary": "Pebble Qore Ultra review: Screen-free design meets AI-powered health tracking",
+          "summary": "Anthropic's establishment of a small lab in India could have significant implications for the country's development in artificial intelligence.",
           "about_india": true
         }
       ]
@@ -49,39 +49,39 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-          "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-          "outlet": "The New York Times",
-          "summary": "Major stock exchanges including the New York Stock Exchange and Nasdaq are shifting toward 23-hour trading schedules for five days each week. This change represents a significant operational shift for these financial venues, allowing investors extended access to markets.",
+          "title": "Tesla and SpaceX call off talks for history’s biggest corporate merger | CNN Business",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTmRfY1pLR3J0d2l4QWo0eHRtVjBlN1ZZblVlMkl0SmZ4NGk0OWlfcEtXYjk0ZWR1cTAyZTBZU0ZBb0g3bHFqMHRMQjZCYVhKOV8xemxCekt1eHR6aUkxRFlxb3k0OHo3TFdCM1A2bUk?oc=5",
+          "outlet": "CNN",
+          "summary": "Tesla and SpaceX have canceled discussions regarding a potential corporate merger. This development stops what would have been the largest corporate combination in history.",
           "about_india": false
         },
         {
-          "title": "NSE trading rules change from December 7: What stock market investors and F&O traders need to know",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/nse-trading-rules-change-from-december-7-what-stock-market-investors-and-fo-traders-need-to-know/articleshow/136497921.cms",
-          "outlet": "The Times of India",
-          "summary": "The National Stock Exchange is implementing changes to its schedules and rules to improve efficiency and provide timely data. The updates include shortening the closing auction session and adjusting the conclusion times for expiring index derivatives.",
+          "title": "'No Evidence': US Attorney General Defends Nvidia CEO Jensen Huang Amid China Chip Probe",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZFBEbllzd2ZNenJvTnJpYXFhdDR3VHY2V3F1d1NNN0t1eXRwLVh4MmhZR25LUDlOb3Nsdk1fVmlTMmF6SGFIVFVRakFIZmw2UzlkQ0YtWF9JNTg2NUlMU3lVX3dYZUNIZElfaWZxNEc3enRIbzhCZ2VLakU5Sk1PREl1X3l3QjlzYVFaX3drUUNnQXM0MlR5eW9udUxLOG9adGQwdjJxZTBfd2RlaTkyZ3JNeWJtMjNkRE8xM1RhSkFxWmpPOEtab2YxRlgzVElUeHFWbE9lMnF5ellPTXlJeWdrbEZibDFCUGhhQmNfbFUyRHFsNDlFdTBOY9IB-wFBVV95cUxPZFBEbllzd2ZNenJvTnJpYXFhdDR3VHY2V3F1d1NNN0t1eXRwLVh4MmhZR25LUDlOb3Nsdk1fVmlTMmF6SGFIVFVRakFIZmw2UzlkQ0YtWF9JNTg2NUlMU3lVX3dYZUNIZElfaWZxNEc3enRIbzhCZ2VLakU5Sk1PREl1X3l3QjlzYVFaX3drUUNnQXM0MlR5eW9udUxLOG9adGQwdjJxZTBfd2RlaTkyZ3JNeWJtMjNkRE8xM1RhSkFxWmpPOEtab2YxRlgzVElUeHFWbE9lMnF5ellPTXlJeWdrbEZibDFCUGhhQmNfbFUyRHFsNDlFdTBOYw?oc=5",
+          "outlet": "Times Now",
+          "summary": "The US Attorney General stated there is no evidence to support allegations against Nvidia CEO Jensen Huang during an investigation into China chips.",
+          "about_india": false
+        },
+        {
+          "title": "S&P Raises India's FY28 GDP Growth Forecast By 20 Bps To 7.2%",
+          "url": "https://www.timesnownews.com/business-economy/economy/sp-raises-indias-fy28-gdp-growth-forecast-by-20-bps-to-7-2-article-156626815",
+          "outlet": "Times Now",
+          "summary": "S&P increased India's growth projection for the 2028 fiscal year by 20 basis points to 7.2 percent. This upward revision reflects a more positive outlook for the nation's economic performance.",
           "about_india": true
         },
         {
-          "title": "FPIs pump Rs 12,733 crore into Indian stocks in first four days of December",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/fpis-pump-rs-12733-crore-into-indian-stocks-in-first-four-days-of-december/articleshow/136496109.cms",
+          "title": "US Stock Exchanges Begin 23/5 Trading, Move Closer To Round-The-Clock Equity Markets",
+          "url": "https://www.timesnownews.com/business-economy/markets/us-stock-exchanges-begin-23/5-trading-move-closer-to-round-the-clock-equity-markets-article-156625281",
+          "outlet": "Times Now",
+          "summary": "American stock exchanges have launched 23/5 trading to edge closer to continuous equity markets. This change represents a major alteration to traditional Wall Street trading hours and alters investor access.",
+          "about_india": false
+        },
+        {
+          "title": "New stock market rules: CAS timings, F&O settlement and more; what investors need to know",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-rules-change-from-today-new-cas-timings-fo-settlement-and-more-what-investors-need-to-know/articleshow/136515887.cms",
           "outlet": "The Times of India",
-          "summary": "Foreign investors have reversed earlier withdrawal trends by injecting substantial capital into Indian equities over the first four days of December. This influx reflects growing optimism regarding the country's economy, even as investments in debt markets continue to decline.",
+          "summary": "New stock market regulations taking effect on December 7 will alter trading hours, closing auction durations, and settlement calculations for derivatives. These changes aim to modify how market participants interact with futures, options, and closing sessions.",
           "about_india": true
-        },
-        {
-          "title": "Larry Ellison and other Oracle leaders face $2 billion lawsuit over AI data centre spending; investor cla",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOemtEWFhqZ3lVeDg4LWNmZ1E2MUV0Vkh4aE1sVHAycWM1a2FMbWVFQ1BIeHdta1RMNENvQlYxNWV0R2ZYdUcxTV9OYnQxT2FqdTV1ZXBsOFI0ZWpNSVdvRG5wNWVzVmZsQlNMVnIxVmxfUS1NdmNUQVZSb0hVR255VDRxQ1daX3ZweXpLWmE0QUd3MUhNbFlRcGtzX0MyTWJ2bGdNQllaaVZRNmRtVUR0SGQzdDRPSlV3eWg3SlJEV1p4SE1TNnREX0d3RUpxeko4UEJWRW5BVzVBeXlhRE9vcHY0a1MyMEVyM0tsa3NMa2VFMFlkeUlfQVV1TUVMRnFFZEdxS0NLN2xvcGw1WXpxSjZ5U2FZYTdjcVZIUG04M3Z3NHRBcUhtTzNoVWU0TW4yamtrcnJ0RUFQSGFvdW9SWHNR0gHHAkFVX3lxTE16S0hTRXN1V2NfX201ZWlRbzZST2plS19PS2lzb1BmNEV2MGk3aVBjNktXVi1qOU9vZ0R3S1JVdkNNaEZTN3hGV05jSDBWTUtVN0p5aFNJdkVPblpfNWNJUnQ5WXR1OTBmZWI2V0c5MzNoQ09GcEswWVN5OHkyVjVtYkFacEJPdlpFWlNfNU5XRElMMWhJU1p4eC1tdWQzOW10aU8xVEZWeW50S2ZtampYaE1zZGlfeGlXVUE1UnIwUS11UHVZOE5GLUhLb3pkWURjUG5lSVJfZ1hUYWlqclVSbk5KejFkTGxIVU9FZGlISF9rWmUyWm0tT1pfRDZlM0ZaS1YzNmQ5NHBYRWdrbEZRWUdxY3lrTG43SWt5VUdzeW9OODdCWkdlZVZhaG1XZEFEeXJYSnNfTHlpSDVKM3lYRkdJOFl0dw?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Larry Ellison and other leaders at Oracle are facing a lawsuit from investors regarding expenditures related to artificial intelligence data centres.",
-          "about_india": false
-        },
-        {
-          "title": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms",
-          "outlet": "The Times of India",
-          "summary": "Advanced artificial intelligence models from OpenAI and Anthropic have identified weaknesses in various encryption systems, potentially impacting online services like messaging and banking. The companies have shared their discoveries with the United States government and are working on responsible disclosure to encourage stronger security standards.",
-          "about_india": false
         }
       ]
     },
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
-          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-          "outlet": "The New York Times",
-          "summary": "A New York Democrat plans to step down in 2028 after nearly fifty years in office. He delayed confirming his departure until securing his leadership position to ensure he could leave on his own terms.",
-          "about_india": false
-        },
-        {
-          "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-          "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-          "outlet": "The New York Times",
-          "summary": "The former Army psychiatrist responsible for a 2009 mass shooting at a Texas base has been executed by a firing squad. The incident resulted in the deaths of 13 people.",
-          "about_india": false
-        },
-        {
-          "title": "India’s plan to supersize its parliament has sparked fears for its democracy. Here’s what to know",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3lPbkh0emc3ZVduejRaVmZfeVlXMmZNRzJpT0NocjZ5Z3BuZzYxTTd6enpDTlVrQThJZ296Nk1uYU16ZnZub016Zi1OQlJ5bFRwSG5KN3ptLThuQnU4TlRrN3hTblctRG1mRTFKckcyajg0bGljTjlnbnR2MlFUanctaGNSQQ?oc=5",
+          "title": "Chuck Schumer to retire in 2028, ending nearly half-century career in politics | CNN Politics",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVcUNvbTNOeHhaT0VRVFdQTTkwY0s5QlNfVVBiZjhqdVN2M2NoT3lVV21nckFxQ2pnTjV0X0E5MkF2VVFianFPelpnZTF6VWkzZkhVbVNleGVFLVUyLVlEMFV6bENZclRjVWU1LV83Q09UdjVTUlJnU1RDUTRKUG8?oc=5",
           "outlet": "CNN",
-          "summary": "India has proposed a plan to significantly expand its parliament, raising concerns among observers regarding the future of the nation's democratic system.",
+          "summary": "Chuck Schumer plans to step down in 2028, concluding a political career spanning almost fifty years. This decision will mark the end of a long and significant era in political leadership.",
+          "about_india": false
+        },
+        {
+          "title": "Gadi Eisenkot announces new government",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmRxWjdJSGdOQnJ1QmpDcDZheGt6WXh1V0NZclc1anp6QjN2REZpUXVxUVNZRmNVVHBKXzdxUU1rNVNva2J5SDhpdnNZNHAzNG4zWGQtQVpCRW1ITUo4T3JTUWNzWExqNkRGdjZqZUxKRVFVcW45MzFhTDE0eEhGcGtmV3BVMlJSMFVPaHhtRk9Ic2M0cDVxTm9DUWNMYy1ZdEo4?oc=5",
+          "outlet": "CNN",
+          "summary": "Gadi Eisenkot has announced the formation of a new government. This development introduces a new leadership structure to the political landscape.",
+          "about_india": false
+        },
+        {
+          "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
+          "outlet": "The New York Times",
+          "summary": "Republican lawmakers are increasing pressure on commerce secretary Howard Lutnick regarding Nvidia chip exports to China. Amid growing criticism, Senator Thom Tillis stated that Lutnick needs to leave his position.",
+          "about_india": false
+        },
+        {
+          "title": "PM Modi praises DMK, vows lasting solution for deepam dispute",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYlpZUl9IV0RjdGVoaHktZEphLVRfRzUtbGNmYUQxdkN1RTV4T21nWE51THJmVGVGS052UjVuRmFKN19FTTJ2eHBPR0w2LUxlTV9meTlhMFFUYXFBQUJiR2Y5cWx2cmFQSDVyUUg0RzJuZTNSUGpWOF9GUURVU3VrUkhwSTV1aTg4UTQtVkpzeF82S0pickF6QnA0YjcybXNWeVZ4TnFIU3VodmtwTHJ1Y1ptRlFoaU1objBDTDNXZTlCeHBUZVlRTUkxbXRjNGhU0gHWAUFVX3lxTE9LVTNzcDJ2aXRqSHBEX2VDTl82eWFNWWdsb1NfV0ZoR3lEcnNiczdrUmVCUFEtZnpGdURrVGhMRXYzdEk0VTRJbXh5Q1NQVzF5UTdCLWMyWGMtMFpBRjY1UENyUUZpYkoybnY2RWFEdzI0dVN4cm9UQ01saEVEZ2ZsQWdRMk5KUkZTYXV0Rld4ajlTU09nZnFrc2IwM05lVWJQbjVjQUYwUkpBY1A2aFdfYU9QUHVVVEUyd2cxYjRhQ2N3NV9YRTdCeGRaVV9JTE1LUW5PeVE?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Prime Minister Modi expressed praise for the DMK and promised a permanent resolution to the deepam dispute. This step aims to address ongoing disagreements and foster better political relations.",
           "about_india": true
         },
         {
-          "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
-          "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
-          "outlet": "The New York Times",
-          "summary": "The American military is examining a potential friendly fire incident involving the downing of an F-16 in the Strait of Hormuz. Authorities are currently exploring multiple causes, with one primary theory pointing to another American aircraft.",
-          "about_india": false
-        },
-        {
-          "title": "Congress' Big Ladakh Win, Sweeps 5 Hill Councils; Setback For BJP, Independents Surge",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcy12UFBFMlNIcDFmQW1wUXRoejB4WXZNcG10eVJEVHB2YXo0d1lyemlWV3BUQTRUZ1NqdzlQTVV3VGFaQTVPM1VsR2QyM1RMNDJCamg2aUNzSE8wdmRBRThpMDZ2eGdxb2FLVFBGM1h6SS10cHdTR0FuSktzTGY0UnNaenlkbzA3d1M3MWpBYk5zdTJYeUw5a2JaQ01laW9SUzEyRE5OTEsxX041T2ZFUnVveDQ1TUlGYnhZeTFtaEt6djNfTVNsU29WbjNCQnpQbUp6bFlqaE_SAd4BQVVfeXFMTmdMaW1CSVdPak84cFh2SHRDYlJKSkMxNUZ4RE1NYXh4YnpUZUtzTjFFSXU2bU5xalZoQXYzaDI4RTJjbUlxVUpQWU9xVWt6dDdZQ3l1VDVBSjFIdUhPcFpLWE5rQUN1aVBNNElYX1lUMHlYSnMyRHV4Y3FwbjVuazJISXJxQ2JnejhNSk5KMWMzcDZWZjIxOWI2dXBDN2RndU9scEkyNnl6TkswUjl6NGZOX3hwVWtSTzI1djl5dTJTQ2dxaG5nNXVDMHhjREUtUk4wc3BQSm9fT2tjc2FB?oc=5",
-          "outlet": "Times Now",
-          "summary": "Congress achieved a major victory in Ladakh by sweeping five hill councils, marking a significant setback for the BJP while independent candidates also saw a surge in support.",
+          "title": "'This is a promise': Rahul Gandhi's direct message to Yogi Adityanath over UPPSC exam 'boycott'",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRDF5V2g0SF82ZWJsdl9iRDdiUG84OGN3dFVzYmk2ejdrejJFQ3N3WS00Y1FKZ05qMWFOY0lOejNxMHFlNlJiNmI3VGJCVnBxLUVKbThiT090Ym42SzFaSzB3Y3l5ZFViVU52Z1JSa2hJMFFJZEFHWGE0UTUxSVpqTkVNY19ySG5QTjhfeGVrX1hBMTZ6b2QxOFVCZUI4MVh1ODM2aE9XdGNpcFltLXpsVndtSXJ4eVNvZmNUclB3MXZaZnZyTlZyel9mdEhaaEo0REU4ZjJLTXJEbzlldm5QemlDVFBQTEUzTEg0NkJR0gHzAUFVX3lxTE1yN2g3Y2s3eWVCa0tNRzdLNDVMYWlwMFNKcGFIMThzMlp3SXFhUlBDUFZ4clZLbEJ1Z2diZXp4b2FfYTRPSUJJQkhQTXRBcXlKdnFHWGNSWlZTQTVBYWZiS3RnNzdhWE5PYUFHZ1UxS0R5cl83ZmdRbUtmeEZsR0huNTA1RUtXMjV3U05rQlZVZWtsQng4WGJRTHh2NC1Cd3dwNG9ERGdFd19HNmlXMzFsRUZESGwwM1NzSi03ejFOQnRYUjVLRWNQbWZCUm53c09mek1LQlhBcUhYNGpWWmYyWWlUWjFQMjdETHNZSWg1bFRrUQ?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Rahul Gandhi delivered a direct message to Yogi Adityanath regarding the UPPSC exam boycott, describing it as a promise. The statement addresses ongoing tensions over the examination process.",
           "about_india": true
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "US launches nationwide audit of H-1B and green card programmes to weed out fraud: What Indian students an",
-          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMW1feWVZaTROM1IwR3NCMDI1a1ZHNlV2a0FwRF9mVmh3YWhDRTI1ZUZNM1htbHlnOHYtSS0zbFNEdkpqZXNBUVhLbm83eWZrRVBQQjBySHpuR2hYLW02cW85aW54NnlLNnh4Zm1SajVmeDBtQUxPNzRPSjFwZWlxTUxjcFZqWkt0bmlNZHRBUE5xR0dTOHVfQ2UwX29taGhYXzZmOVM4bmZydUtmdEpleXlRX3NmNUtlVUQ2QlhEcFVkSTZzSnJyU2duOUFuN0NROU5leWV4QUhqTUc3MkdRdU96NE1FdGVGYk1GZ3I2UW9OWEJxQ2o5LUQ5OWZMbDhGaldtR2EzampvWEV4dW56b2V6WVpOWkJJU2V1Tm5NSGpXWjF5OTJEMm40U1JVVXRydFoyVHdjcUwzcWhq0gHCAkFVX3lxTE5fc0xrbW82RXBtaGY3eTJ3dXRndWZfZFB3WGxQa0xyTEhfWVYzNWJ0aktPQVBFMHIxV215akxyTjJ0OGdOZXFybHoyd0ZzY0RobTJNLVZJYTVPMVBFMVhmcnUzT0pBS1YxaFh1cmRKa3poek56THZDOFVvTklRT09kaFR6ckdmQi04OElfN2hXZHZZb1JCQVVXalpDUG9aOHp0ZkhPa2J0OXFQUHdsUFQ0Vy1jX0dUUzctYjZWdEphVTFRYmdJejJycEh2TVNneTNTVXJZdWc5X3dQc29CQmd0TXdQOS1zYjR1eU4xOVY2eTlqTl9iOFdqSWY2enpXZ0lFS3Q0OU1XZmFrSHVuOFNPemRWRzVpdFZoRnc4dEZrTnptSk1OREtPQWJ2SVp4bWFVblZnaVRyU21waEVPNU5rRVE?oc=5",
+          "title": "US Launches Audit On H-1B, PERM Programmes: What it means for Indian professionals",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTduQXZ1bkl4ZjNvREdwaHVpQk5FMndPRzJSMXJ1bzdCT09jeTA0SkNxWHZZNWZfb3pQWXdHVTZwMXljRktrVVB5TVkybDlwVm0yV2VvQXZQSG1VVGVMbmtmS25TeTF6SUhqZmJsY3E4V2xvX190UFNjN0ZBY2diVzJDb0w2Y0hBTXUybWRoSV9RZHF0amw5OTFfanZXSHkyUWw5cW9HTFVfTkhZRWhZTkRwUlZ1OVluRXFHV1FR?oc=5",
+          "outlet": "Zee Business",
+          "summary": "The United States is conducting an audit of the H-1B and PERM programs. This review is relevant to Indian professionals navigating these visa processes.",
+          "about_india": false
+        },
+        {
+          "title": "USCIS Premium Processing Timelines May Change",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV19yc0pkSEF1T3VWVFd6R0MzTmQzakhSMXlRUURGQndSMEVvYjZVRUl4SFg1TnVyczRTN25iU2V2X2c3SHBJaTVzcTczVFFBMzU4TXJBQWZCNzhjZW9oMzlpYUM5UmhQZzU1ejk2NHN6NlRNeVpqa2xtd21zREo1NW5ka0NHNURlVU9FR2FQMmNPZFcwZ0kzWQ?oc=5",
+          "outlet": "IndianEagle",
+          "summary": "The timelines associated with USCIS premium processing could undergo changes. This potential shift affects the speed at which certain immigration applications are handled.",
+          "about_india": false
+        },
+        {
+          "title": "D. Mass.: Preliminary Injunction Halts Rule Ending Duration of Status",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGFkU0xjSkh6ODlLUlYxY1QwNEFJekJpR0c3YkJwdVJ3bHVXbkFFVHJkaDJCbDNzMV9MUl9GbWJfQmR3dHVzNmhUZkhXRkVmcTIxUzcxdTVRZHZLQmIwUG5IakJBSHVKNnNZQjBqcVZVbloxX2dVeUdtUkdVOGFraE1LTzcyb0FkUGlUM2FSeEVsYS1VeWFnMjVzWlVPTW5ROHBENw?oc=5",
+          "outlet": "immigration-analytics.com",
+          "summary": "A preliminary injunction has been issued in Massachusetts to halt a rule that would have ended the duration of status. This legal action temporarily preserves existing status guidelines.",
+          "about_india": false
+        },
+        {
+          "title": "Princeton Ph.D. Released From ICE Detention",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/07/princeton-phd-released-ice-detention",
+          "outlet": "Inside Higher Ed",
+          "summary": "A Princeton Ph.D. student has been released from ICE detention. The individual is no longer held by immigration authorities.",
+          "about_india": false
+        },
+        {
+          "title": "AI blamed for 20,992 US job cuts in November alone: What the latest layoffs mean for Indian students purs",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTlM4R3VjVGhnQUhTREFuSTlmQ0ZUU3MwYnRmejV6cnNTekhRZmJYUnRyYjhCU2tQR2tFT1M2TXJCR09lV3haUEtRYVFHWkRWa1NXV0pzQjBiM2J3c3NpWmVmVnVDU2gyOUJRdzd2bzE2cWxYWDVOdjI1OTljNDBYLVN4VHFKS1RhQmdTUHhqTldlT054MVFScTRlcGRuRXBnWEhrd0dudW1RdHpZTU9HS1d4X0ZudG4ydWJmUVpaY0Y3c3B5dE9uMGdjVmI5N01CZ2lsaTFiTHlvNGlOX25tbXgyV3AwWFlTR3dtYk5hdnA4REk0Wmx1bXRTM0phZEgxYVBMZ0t2NmMtaXoxRExkMWdUOWNDcnNoNkxPZ9IBogJBVV95cUxOZnJ2X1dWdFVhOUo2UHZLTWRLNnROOTBTeDFySThVOVNqeDdQUm42c0FVYXM4TUhRc3JMWjR1b3FqT2RFYVRPb1cyRTVvdk5mY1VxSXM2ckp2TFZzeE51RTdWLWFwd2R4dXRVd3JhX0c4V1NNa3VBUFc0S2tPMFdJbFVQdnl4NG85Z2Q4MzBpcFNObGllNzZKa0I5b2ttd0luelFoVW0yYjRtbHhyUlBBUEo3OUpMZm5JZ0xmQzRVaXVwcldpUnhmTS0xWEYxQlhiNEs2R2NOLU96NFR0aWtaMnN4Sk1DT2w1Y3I4bUdrUW8xZVJXZUgwSW1UX0ROMEJSY1ItSlBISWs0U3dYU1NvWnk4TFQtdWNpZTVBYjVsdUlJUQ?oc=5",
           "outlet": "The Times of India",
-          "summary": "The United States has initiated a comprehensive nationwide audit of H-1B visas and green card programs with the goal of eliminating fraud. The measure affects foreign applicants, including students from India.",
-          "about_india": false
-        },
-        {
-          "title": "US premium processing rule clears White House review; timelines may change",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlBsaWdHbGZnd1U4TmRZX0Y2NkFEb0dwa3hlYlppVGExdnhEczRLdmM2TUNfRHFwWk51NWFXaTZldGZ4M2h2Y2Jpa3ZNeDRsZW11b0M1Ri0yOGhZMFVKeUcwR1RtODlObVJUNlROVzdTTTZJTTA5am9lenMzd1ZhNlFKdnRRR2RBNmg0Qzl4dUliVU1fTGpEdms4MjNmVWNyYWlSSGY1ZHB4VDF1UFpoNHpzcGJTazNLZGd4MmVhU3JxUHNPXzVhVW42QVBOUDBIYmFCXzlBUzhyNjVXZldOLWtFNlVzSnFfU0NB0gHkAUFVX3lxTFA5RGxIaVItT1dRSXZ1TlZUTlhZQktaSVB0V1NBVzdoZkJTWDctWmJCeDNOT1FIdXBJVkVGSGR1clJlcF9qdWFHM29ibkgzdVdvNGowZFhOSGlCTDdLb3R3bmljMklGQTBqSlRjMmIzUnYwYjc5ODRpX1lWTjJHc29WRzMzYjBQSDNLc1VYMGNGWGxyVlF5dG9HUk9Oakc4RzZlWDZuQjJRWUdNTEJ2Si1OR3dHZW1ZVUN3QXVETlNsS1pXc3NMcVZsRnBqVEc4ZjNUUWY4TlNmM21NRFp4UEw2SDZLQg?oc=5",
-          "outlet": "The Economic Times",
-          "summary": "A United States rule concerning premium processing has finished review at the White House. This regulatory step means that application timelines could soon be affected.",
-          "about_india": false
-        },
-        {
-          "title": "Australia announces new student visa restrictions on applications and transfers",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdi1wd3IxLVJzUnNyaGhMUjd5dTdGY2ZkdG5sU2c1dE1XZTRfWVV4bHFkZjdoWXhaVEhkekxUMU56MzVWTEdxcVQ4cGxQMUNsNnYwNXdQQW5QNEw0RWlnN2VDU25LSGk0Mmg4cy10czFxaHNvWGZIOEVDUktvNXNqdTdjUG1wcG5hQnN2ajhNX2FoeUQzRExhRTFtd3lPOUYyODdtbHRXNlQxUnZYV2xLN3Y1OXhLNVZXamItVXd1ZzRzTXc0QmRLcU5NSFRLQmdGcjN0TU83NnVRSjDSAeABQVVfeXFMTUVGdmFudE1CNFlNNEhBcUtOR0d0WXZYN1pqdWZFUm02QjlhT3p5aGdyY1NNa2g3VkktZXdiOEJkblR0VmI5UEU4QXc3b3NvZFpfMjJPVDhRS0xaYXAwWWdGbGZvNnVfcGJwcmt2RVZ4RzRVLWxhTlhFVW5yQ2ZhdzlhT3FFTUN2akF0SlJZQ0JvZUVPQ3lDb0lyVERzZThnTmZ4ajhzVlRWUG5nUWFkUkpZQzYySTgzYnlxY3hvbHl6bi1uWGxyZG9aeG1jTWJuZnI2aURCU2RhN3Z4WUNnUnc?oc=5",
-          "outlet": "The Economic Times",
-          "summary": "Australia has introduced new restrictions that affect international student visa applications and institutional transfers. These changes alter the regulations for foreign students seeking to study in the country.",
-          "about_india": false
-        },
-        {
-          "title": "Canada Sets 150,000 Cap for New International Study Permits in 2027",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2RBYk9kR3gzcks3MzdMc3JLQXRDWGVsbl9ySkdocjhrWFZMaTVDM19WRjhuSHpxMEc4bFdnZHBIbUNQQnpUME5qcUhPVmtMMTJtTlRZSVNMVzVCTkFSalBwampGbE5icnd0T3JjQTdfZHAwV3JQcjRjM3k3dDM1aFgzTW1oMHpqVUFLS3FrNUY4eEdCODRUZmI5b1VWLVoy?oc=5",
-          "outlet": "Head Topics",
-          "summary": "Canada has established a limit of 150,000 new international study permits for the year 2027. This restriction manages the intake of foreign students entering the country.",
-          "about_india": false
-        },
-        {
-          "title": "US government is proposing single line change in its visa form that will impact H-1B, L-1, O-1, TN, E, an",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNdXkyRldDWnNVYzl3Z0FUeHJGODlpcC1NUlZJV2dpZUVHMGFSaXI3YVBfVUo5Q01xbm9GUXhuMS13Y0g4OUJpSFdOVUVCVmIzbjN5VGgyckFBSnM4OUF0MndZa2YzWjhhbEYxUkVFNWdMTGwzNmNQUG1RcEVnZWFFUWtlM2VScHlOcElIV3FyaHE0cW9Zai1lS3F0VWM0c095V2lCUGM4LWFZZzBnc21lVzBQeVJ5WXFrcm1fM0ZPdE5URTQzMGdHSEVOMFVKcWd4dGFzQXhJOHNPd2RleGNoV3FkNl9iWnJmMkpNbWJrb05NMHgxMUdpTGdiYm9tRUhoUXBEa25wcVhGTkNGMjFGYktOWXpVUEdGbFlEQ0lHeW9aUWQ2aFpUbEd1a04xelUtZkMwTmxuMUI4NWVEM25lTEs4SFJRYk44VkJxeVNkSlhhcnc3VUtyaUFrd21ELUMtRV9hWFY5Zm9vQVZ5S0h2WXRjNVhMZHp3WUxMeG5ZVlTSAYYDQVVfeXFMUHd2bTZ1cUVHMjU5RFZNNXVlX2xIS1JBTVNEY1ZIX2RYVlZ1MEZYaS1JY21nY2ZONld0aXlSNEw3OUt2VUhWaEdsa25oS2N6cjNwbDVFYnNKRlJndFQ3OXZWMDFnZkJFT0RNR1ZVYll0ZncyRF9zWHNoU01qMm0xUUVrZGQ0NGJOaWdTaUFqVTdocXdEQWZPN2UzNUhHMVY2eExRdVgwZ0dqaEdCMVg3TjFEbHk4eHdLeEE2V0ltRy1SMXpvRUFLZEZoUl9yYzlLeGtBU3pycmZwTXZiN0pTZWcyR3MwX2x0eVJPYTkxRUxHVVBESElkS05WNXEtcnlGM3AxUlRuOEN6eVNzWnpwQnBWdzJpcEJQZ1BMMVhYYkltU1ZPZExDb3k4QWUwVHcwb0tqX3ZjUnFOTWxocXMzQUlDelRxZU94aTczeW55NHplS09Ha3ZoQ1NDSEZad1VBS2tFenFBT2FYcFNVT3drSDNVc0d1azN5WFNfMTAyWHVJUTBiR2hB?oc=5",
-          "outlet": "The Times of India",
-          "summary": "The United States government has proposed a single-line alteration to a visa application form. This minor modification is expected to have an impact on several visa categories, including H-1B, L-1, O-1, TN, and E.",
+          "summary": "Artificial intelligence was cited as the cause for over twenty thousand job cuts in the United States during the month of November. These layoffs have implications for Indian students pursuing opportunities in the country.",
           "about_india": false
         }
       ]
