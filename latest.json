@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-08T13:39:03+00:00",
+  "generated_at": "2026-12-09T13:36:14+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-          "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-          "outlet": "The New York Times",
-          "summary": "Nvidia's top lawyer stated he questions the chief executive officer's decisions following an admitted affair with a woman connected to Chinese intelligence. This uncertainty regarding leadership motives was shared with lawmakers.",
+          "title": "DOJ Indictment Reveals Alleged Scheme to Get Nvidia Chips to China",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3lHbjFTSFdKR1lERmM4R0FRdFJaa3R3cXl6UXR0aWNSNDIwSjVfNkNzdGtHeG1rNnlCS2tLN2p1VlFvRk9fM2N0WVp0aE9SblFUeFJWOGdzQ1NtTkg5cW1BOE1ldVFHR2E3bzNsRzA1Tk1wQ3JNODhnWUljd282XzVreU1sTlUwclE4ZHk5UzFBeXJwQnNudjRRNS1jUW8?oc=5",
+          "outlet": "CNN",
+          "summary": "A Department of Justice indictment exposes an alleged operation designed to ship Nvidia semiconductors to China. This matter highlights ongoing efforts to enforce export controls on sensitive technology.",
           "about_india": false
         },
         {
-          "title": "New York Times Sues Elon Musk's SpaceXSI, Accuses Grok Of Using Its Articles To Train AI",
-          "url": "https://www.timesnownews.com/technology-science/new-york-times-sues-elon-musks-spacexsi-accuses-grok-of-using-its-articles-to-train-ai-article-156635743",
-          "outlet": "Times Now",
-          "summary": "The New York Times filed a lawsuit against SpaceXSI alleging that the Grok chatbot utilized millions of copyrighted articles without permission for training purposes. The legal action seeks billions of dollars in damages.",
+          "title": "Microsoft Calls for New Limits on Dangerous AI Capabilities",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZlpfc2lnby1qZ0F5NnBBdzd0SUoyWnB1bV9CUWpxV0Z3RVBvTkZlODAzbTYtT2M1VXFxYnFkSTBpX09xdTN0b2xSa2VzMDZsbWdmZXpUQmVvd3ZUYUhCVnBqR3lTTXRsT05jUDRpQ2FQbjd5UkluVWxsMFI2WHFIN3QtNHNoTzBROWJ5d1JOQU5oQjg?oc=5",
+          "outlet": "CNN",
+          "summary": "Microsoft is advocating for fresh restrictions on high-risk artificial intelligence features. This proposal addresses growing concerns regarding the safety and control of advanced technologies.",
           "about_india": false
         },
         {
-          "title": "Nestle Cyberattack: Hackers Allegedly Demand Rs 740 Cr Ransom, Threaten To Leak Data",
-          "url": "https://www.timesnownews.com/technology-science/nestle-cyberattack-hackers-allegedly-demand-rs-740-cr-ransom-threaten-to-leak-data-article-156634873",
-          "outlet": "Times Now",
-          "summary": "Nestlé is looking into a reported cyber incident involving hackers who claim they stole a large amount of sensitive information. The attackers are demanding a substantial ransom and threatening to release customer and employee data.",
+          "title": "Hackers on Dark Web claim access to 2.7 billion records of JP Morgan, including 38 million customer profi",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNWlFuLVlMaHVMTk9pZGZZZjZsdW5ZTXRrY0NRb0NQQkUxWTVqZzJTSERfc0xsNTFlZm13dkdyT2pEUzlDTm1pTGxhcmhyZWJnb3JhOC1HRFNKc3NkWFQ4amlPLWZjaUozd01mNFdSSjdSaVZKdGlSZ0RNTm8wUkp0dDMzQ3JNLV9GLXlnUmdQRjJ3VmE3UmpkdDdZZk1pVzM2c3RKNm5HVFpYakU5RnpTLUJseW1kRHVXZG9hUm9wNWxnb1A0ZEhUVTVFSW5ZVzFoUktqWjlQWFQ2SXhWQ3ZjRUkzT3Z3MGRXOFNzZzJ6amdoOG1YZ041UVpsMFVrMjduOXk0LVRLOFpzQnZocmc3WVpLM2M0UkpmSk9FQWtYcFN4djlKS3JuVVBXN3lFcEpCNG5fYWl1SGk5OE9Nb2daQm1Gd3JFRHlBc0tpWWhR0gHTAkFVX3lxTE1Mcm1NNlJPYnBIVU9NSTd5TEpLaFMyeTg0M3AtYS10cF92djJlSDEtblZEcHM4eV8xbHRSLTJqTEd5ZmY2OENsMkNKdlhwZEFHd1p0d1BJUVBwTXlGSDVXQThPYldFS1hTT3BOa2tRSjJXNVBUYUdXdjk1N1pyenVMei1GdzFTb29Ka0lBeXBnaTZzQldjU2ZIdXhnUzVvS21IMWpOTzM0YUZtMGJYUDRJRFhkRnVYMnZka1NWTVRjQkNrWXl3c2NEVnduNDZuQlZDOGdHODhiZlVxNGY5ZVJsQm1PNGM4UzVDbkhOME9VbHd1bklYZnRKcXNkaEJzdXh5RXhwTzZldlZWQ2tpakZsdXFMMmJZT3B1RHB1aHlicGY0MzFNbGlCS2ZqYTU3Y3dzRTFWSlNhMzZSN01OUWxaaWUwN2YxcVBXWHdUekd4UU1sNA?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Dark web actors state they have obtained billions of records linked to JP Morgan, which includes millions of customer profiles. This claim points to a potential massive data breach involving sensitive financial information.",
           "about_india": false
         },
         {
-          "title": "WhatsApp Rolls Out New Scam Alert Feature To Protect Users: How It Works",
-          "url": "https://www.timesnownews.com/technology-science/whatsapp-rolls-out-new-scam-alert-feature-to-protect-users-how-it-works-article-156635430",
-          "outlet": "Times Now",
-          "summary": "WhatsApp introduced a new scam alert tool developed with India's financial regulator to help safeguard users from investment fraud. The tool detects suspicious messaging patterns and warns individuals before they can be harmed.",
+          "title": "EY launches Techathon 7.0, invites students to build voice-first AI solutions for India",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRkk0Y1FxRGtFWkdRWjlmWVlWcHhFR2JIU2lrUjdWVEptcnZ2MHFQb01CNTRBaVQ4bnpQRHBsRDkyWENxZWhRSDBpQmxhMW82RG5BeGlWdFA0cWJDTGI3V0tMeFVUeG5KVlc0dTVqVk0tMGpYNXhONHFXNWF6TzVFelhDLWR6ZlhBZUJfbTdiMnNaMVVZVDh6LVpkWnFwZ3ZSbmNQMzBsbC1XeWNmYkd6Z3JqaUk0aU1XUTJNalhfTXhxLUpPXzR0aEtMM2ZaU2ltLVQ2dHlCakZQMEVzUFZXN2NDTjczR1cxNDVaYkJCTUFxNnRIaTF1alB6cmpNUdIBgwJBVV95cUxQZ1JPRzhQajhadVZOc1l4Z0JtS2pxYTN2NWFSQ19rc2FtTXVOWnBoOUszZVRkcWtFM011WGV2dDRGLVBnWENnd0hqemlIWHZkTV8zZXctaHRNOWJpZURrZ3NiUjQyQmUzU1R2cFRnYkVtbDhHTENidnN1d1hMNk95QmVwYlJ0UEw1SENiVDFDdGZwcFBLdWFYLUtQalU1S3NGV2toeUhlaUxkN2RYSHdHc3p4ZE9FdnVGVW0zZzJOdWlUZXUwbmgwYUEzc180UFRoYWRkc28tS0pvTU5BU3ljRF94QVppVWREQkI3Vm5INXVzR1NNdVZMQ1UwNml0VEd4Yldn?oc=5",
+          "outlet": "The Times of India",
+          "summary": "EY has initiated Techathon 7.0, challenging students to develop voice-first artificial intelligence applications tailored for India. The program aims to foster local tech innovation among young developers.",
           "about_india": true
         },
         {
-          "title": "iQOO 16, 16s Set To Launch In India: Check Release Date, Expected Price, Specs And More",
-          "url": "https://www.timesnownews.com/technology-science/iqoo-16-16s-set-to-launch-in-india-check-release-date-expected-price-specs-and-more-article-156635182",
+          "title": "Apple To Open 7th India Store In Hyderabad Tomorrow: Location, Time And All You Need To Know",
+          "url": "https://www.timesnownews.com/technology-science/apple-to-open-7th-india-store-in-hyderabad-tomorrow-location-time-and-all-you-need-to-know-article-156642093",
           "outlet": "Times Now",
-          "summary": "The iQOO 16 and iQOO 16s are scheduled for release in India in early January 2027. Ahead of the launch, details regarding expected specifications, processors, and pricing have circulated.",
+          "summary": "Apple is launching its seventh retail location in India within Hyderabad. The new branch will offer dedicated sessions, custom wallpapers, and specific accessibility features for local customers.",
           "about_india": true
         }
       ]
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "SpaceX, Tesla call off merger talks after valuation clash",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/spacex-tesla-call-off-merger-talks-after-valuation-clash/articleshow/136545250.cms",
-          "outlet": "The Times of India",
-          "summary": "Tesla and SpaceX ended their merger discussions due to disagreements over valuation and terms, resulting in the termination of the special committees assigned to the project. The announcement caused shares for both companies to decline, reversing previous stock gains driven by speculation of the deal.",
-          "about_india": false
-        },
-        {
-          "title": "Tata Sons eyes stake sale by group firms for IPO",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-eyes-stake-sale-by-group-firms-for-ipo/articleshow/136545215.cms",
-          "outlet": "The Times of India",
-          "summary": "Tata Sons is preparing for a major initial public offering involving share contributions from multiple group firms and the Shapoorji Pallonji Group. This upcoming listing could become one of the largest in India, and the company is also coordinating its plans with the Reserve Bank of India.",
-          "about_india": true
-        },
-        {
-          "title": "SEBI, Meta Join Hands To Fight WhatsApp Investment Scams; New 'Scam Alert' Feature To Warn Users",
-          "url": "https://www.timesnownews.com/business-economy/markets/sebi-meta-join-hands-to-fight-whatsapp-investment-scams-new-scam-alert-feature-to-warn-users-article-156635694",
-          "outlet": "Times Now",
-          "summary": "SEBI and Meta have introduced a new Scam Alert feature on WhatsApp to help protect users from fraudulent investment messages and scams. This initiative aims to warn people about suspicious content and reduce financial fraud targeted at investors.",
-          "about_india": true
-        },
-        {
-          "title": "Accenture sacks Americas CEO John Walsh, names Manish Sharma as successor",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/accenture-sacks-americas-ceo-john-walsh-names-manish-sharma-as-successor/articleshow/136534963.cms",
-          "outlet": "The Times of India",
-          "summary": "Accenture dismissed its Americas CEO, John Walsh, and appointed Manish Sharma to take over the role.",
-          "about_india": false
-        },
-        {
-          "title": "What Did Jensen Huang Know, and When?",
-          "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
+          "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+          "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
           "outlet": "The New York Times",
-          "summary": "Recent testimony from Nvidia's general counsel, Tim Teter, has introduced new questions regarding the extent of the chief executive's knowledge concerning chip smuggling into China. This development brings renewed scrutiny to the company's leadership regarding the illicit transfer of technology.",
+          "summary": "President Trump directly contacted members of the Federal Reserve's Board of Governors over the weekend to advocate for reduced interest rates. This communication highlights the administration's ongoing pressure on central bank officials regarding monetary policy.",
+          "about_india": false
+        },
+        {
+          "title": "Tata Sons May Go Public Within 6 Months Of Shareholder Approval: Report",
+          "url": "https://www.timesnownews.com/business-economy/companies/tata-sons-may-go-public-within-6-months-of-shareholder-approval-report-article-156643138",
+          "outlet": "Times Now",
+          "summary": "Tata Sons intends to launch its public share offering within six months of receiving approval from shareholders. The move comes as regulatory pressure from the RBI encourages the holding company to comply with mandatory listing requirements.",
+          "about_india": true
+        },
+        {
+          "title": "Fresh boost to India's growth outlook: ADB raises FY27 GDP forecast to 7.1%; here's why",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/fresh-boost-to-indias-growth-outlook-adb-raises-fy27-gdp-forecast-to-7-1-heres-why/articleshow/136584703.cms",
+          "outlet": "The Times of India",
+          "summary": "The Asian Development Bank increased India's growth projection due to solid domestic demand, higher household expenditures, and better export performance. While manufacturing and investments support this upward trend, rising food and fuel prices continue to present inflationary challenges.",
+          "about_india": true
+        },
+        {
+          "title": "GQG sells 3% in Adani Power for over 10,000 crore",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/gqg-sells-3-in-adani-power-for-over-10000-crore/articleshow/136576572.cms",
+          "outlet": "The Times of India",
+          "summary": "GQG Partners sold a three percent stake in Adani Power for over ten thousand crore rupees, causing the company's stock price to fall during early trading. This transaction follows the investment firm's previous financial backing of Adani Group entities.",
+          "about_india": true
+        },
+        {
+          "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+          "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+          "outlet": "The New York Times",
+          "summary": "The United States trade deficit increased in October, running counter to the goals set by the administration. This rise was driven by higher imports of expensive artificial intelligence chips to support expanding data centers.",
           "about_india": false
         }
       ]
@@ -90,39 +90,39 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSTFxWk41UGRjUzZYdGtGYVM5Wm5ZWENVZFd1WmlicHlSTUdpZFFQXzl0TmJtQ3l2MTdWSEx5TktCZUNTWWdxTndQN29Eb1lhOUhYYjBWMWZZM0k0Sjh0MVFiYnBITHRGRUdPQzhxNGczZ1BuVGNEdVpTZXRZck5TclpBVHJTcm52SGc?oc=5",
-          "outlet": "CNN",
-          "summary": "Ocasio-Cortez has announced a campaign for the Senate in 2028 aiming to succeed Schumer.",
+          "title": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in New York",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQclFRaXc0djZuZk9RYXIyOU9FNUZJdDlTVHp4c3FzMFFHSWJORFZXcXM3eGpZaEtaa0JIZHh4bHE2NC1xaVB1eTZoNlRlVVhSOGdBZktFeXRnNVQ5ZnphX3lXWVF0QWhoQ2doaUEwRmtqeEdZLXlIdmRzM0ZYelhsRlFEMnJaUEdKcGJsX2xUc096TDdhal96blN2RVA3LWkyRG1MWWtyNmVWTGVxdVNwRGplSDRaci1IcHFYcnRQNWE0MWloSVMwenNzck43dmdPUVhNRHpUdmU3X1cycTRLNzNZbVgwUzc3UVdXRE53VTlFVDdRdjBMQtIB_gFBVV95cUxQRHo4WE9sUGtfUU1oRmZDQ0lXN2JxV0NOMGszSUlIVXliNmwtNmlJNW1zSHpnaUJXXzNGUTh1NzhIaXU4MWJmV0t0dWJqeUtXamxCZUpCY0dKRWtzRTkxbzV4aEVMX2FGWUNNLUlHZkh5TUt2b3ZNTFc4bDhNamRkRy16Q0o3MENOdEhpY1d2Y2gtSmJDWFZMbWlzMnJqTVI5S29DaFFhbjhDSjJ3NklRMXZCdW1GRFV2aXVuUjAtTG9zU25Fa3phQTJOZnJaYWxnbFBvNDAtemZIbXBZdnRQX0JHY1FYckllb1czNmtpbndudndOa2ZBRDhCYXo0Zw?oc=5",
+          "outlet": "The Times of India",
+          "summary": "US Representative Alexandria Ocasio-Cortez has declared a 2028 campaign for the Senate seat currently held by Chuck Schumer in New York.",
           "about_india": false
         },
         {
-          "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
-          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
+          "title": "Supreme Court to Hear Challenge to Rapid Third-Country Deportations",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
           "outlet": "The New York Times",
-          "summary": "President Trump stated on social media that he will stop aid to Ukraine if the government shuts down. This warning comes shortly before government funding is scheduled to expire.",
+          "summary": "The Supreme Court is reviewing whether the Trump administration was required to provide individuals a fair opportunity to express fears of persecution prior to rapid deportation to unfamiliar countries. This case addresses critical legal protections for individuals facing expulsion without established ties to their destination.",
           "about_india": false
         },
         {
-          "title": "End of Netanyahu era? Gadi Eisenkot rushes to form Israel's next govt",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdFlMTkZUVWx3Y29ERkhXQl83emRBVk5pbUt6bWdnR3JNNFNTaVpJWk9kSzhhQXdWc2NDMWp4TGRTUFNDNUZxTVZZTC0yV2xiaFhkRXIzdjRzYU5TZ3c5dEpfTk9sNnBjS2NnNDhELUNXVFFEeF9MNTZMYVVlZlJGOFdvX1BjVTgtVm4xRGlJRHNidVNkazZmU1E3WGd0WHdwdHZaRURDMi1HTUxZNkdoZkFZNzlOekJQX1pub2pDRjBzSm9JMzYxWlItR3pTUGRzNDcwZDh0TFhOX3hKd1FiUNIB5gFBVV95cUxOSDF3emJCemNYODFINThqU0xPRkFuWS1fS1NJREZwamgtS3pzamYxY25Mbk0tX19pWHl5S01qQ0VPTGM1NjA2WlN2Qlpfa24zMkpGdUpHVXVTQ05CUlZaZ1J1RXV4NEg1dXVfWXp5c0Iyc0FSOFVlazhfZmQwQktnOHBBbjJEdUhUa1dLd2ptb0VSeWlYUGp2aFExRnpKUml5ZGxzb3pSby0wX1pvNGt1aVdsM01TWm85YTd0N05Qd19MVXMxcWRzUlZKQXFhSnpDLU54TzdOOGVnb1o3VXVEWUt4cTI5dw?oc=5",
+          "title": "3 decades after MSY’s Ayodhya stand, SP comes full circle with Akhilesh’s temple run",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkgtcFZCNmt5QkpRTGhfNVhsMF83OUxaRVd6ckh2STk5UW1HZzBQdk9qdXNJOUt6djVUUGM3T1QtM0VSbFUxX1NWWE5rSU0zcUx1WThDMlRadG0wYm5UMlA5b0lUSU4yZjRPaGJvZ2kwTmV4LU10MUJKbTQ4T0JWb2xVVTg2ZkIwbDR1cThYcHg2cVhxUTc5UWxHSGdTVE9mZ3JJSDNqYWxGNFZMZE12UWN0dENldW40RGctRGlxNEtwUUFXb1JXTDBWQjhxSVMxSUFTQWRVa0FDYmFpNHNBNmpZNlp0bmVjLXhiUnJXM1I3Z9IB9wFBVV95cUxOd09WdHJhRlRJRldYb1VqbjlnTGhRajIyZ21YUGt4WDF1bmloY2lmeTNTLU9pTmRraVpVWmpVUDFBdXZMVm9UYjRnWE1ONE5TcUVlRlMtbkctRUdTNWJLaHNlSmljSlczTXVDV1FMRkdSem5jVmNmZnJXV1dDU1k0eTctNTdrNGxISjlqdks1aTgxRkhHMXRKNlEzQzkyQVAwUXBDZDBhUlh2OUtTbW5ocjI3bFRhWGVvbVVtRFEzMnYwLTZuSHY0empqNFVCSFFpV0hFUHNMOXZUaVQxeVdpQnJ5UVN2QXMyUEJRY3JhWFNtQ3l0MFZV?oc=5",
           "outlet": "The Times of India",
-          "summary": "Gadi Eisenkot is quickly working to establish Israel's upcoming government as the tenure of Netanyahu potentially concludes.",
+          "summary": "Thirty years following a significant stance on Ayodhya by MSY, the SP has experienced a political shift as Akhilesh visits the temple.",
+          "about_india": true
+        },
+        {
+          "title": "Lok Sabha gets an upgrade! Delimitation will redraw India's power map",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQa24yeEZrdUZ0UnBOajJoMHRCRUxUWlM0cHR1THVyZ3R5UWtUNVFTVmpLazh6NTRBRml3QnhmOTY5VUlad3NVOEkzLVJVM1FLQ0hlM3ZzUnA4S2hDRTN2cUJYLVowVFBLSGk5eGdRYkp3NHpKWXJWS1V5NVp5VWNFUGxOVnlVekhJdExOS1BvdUxjdV9qWVN2RVZQaGFlVTM3MElaVTBIY3YwQmxDb1NSWmhXcFZqOTBSd3B5WFd0MGVoLW5SaTFmWDBfRUE1c0xIOXpvRUlDUzhWTDJ3ekVncS1BYVREMkVrc3BLcTNudVE1RHZNSE1FbHg1UE5JYkh1SVNKdlQwWWJydFRwQ3dFQ0R0WWcwVkl5dWE4SHhWdnU3cmlad2drVjBPM2JYcG43bEZ3Rmpzd1VHM2NqMFJ0YldyN2tCbkhtVHRr?oc=5",
+          "outlet": "The Times of India",
+          "summary": "The Lok Sabha is undergoing an upgrade as upcoming delimitation processes are set to reshape the political power distribution across India.",
+          "about_india": true
+        },
+        {
+          "title": "Germany's Far Right Breakthrough; AfD Takes State Power For First Time Since WWII",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOXl1QWtydm5PWlVHdmNXMGl0b01uU2ZtbkpBZFpMUUVhN0dCdEJNM24tRUdFSVVqak80NG44Wi0xdVpoR01TbUpkdFNUVWY1VjlUN00tcG00OGFtVFliZlYtd3lYWUJ6VzR1RWVXeDNCWmlxZ1ZFcTBRR3dzRUpHcnJUMHUwSmJUU3lISzRMTVJKaDFnNDdYX0dPWWpZbER4bEVyVWJvZVJKdFRMdjZtMmotRjR4SEh0ZUtDdF9FdEktdFduekQyVVNNOGVzRjdsZkRyaFc1R08xOUdSVXgzQXRka2hRSzc1QUIyYjhnemcyZ9IB9wFBVV95cUxOWlByYUlHcWdBR2V4Xy05MnlIQjNidkJGTFREZld6d29HRU1OaEVaS21jUVV2NF8yMFEtQjBLR25PX3F1S0VDMi1KUnozVE9lb210RkFib2hLY3pZVThIZkkzc0piRXJLc1Bpc3B1QlNoOGtjNXJhWEJWczI3QTQ2bzRrRGx4cGs0LWdqZWlTTThydUFDSmFvdHlDLXY0Um84a2FRd0tBdmZleHdraWdrbkR5U0dOaG00ZXA4bnhiMGhRTTdnbXNaY3ZlSHlUREpCOHdJdjZ0dzdEbHhuZHFSMVU2Z0s4VENMMHg5bHVpbXdSelZsRE9R?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Germany's far-right AfD party has achieved a political breakthrough by securing state power for the first time since World War II.",
           "about_india": false
-        },
-        {
-          "title": "‘We came for darshan, not image makeover’: Akhilesh hits back at BJP after Ram Temple visit",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQb3BwY0hOZkNPWmhZSWZhQnpwUkZLWEJCMlBKOWpxcmtpUk1uUHc0eGlpU0dpY3p4YU9reXd0VnJ0bm9wNXloRUtXM1dFd1Q4a1ljV3ZyN0ZjV1dOSzhmNlFvMV8xY1ZhRjJvUlVfSUVGYXljd1BWLU41dWtIYWt2WWRqSzRFYkNzODA4R1JFMGt5X2VLcVMwdHV5OVpxSkZqdm9DT0RTWmx3NjRzeE5YaWF3eE5wOEw3T2pWcVpUYlNnVFU3SXQ4MW1LMklJQWhrLWZDN3FlX3NrNk9fOUtRNWZSeWUyVFl1R3I2VURuYkIzMmFfMklRalJRR192Mi1FWEJEY0haSG54QUF5ZWJBMnZPSVRCeFF0S0RoLWgybUdEekpYRkUwY2Z3YWkxUDkyYThvUmZ6MzFxLW_SAfABQVVfeXFMT3ByTkE4ZVo3VDVVNnpDOEY0VjBkQkxud0ZSR0x2QUdOUU5PeUxxMmF0a01iSVVWODRhWXVheEJuMy1XZTNJaTlaQmkxdTlRdkkyc3dVRTNkM2R4RXp4bTBNeHJTU29FeVlRbklrN2FGeDVyLS1zYW1DM1Zfd2N3X25wdDNZcXlDMkp3NUFpbGFzeC1udEltY0hPazVKRy1LamkyLWtyZHdmUXR3dHg3TzVoOGNaTzh4Q1ItYWkzOWtNaFZvbFJFa2JmRGZFSUVVZU5aOGVIVU5OZ2RDZ2lTU1NOZ1FpbVpBZUZxZnEwdDB4?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Akhilesh responded to the BJP following a visit to the Ram Temple, stating that the purpose of the visit was for a traditional viewing rather than to improve public image.",
-          "about_india": true
-        },
-        {
-          "title": "'You Defied Threats, Money': Rahul Gandhi Writes To 166 MPs Who Opposed Delimitation Bills Amid Cross-Voting R",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNT3l0Qnc1bUlzTzRCSWM1ZWxXRGZQY2JIVTJYWVJ6SGo5dDR5YkpFN2FlbUg3ek1qSDVXN3g2elpiNlg2ZzU5OVpUS2hWWDV0OURoSUlnaHczOTVIQm9NdjFDemZBRDZIVU1HbzdqSjZyTWg0Z19PeGpvM2YyTktZeGNodjY1V0dBZG13a0RXVElJd2kzYlRydDFzdl9ESkpraXVwSjEwN25LdTNsajBnbDZZeFU0OEFSU1RPNFYtVWNiVjNDc1hXS3pyOHc5eGVoS0czXzZ5dURXa2hNaUdTaHJURXFncG5wcUVvVDM3Uk1peWfSAfgBQVVfeXFMUGZVcEI3WlFlclE2U3V5QTFOSFlzS2JULUlJSUpuNGRhVzgwSmRYY05MTGNmNFoxUGtpVkhlQ3dZT013Wjd0MUlaTXk3M3htclpKaHo2d1dBRWZ6Qno1NHVuNHdtOGFLektwN3V4LVFJSTkzWS1oYTdGaEs4X0p6TUZhdTJsdy02cDBFV1Bhc2lzY19GMTBSbnJNdm1UdkU5dU9NY19TMG4tWENmaTNOSHV2RFhaT3RZdmZYQ1ZKTzFiN21Sd0tHc0F2NWpKUi1hSUFfN2kwQVAtVGlidHRCN0s4SmE4ZDl0OGdZbXFhZmUwZ1VmZDROS1M?oc=5",
-          "outlet": "Times Now",
-          "summary": "Rahul Gandhi sent a letter to 166 members of parliament who voted against delimitation bills despite facing threats and financial pressures, acknowledging their defiance during a time of cross-voting.",
-          "about_india": true
         }
       ]
     },
@@ -131,39 +131,39 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "DOL Launches Sweeping Audit of Green Card Sponsorship Programs",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHdQcjFDbklxdWx5dWVZTTFjMGV4R1F3TnBjUjZxN251cGhJZGxiNE5RbFplRlJwd3VudERiYUVwVk5hVjI2aUk5YUFBMHpSdVR4dldaS1ZhRG1SbHRZaXp4dHYtUVJyU3BzNDNfaVgtREoxYV9OU2lEa0ZmdUYtelRodWVuMTRGQ0FNSmdONnBVSktDWmtnUElGRHg3QW8tdHQ0Qk1adW9JWEpZNFg0cQ?oc=5",
-          "outlet": "Bloomberg Law News",
-          "summary": "The Department of Labor has initiated a comprehensive audit covering green card sponsorship programs. This review examines how employers sponsor foreign workers for permanent residency.",
+          "title": "Department of Labor Launches Foreign Labor Visa Fraud Audit Targeting H-1B and PERM Programs: Key Implications for U.S. Employers",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0V4U3Bya2I0M2wzUTFVbkszS21zMmgtb1g2MEttNnFXVnZpTGExOU5xSy1nTHlQazhvdVV4NjBIRGc1TThtcGJmVm11MTlUTEdXMk5VLURHNUdfbDhXV2pCNVNlY3NxVEtQV3dFcHhhQ09HNW9hSVhKYzdiTTUyaGI2c2xadw?oc=5",
+          "outlet": "JD Supra",
+          "summary": "The Department of Labor has initiated a fraud audit focusing on foreign labor visas, specifically the PERM and H-1B programs. This move carries significant consequences for employers in the United States.",
           "about_india": false
         },
         {
-          "title": "USCIS expands online work permit filing for J-2 spouses, pending green card applicants; Indian researchers",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbXV4MGZjUkVsQ0NlTy1QWktDc25hWV93b2ZtbUVkRHhGc1N2N1lMU095WlVVbjl2S2lkeU5TVHg3MjlaYXR4VmV0WUhkMW9YYmNUUmQ4T3BodGpnUWU4TTRLM3hpS05nZUJhbUFQY2E0dWJNNk9uV3IwZE5EX2p0UnlCaWtNTzRpalVUQy1GWFpuWmFwWUNVVGdIQTRuczdhM1JFY3p1a1ZHdkpuMWprN2NkM01rVWN3RkctT2VIdzJmTUVjeG1HTWU2bHA1NlZWMVNwVDg0ZDMwRkNqSHdXWVN0SERDc01HRXh4LUJoRDQ5RnlhM3FGbnlQWXBjRkp5dlRMdFZPNy1ZZWEwOV9iZThTY2FnZ9IBmwJBVV95cUxNRzRvVENxTFRPTGxkUEpCa041aTgzU3YxSDVuZkhKSzNtd2JITWxUaGZtaFJ3a1RoS0tZYVY1VElRaUVkOE1KRDdrX3NjY01xWW0xUC1pQU16NkNSa0E4QzFWX0dUQzg4dzVfaW9lcEtHRUwzOVdmUDl1TlYweUctbXNMaWlDckVaWHpKZDN2S0dOeXpxWmpPendpSzlLbmNicHBWZ3BxLXRtV3FnOFFOWVliYUI2NWJpcXNUeXVMSGY2aDJ6NzlrVnc5bGdpVUM2eHpVejVpY0piOWFFZlItRm9pTTF3VzhGNm9RYjR1OXJMZGh2Z0hZX0R2a21idV9FSzhOSW40ckhRUFUycGZ4MVZBTmYwNktOX3Vv?oc=5",
-          "outlet": "The Economic Times",
-          "summary": "USCIS is broadening online filing capabilities for work permits to include pending green card applicants, J-2 spouses, and Indian researchers. This expansion allows these groups to submit their employment authorization applications digitally.",
+          "title": "US bill seeks to end H-4 work permits",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVlMQ050RFYyMFhkMXpWZjhScFd0TF9vaG44REY0R3NzZVZyTTluVjNhN3VUbVlrLXktUGx4OGFjd05xNmpIa3IweUdIUUNMY1prcXFIRVBEY0twcGdYcnlUS3Z0MXlPZGQ3TFBTVndGVF9FbjZvb2lVSTZ6U3Z1eW94R1hqSTIzVTQ1M0ZKcU0tUQ?oc=5",
+          "outlet": "New India Abroad",
+          "summary": "A proposed piece of legislation in the United States aims to terminate work permits for H-4 visa holders.",
           "about_india": false
         },
         {
-          "title": "International students express relief and criticisms as Georgetown resumes CPT",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWVxekF2UmtnMlpqM1lOSzAtNjZEd0FHMjJVZG1LclB2NG45OTFPVWwwc2pVbDJmNU83c3BZcXRrX1RxZkdtblVPcV82X2J6MUZSNUc0c25iSllycjhWSGQwUTF2Qnp6Q0taalBiMGFvOUk2RmJKekFQSXItODdkQ250RVRKUFR1SUNKOFJ5blQtNFl3ZTZjYWZYRVFJMUJXeTQ2WmNtQzNLVEpKNDNfMkx6akhYY0ZoVnc?oc=5",
-          "outlet": "The Georgetown Voice",
-          "summary": "Georgetown University has brought back Curricular Practical Training, prompting a mixture of relief and criticism from international students. The return of the program addresses prior concerns while raising new points of discussion among students.",
+          "title": "H-1B visa Bill: US firms may face $250,000 fines, hiring bans for fraud",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEo2SUVycXFaYkpuRlJYcC1WVlZNQld4UkUwcVI5QzlZUXVoLXpDcjVSUGsySzliT2F0OEVTN2VhcUs3b1RvbjNLd1RoaWJzbzlOalFDVVdQR1BiOUNTOV9Vc2FlYmtNcG1ZcTh3QkxYVnpLTXhQczU3amdJbUJadVJkS1lYNDVfVXlzTW45Q08yRjJILVNNbXpnd2xNb0x5N0ZYWHF1UnYwSVFpUzk1VS16bWJPTlA4TXpiUTZwbXJBNF8wMWpFQl9jWUI0dzDSAdQBQVVfeXFMTUdrMk1tYTh3LW1fMFJhMGV6RWhaSEk3OG94V1g2WTRodUNXeWc1VDdHVGs0dkM3cWdmLU13NFZQZ2ZVUHA2dTdnUV9PaHg5NEFxMUFNSEQtck1TM0gwR3BVc29RVFBISW5zbEUwZTNmU3lqT3owZWVzZjU0SVNObm9QRXJGVnQybDdINTM0X1A0UFBVUHQxTmQxV1B3dllZempaS0hqWUs5ZEhsMEFuWVZzd2xfQV96Q3J6c0l1MG9UVGlVSGNhdjhfbTdRaVZkOThvalg?oc=5",
+          "outlet": "Business Standard",
+          "summary": "A new H-1B visa bill proposes that American companies could face hiring bans and fines up to $250,000 for committing fraud.",
           "about_india": false
         },
         {
-          "title": "UK revokes university’s licence to sponsor international students from Nigeria, Pakistan, Bangladesh and elsewhere over immigration compliance failures",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNjgzWFRfVlYwV01vTVg0MXhVS0EyQ0xlNHFZYXVJWVMxVHV5MkRWZDBoMWlOckVmVGtLTG5pZ1N2d2pZanlsQ1ZvZ2dsZS1SaW1tRGw3elE5Mml1WXUyS2VzMjBsaWxMX0ZMVTR4amlHUm9KRWE5UUZ6M2R4aC14WF9QQVZzaVJrYXF5U0ZzWGpnTmFPY3RSWUpUcGVKQ3p1T2pYSktZTGZTMXNQc1hEa1RDV1V3ME1PeU1TVzU4Nkk5TDNYbUR1a2pGUlh4Zm8?oc=5",
-          "outlet": "Business Insider Africa",
-          "summary": "The United Kingdom has removed a university's sponsorship license for international students from countries such as Bangladesh, Nigeria, and Pakistan. This action was taken following failures related to immigration compliance.",
+          "title": "UK Revokes Buckinghamshire University’s Licence to Recruit Foreign Students; 500 Face Transfer",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVRxVlZ2VjFRRXJha0dTQ2wtaGFYdkEzVnJMTmJHb1hKOTdQM2lOUzFyRXdDc2lYT1NkQVJSZmJiV2Y3N21waWVaN1VBMUhPa3YyZ0lqenVCZmgyWVN2MERhdkRpWC1zTVZ0U2R1QW02NFlhb09aWWZITGJHTlRrM1pmc1RhZUhycDBuTGU0RTg5WUJXMmdSbWZMVEdUZEkzMGl5emhVWHNwdzlGNmtQU3M0M0t0QWs?oc=5",
+          "outlet": "Education21",
+          "summary": "Buckinghamshire University lost its license to recruit international students from the United Kingdom, affecting five hundred individuals who now need to transfer.",
           "about_india": false
         },
         {
-          "title": "Where International Education Stands Going Into 2027",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYWxiMHFha3ZhbHhQazEzNFdlU2xVNHhpbHhiMFpvSmZvdW5NMmZ1RkpjNVlWNTdtMHpqTHFRWlBNYlBNeW4tckZDbWlhQlpCN0tmMEVzdGoxbE9lZUREaUNpN3hIWnA5Ty1UVjNhZEtzVFU0b1BzdGdQWmgzdXJVR0ZoSFp1V3Q2QS1uMWVfOE50X2RHSmZUVUViOTFuTTI0LXlnU1lhSlphc2VkSmVDZEo2Nmc3QWVZLVV6Qy16T1cxVUFmX1E?oc=5",
-          "outlet": "Inside Higher Ed",
-          "summary": "This report examines the current state of international education as the sector approaches the year 2027. It outlines key trends and conditions shaping student mobility worldwide.",
-          "about_india": false
+          "title": "H-1B Visa Curbs, Fewer Indian Students: MEA Highlights Challenges in India-US Ties",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQak83RXhXV2ZNNEdHSUloUVE2VF9YTWVKeHdPLUFaVmU5ZE5SZG9HZGFONEVOZDZKZFVuVHg3cHU5Q1NxMk5od25MemhrVGZPajZYUFZ5ZkVGRGFQRGNYMlhMeWh0ODdMLXFmanZtWl9sNmIwM2RBc3VFOGRFYzljQ25uM1lkazk3LTIwQk9UX3dzU0czSmM0SnN1a2x0c0EtYU8wRjNXbUlJUFdZWmRtajBpcXhlRzVDM2fSAcABQVVfeXFMT1FJc0hDMXloWkp1UF9TQk5JWk13SkxOQmNNTVpydlpVcXI5NFJEV1J1Z0RVandFdDVicjRxSVhPOGstRk9RUlNfNDg3cG5aSjJ6U2hlbEpqVFptZWdtaDRXQjZpRTNLOXUteG90UzZnZG5hMGI1aFNaOG8xanl3cjhhV2VYQzFIc2VEZDlycVZpcU52ckJLMlU0ZnhKZ3lkSmNvaS1nQ2lQRFBtcnF6U21YSzVTUWlqeW4tN3FYbURP?oc=5",
+          "outlet": "Jagran Josh",
+          "summary": "The Ministry of External Affairs pointed out that restrictions on H-1B visas and a drop in Indian student numbers are creating difficulties in the relationship between India and the United States.",
+          "about_india": true
         }
       ]
     }
