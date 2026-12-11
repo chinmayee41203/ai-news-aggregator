@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-10T13:35:58+00:00",
+  "generated_at": "2026-12-11T13:36:52+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "Nvidia Warns It Could Face Large Fines Over Possible Chip Diversion",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGlzWEV2anZ2enN2WFk4em1FMTNiV1RGMWFNaGZWd3B2VDhJR1kxOXVPWEoxVll3YnBqN0FyX253X3lnT0ZGVFNNRWJ5cVA4ZldrZWtxalVTcU83a3lZdVlOUHJaeE9ITkI2S3JtUVE3T1ZibTJfODN2RUZIWC1Ib01KVHBFSEZXSDdYRXNiYVUtdWJGdXowYUFhOE5DMnJmMEE?oc=5",
+          "title": "‘A counterintelligence catastrophe’: Lawmakers say Jensen Huang’s latest testimony did not allay bipartisan concerns",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEdfTUFmeXZZYmlFMmM2MUNQNG9ZVlpHN0pjYUh0OXZJRWlNVVVvTm12TFUwZVJkV0dKdDdnTlVIWGdYQXV4RkJ5Zzg1c2F6YjJ5ZmhQcUM1M29ob1B1OXFPWGlIaXg0ci1qbHdVUG4wUEZyR2JOLV96UQ?oc=5",
           "outlet": "CNN",
-          "summary": "Nvidia has stated that it might incur significant penalties regarding the potential diversion of its chips. This situation highlights regulatory concerns over how the company's hardware is distributed and controlled.",
+          "summary": "Lawmakers expressed that recent testimony from Jensen Huang failed to resolve bipartisan security worries. This highlights ongoing tension and scrutiny regarding the situation.",
           "about_india": false
         },
         {
-          "title": "Dead people's claims, changed bank details: AI cyberattacks hit US portals in 17 states",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQczBBSGV3VDRFTmwtd29VVkVRbEJWS2JWY2lxbHBVYXBnQ0t1TC1GcVBjX3gtVkxrWTUwa085TWFuRjMzYnBrTTNib3hYd215azhwVTl6T1NSWVZiUW5jYk1wMndBQkxpTk91T1Z3b2VycVVNSEM0RnFXNXA3MGFtRTdwV2NYZXNZZTNsM1pjTjZCQlh0MS1CRkllMm9fZXFvb2kwNVp1V25JOHM5bTV2VVVCTTVOZXlUaGttaE5ERG10SGdKcHpVS1A5dE5WVDVoaFoxTXNwd3g0OGpWTVJCamhBZzJuOWVjRWdfRlFRc1ZWRUpMdkF3Vm1XVXhOR0VxWFdEU1pIZC1QbUxJQjlBOTNEWm1ETG50RWEwQWxvZmdiYlhoMDdma2RYaWc0am94UlUxZzJIMkJSMWvSAfABQVVfeXFMTVdwNmtSTGU4SXMweW9ZeU1BQ0licVJvc3FaSEN3TDYtWWh4el9oNkhXRF9BeGRQbU5OUnhoV092TkgwNF9hQks5VlM1MU05SUZDYlVpeFh0bjlUSjBXMmxRM1V4OTVUY3hWUGNxT280ZmRmWUFXbzJyUWxzWFRINWEtTEFWMHowZzdhS0o2cm5mNGQ5TTZDTFhZemNubGFQUEJNOGVYN1kzMm4tVWN2SmdHREtnNzVadi15UENSaHBtczJBTGRQZWVEc3d1MEdwRWg0RGt2VGxTcTVHRmN2TGo2d3JyZ1lDbC02Q2lYMUNQ?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Artificial intelligence-driven cyberattacks have affected portals across 17 states in the United States. These attacks involved fraudulent activities such as using claims for deceased individuals and altering banking information.",
-          "about_india": false
-        },
-        {
-          "title": "Google Launches Minis To Take On Meta Muse And OpenAI Dots: How Its AI Agents Work",
-          "url": "https://www.timesnownews.com/technology-science/google-launches-minis-to-take-on-meta-muse-and-openai-dots-how-its-ai-agents-work-article-156645613",
+          "title": "PM Modi, Macron, Sam Altman Passport Data Breach Explained: If Their Data Isn't Safe, Is Yours?",
+          "url": "https://www.timesnownews.com/technology-science/pm-modi-macron-sam-altman-passport-data-breach-explained-if-their-data-isnt-safe-is-yours-article-156653608",
           "outlet": "Times Now",
-          "summary": "Google has released Minis, a new line of artificial intelligence assistants designed for Workspace users. These tools are capable of organizing complex projects and working across various applications to compete with similar offerings from other major tech companies.",
+          "summary": "Passport details belonging to several prominent global figures and leaders were exposed in a significant breach affecting immigration systems across six countries. The incident raises broader concerns regarding the security of personal privacy for everyday individuals.",
           "about_india": false
         },
         {
-          "title": "Amazon launches Alexa for Shopping in India, brings personalised AI-powered shopping assistant to app and",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSHVrd05GSmloVFJqeE9VVUhMcjBVYk45MGRPN1JoY2NwTXlYS1VPcGNtRVFfeXlPU01BNVI4Um9mRUJYdE1DNC1xLWpmWEJhYnJ5UXNzRGRtSDZNT0w0LVBiQnhxVVk2SlJXLTFtT0lFTldXSml6TnF0akJBSjM3V0J0M0xCSnBhanlaT2t3bTJfSzFaT3QtakxLX3NlU0NBdEMzVUtsc2hFZ1BkTnpYblNQSGU4M003QUhuQmZkd0ZiU21uZlU4dXFmcWRwXzh6dGNkRHhFcDlHYWt3VTlYaDlUdDRaWHFvMVBXM013Sndya29Ta0M4alFQdmRDLUN3Vm92bUk5R3dsYkMyOWlFNkN2T2pIdVpDNDctMkVLSU3SAaYCQVVfeXFMUHlWd3RpUVdHYW1rcjlVUXgtY0JyTjZWNGZCSGhVYkF6Q1FlVHp1WXhVV2V2VVY3QmpaR2tUazJZSFMzNmpLMGI4azQ5UktoLTgyN1JNSGFIdDBuQ2Q2YVFSeGhMMTdieFhNTl9LTDM0cjlLZ2hSd1BVWHhhOFZoZW1MS1lILThsWUZSdEcyQ3lJRkFwdE53QXhQb0hPZDFLSGtQWUw5VkM5OUNkWkp2V3NIdFJLVVJkYl94VzlfbGxXcVBqcXpIT1MyRU1UY3M1dGhpaVg1NHY5VmVKZW5Cd0t2UHVZNkdpUFU4bEdkYUtjUzFhWF9weTBqYmpJN3gwak12OHI1UlJTNnFXQmJSNi1Tdy1mNWo1X3JIMjlnX2FFUkU5bmdn?oc=5",
+          "title": "Anthropic CEO Dario Amodei is TIME’s Person of the Year for 2026, what you need to know",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVXpGSlNQRWxXWXVENXEtUThFaDRPcEhkNmhybjFFTEZmT0t2VU55T085cGQ1anh4S3oyQTVuaWFScXR0dVlkSTNIaG9xellJVHpiZ2lRbkhhYW90bHJTYWFtak9fcnFxRld5dkVmeU01S3otRzhDQ0p3ZGlPRkRoOV9CekRZakM2TjZfeVV3Zzg4QVMzVlcwckNKbWRWTW5ZUTRJZTVTVzRYb2EzNzJ2Q2xkZkM2Y0VDRmlMZDRmMHlYVzBIZ05sUkhlQ0JDQ3MtLVd6RFpKcThKakVpdHdPM2hQdDFObWVoRllBbGV5LWQ3YmQz0gH6AUFVX3lxTFBGTXhxcTgzNE1yZzJlcmR5ZnFVREpTSVVwRUxXSWdKclJOUGJMa1dsQnRwelo3YkVKT0c3UVBwUEZ6aXVDWmJvYzNoM0lCM1V5ZlJEeHFQX0lkbGxab2NnTkZ6QjBiTzlwQkdNektSRzdlOVI4eXhKbkoyT1dfY3FSNnlTMG1Zc3FZN0tja1MzQlV5Vk5FLXRrUjRrN0xPa3Q0eUN4T3JkUUdfci1WTjd2bDlvVDhwN0ZBNlNkanNsVmxUbF9Ta0c1ZW9rU20xM3VMSTdCdU82a3RUYUNreV9vc2JwNHhUNTE5RTgwc3RuYlZCM1AwQzloVmc?oc=5",
           "outlet": "The Times of India",
-          "summary": "Amazon has introduced Alexa for Shopping in India, bringing a personalized artificial intelligence shopping assistant to its application.",
+          "summary": "TIME magazine named Anthropic CEO Dario Amodei as the Person of the Year for 2026.",
+          "about_india": false
+        },
+        {
+          "title": "WhatsApp, Telegram Users Won't Face Immediate SIM-Binding Deadline: Here's What Govt Said",
+          "url": "https://www.timesnownews.com/technology-science/whatsapp-telegram-users-wont-face-immediate-sim-binding-deadline-heres-what-govt-said-article-156652733",
+          "outlet": "Times Now",
+          "summary": "The government has relaxed SIM-binding rules for messaging apps like WhatsApp, Telegram, and Signal. This allows current users to keep using their accounts even if the registered SIM card is not currently in their device.",
           "about_india": true
         },
         {
-          "title": "US patent office rejects Oura patent claims linked to Ultrahuman Ring Air ban",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeVBlQXd1ZDdPWllCdE9kc0FWR21XNmMxSTJvVTh4UFFjX3J0bXNwUHIxbkI4Y3lZMHBrMmZKalJMbExHeUt2MkVBUzFEbTJ4MUdDOXI4ODc1ck1JOXoyZkdhQ19lRzVVbkZRZ3lOVlNVcnZnSWRDSGszN3plQmtKdld4VjZjcmhxNVFYREQ0RElNb2Nkcm4yLWY3M0NxUUQ5Wk9NcTJ4emRFYmkxZVhUdmVHQ0U2MmswcUgweFRkZVJnR05LSVU3RFFRWm9PNlY1a20tZE43VlE4cWxSTjhlM0EyTWRHaFRhcDcwWHJzckY2QdIB9wFBVV95cUxQYXA4N1ZsMUdPRVFBUUxreGd0bmp1LXRDWVA5TTBvUVdZcmZlV0J6dVVaWE1VNDdkYmp0dkxkdWprZHRUcXFiRWJIQ0VaT1Z4YVQwRDdXS2MyU1Zyanc2V000TGNRUVdHVW9leXVfd3pXZlVkQl82SjllUlNrYVRheXRZMFN1YkdVUkVVMVdOTlpLM21IejI0U20tMG9BOTFmd0l3SDU2dmdURzBWQ0luaHQzNEFIRFBZZ0NXdlprb2QzdVNiS2lpVkJ0V25iVEZTOUNOaU5lVy1sQ1lVN090MHdhQURyV2FZNEU3ckd0bF9RLXA1U1lv?oc=5",
-          "outlet": "The Times of India",
-          "summary": "The United States patent office has denied patent claims made by Oura that were connected to a ban on the Ultrahuman Ring Air. This decision affects the ongoing intellectual property dispute between the companies.",
+          "title": "Meta Doesn't Want You Using Instinct AI On WhatsApp Anymore: Here's Why",
+          "url": "https://www.timesnownews.com/technology-science/meta-doesnt-want-you-using-instinct-ai-on-whatsapp-anymore-heres-why-article-156654941",
+          "outlet": "Times Now",
+          "summary": "Meta plans to block the rival AI assistant Instinct on WhatsApp in multiple markets, including the US and India, starting mid-December. The change affects how users access that specific tool on the messaging platform.",
           "about_india": true
         }
       ]
@@ -49,39 +49,39 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-          "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
-          "outlet": "The New York Times",
-          "summary": "The Federal Reserve increased interest rates and indicated additional hikes are coming to address high inflation. This action occurred while the administration publicly pushed for rate reductions.",
-          "about_india": false
-        },
-        {
-          "title": "India-EU FTA Gets Final Nod From EU Council, PM Modi To Sign 'Mother Of All Deals' On December 16",
-          "url": "https://www.timesnownews.com/business-economy/economy/india-eu-fta-gets-final-nod-from-eu-council-pm-modi-to-sign-mother-of-all-deals-on-december-16-article-156645359",
-          "outlet": "Times Now",
-          "summary": "The EU Council has given its final approval to a comprehensive free trade agreement with India. Prime Minister Narendra Modi is scheduled to officially sign the accord in Brussels in December.",
+          "title": "US Hikes H-1B Prevailing Wages by Up to 30% in Major Visa Overhaul",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeVgyS1hZV1p2cHdJTm9Fa2pxOGlmcGg5R3dzV2dlN3FMSVBmN3E0RVNtNms2M1Jacmhiek9XVDJmdHJibnY3c1FCUFlpVzVoei1qQjZQaktVOGZSOHJBOGFtM1dPNmt6V085RkFuQVdPUUVSQy1zX0xSUUVDV1k2T3I0T2RNYzVJakVBZFdveUdicGhQajFtOHFn?oc=5",
+          "outlet": "Kalinga TV",
+          "summary": "The United States has significantly increased prevailing wages for H-1B visa holders by as much as 30 percent in a major overhaul.",
           "about_india": true
         },
         {
-          "title": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5",
-          "outlet": "CNN",
-          "summary": "Nvidia reduced the salary of its chief executive officer to one dollar and submitted a delayed financial filing to securities regulators.",
-          "about_india": false
-        },
-        {
-          "title": "BSE suspends trading in SpiceJet shares as cash-strapped airline grounds flights",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/bse-suspends-trading-in-spicejet-shares-as-cash-strapped-airline-grounds-flights/articleshow/136611735.cms",
+          "title": "Wall Street takes a $1.5 tn hit! Stocks fall 3% as Trump targets Fed over 'insane' rates",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-tumbles-3-amid-ai-fears-and-interest-hike-trump-blames-feds-insane-policy-rates/articleshow/136639432.cms",
           "outlet": "The Times of India",
-          "summary": "SpiceJet grounded its flights and faced a trading suspension on the Bombay Stock Exchange following severe financial troubles and reporting a significant quarterly loss. The airline's board is pursuing capital-raising plans to navigate its liquidity crisis.",
+          "summary": "US stock markets dropped about 3 percent as President Donald Trump criticized the Federal Reserve's interest rate policies amid ongoing investor anxiety. Technology companies faced heavy losses due to concerns over artificial intelligence funding, while persistent inflation complicated future rate outlooks.",
+          "about_india": false
+        },
+        {
+          "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+          "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+          "outlet": "The New York Times",
+          "summary": "The Consumer Price Index declined slightly in November due to falling oil prices, although energy costs continued to affect other sectors and consumer spending remained active.",
+          "about_india": false
+        },
+        {
+          "title": "Tata Sons to complete listing plans within 180 days of nod; Holdco submits IPO roadmap to RBI ahead of deadline",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-to-complete-listing-plans-within-180-days-of-nod-holdco-submits-ipo-roadmap-to-rbi-ahead-of-deadline/articleshow/136639667.cms",
+          "outlet": "The Times of India",
+          "summary": "Tata Sons plans to finalize its public listing within 180 days of receiving approval after submitting its initial public offering roadmap to the central bank.",
           "about_india": true
         },
         {
-          "title": "Airbus Under Scanner As Over 13,600 Aircraft Face Risk From Engine-Fire Switch Design",
-          "url": "https://www.timesnownews.com/business-economy/companies/airbus-under-scanner-as-over-13600-aircraft-face-risk-from-engine-fire-switch-design-article-156646197",
+          "title": "Reliance To Pay Rs 16,371 Crore To Settle Long-Running KG-D6 Gas Dispute",
+          "url": "https://www.timesnownews.com/business-economy/companies/reliance-to-pay-rs-16371-crore-to-settle-long-running-kg-d6-gas-dispute-article-156654394",
           "outlet": "Times Now",
-          "summary": "A potential engine-fire switch design issue has put a large number of aircraft under scrutiny. Regulators are being urged to ensure the faulty components are replaced promptly.",
-          "about_india": false
+          "summary": "Reliance Industries agreed to pay a substantial sum to resolve a prolonged dispute concerning natural gas migration from neighboring fields into its KG-D6 block. This payment brings an end to the extended conflict with the government.",
+          "about_india": true
         }
       ]
     },
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Supreme Court hears case on one of Trump’s most controversial immigration policies",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTF9qMDJqOU90dFFRemx3X2VWTzhkSU1yREE0NU96b2dMSDRJTGRlWHNYdU5GRG15NENuVGJHWnNBWHBzSzhzc1hzQk52c0dwWTU4QlBUZWh5dnoydjVDOVVzU21CYTAyZXpOYUZRd1BRYjljU1NNOXcyQk9uRVZzbHEtRG4tSk1hVG1LVV9jbUhJTk1lbmZZMlB4cHF2bFUwei1KdXIxT0hvLU1Md09ON2dXVS1pS09tU29qcHpVUTdIcjlOUjRwUHlxV0wxM2NPS2o5RnVB?oc=5",
-          "outlet": "CNN",
-          "summary": "The Supreme Court is reviewing a legal challenge concerning a controversial immigration policy implemented by Trump. This case carries significant implications for the future enforcement of immigration regulations.",
-          "about_india": false
-        },
-        {
-          "title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
-          "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
-          "outlet": "The New York Times",
-          "summary": "FBI Director Kash Patel traveled to Russia for an unannounced visit with an undisclosed purpose. This marks the first trip to the country by an FBI director since 2013.",
-          "about_india": false
-        },
-        {
-          "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
-          "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
-          "outlet": "The New York Times",
-          "summary": "The House passed a stopgap funding bill to prevent a government shutdown through March. However, reaching a final agreement remains difficult as the Senate pursues its own legislation containing a broader year-end policy package.",
-          "about_india": false
-        },
-        {
-          "title": "CWC Accuses Modi-Shah Of 'Gerrymandering Plot', Says Delimitation Is 'Sinister Plot Against Democracy'",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYXl1QVIwa05nQmdtaXZLdk5PMnNzd1VKTS1abnQyT0dacHVlcUx4djQ5NEJTSC1jWGwtSmpmX09UOVVXY2pZck5hRDg5ZF9XU3ozZS14WUtpUUdLcDFmRmcxdWxNV19qUlJmQnMwcnZiTndtcEF2OGN3VjQ0dXVVdXVaMlVUbVF3T25yOTRzeEE4ZXlXMXcwT3N5VjRwNURWaDRDT3RUUE1jbDhwc2FHSm05MDhLZUlrOEZOeS1tOTVobVJva2ZFT2FKdXNqZGxFQ0drVWk0WFJEVHY5cWtDU00yRFPSAeoBQVVfeXFMUDNvdEJlTnV0TWg3bzV3cFJxQWxBQ0w2SDdoWUFnZlJsT3A0YkYzeEJsblZHZ1NhOEp6OTZvS21kanZHNVZidm5zWUhVV3F6TF9mWGJjb0ZxZW1DOUN2RXRpaTZtbDEzZ2xpUjhXQjc2MlZ1bEVYZE04NXVlZ0tNeThRX1o4ZGpSX3dQSFBEZU9UeDdZTC1La1BLeUM1X3lhTDREUEFuOXloRW5QOEJ0TG1Gb3RYYTRVNUY3YWJfcjlPLUNKdUpVTnNfYlJyejlONU5vdTlEZHpLRXRoT2NNMkwyRHdudy1jYmdB?oc=5",
+          "title": "Gadi Eisenkot Becomes Israel's New Prime Minister, Wins Confidence Vote In Knesset",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNUZwZi1ra2pfRG9vSFNodXFTYjkzcmREUHRTNEFVRERENW8wMWZyZFRPMjlIYWJFOWU3YUVXZWVRS0oyWXBHa2F1Wms3V2paQzVmOWZFM1paWGxHRkN1cFlmQ25hOWpjUnc0aUc4aXRyZUVfa1lEMnpGVkVlWGdrOVl1Qk5yZEpWQVRPaEtOTHh0eE9FamNsWnRPWm5xQ1RGbWw0Y0FicjUxZVdjRjl5ajZMTE9ycWt4NXJWWldHU0xqRlhVVGVmMXpmRWRSMkV1dWxIVW94cy1PSjNneHfSAeMBQVVfeXFMT2ZSQTdEMmdOT0FfY1ZRb094bkNUOG1YNjAxQldiWmJZWEZqRS1scnM5T255dVRvMnRpSUJYLWdZUzhPZEQxYWhqMXcxQW1kQWNwMkJ5bTVPRnR1LS1EeGxEY1A4TGtKazhLWUR3bUxUa2xVZkduWlh4TkxVRTBjUUJUQnBGcElrUW1RWmUybEhJUzhZbVJNR0NhdjNkNXJZTFpLVGhGWmtRMXRnQ3EyUk4ySVYtNDB5aVo0ZDN0aGRJTlJwejZGRFdaTS1uZTQxRDc0NWtVby1qWGo0czBmTlh5WEk?oc=5",
           "outlet": "Times Now",
-          "summary": "The CWC has accused Modi and Shah of orchestrating a gerrymandering plot through the delimitation process. The committee described the initiative as a deliberate threat to democratic principles.",
+          "summary": "Gadi Eisenkot has taken office as Israel's new prime minister after securing a confidence vote in the Knesset.",
+          "about_india": false
+        },
+        {
+          "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+          "outlet": "The New York Times",
+          "summary": "The House approved a resolution aimed at restricting the president's ability to wage war against Iran without authorization. This vote marks the 22nd time lawmakers have considered such a measure regarding the conflict.",
+          "about_india": false
+        },
+        {
+          "title": "The Supreme Court Weighs In on Third-Country Deportations",
+          "url": "https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html",
+          "outlet": "The New York Times",
+          "summary": "The Supreme Court expressed skepticism about the administration's policy on third-country deportations during oral arguments. The justices also appeared divided on the appropriate judicial response to these actions.",
+          "about_india": false
+        },
+        {
+          "title": "'Battle of ideologies': Rahul Gandhi sounds poll bugle in Mathura with an attack on BJP and a dig at alli",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRW9nY0lQVkE2cGFma3dGdmloZlZwRXc5OS15WG9rWTRNbHBCZVNBcHlHUW94eXh6SE90VzIyczNTeDNMbjhhOW9nNkhLaHk4RWlNUmd2MlBzWFU1RDhFNmR4M3JqZ2NNMkhMUnpXMHIxNGVWSGR3dHlsNnlBY3hXX2lWUHAtVmNnZVhkVmY2cjVMc1p5ZnV5bVcycHY4enpFNHB1a2xNTnBQMXc4dlNSR0ZZWUlaLXQ3bFhpUUkyMVlaRDlQNzc0dl9QbTN6VU1rbHBydl9weXJvNnE4X0tMQlNLcm1WS3pibkRfQ2J0cS1HSElBVGpYS2lWZ2htakdkQUHSAYcCQVVfeXFMT3JKcUh5WVZmUGhRcXgxeXVmUzJxNmpPMlBqMkpjRVVVVUo4bWNidnR0RFVob1lyeWRvQ0RGQVQ0M2ZLZWE0V2lCeWxDeVI0MjEtaVkyQV9tWHNjWV83LW9aR1hYWGttWlpyY1U3V0UzRTJUcVRDODN4NTFHR1JDRHhidmNScHNhZUE0bHduZUdCb1dUbDBmTjYxQVBOSUkyNUFVT2NoenM5M09qLVJEVG1TM0RHd1VkQjd0TjhQay1BZTMtelJ5amE4WmVuSGZ4SUFwM1ZyUUNLNXZiS1VmeG1uTkFkZDNKQ2xDVENVTzRPeTZKa2wzc3pmcVR0cW9JZHotU01NZ00?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Rahul Gandhi launched his electoral campaign in Mathura by criticizing the BJP and making remarks about political allies.",
           "about_india": true
         },
         {
-          "title": "Thiruparankundram Flag Row: Dargah Vs Temple As SC Faces Crucial Faith Test | Newshour",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQmM5emNqZWNlcHdZUjBqc0lpelFlb2FLaUVmSktxMlVmcGdSQ3JiRE9KaExHUVBCWFlIcmN3MnF2WFNqMnJwbTRjQS1MTWhndjVlQU9uY2dhQUQxalp4QTNBMk9KeTU0VmdUTmttVzBjcEFUY1BPbldfVHYxTEZfMG10ZTVjVXdQcEFZem55R3RaQ3V1OUJPS1JEMGI0SGpua1cxTnMyV3FxbTFKTF9fd3J5YkZYWnFjTTNsY1pXZDF0bjBJOEF3eE91aWlvSUZZTWNsUkxTOA?oc=5",
-          "outlet": "Times Now",
-          "summary": "The Supreme Court is addressing a legal dispute involving a conflict between a dargah and a temple in Thiruparankundram. The case presents a significant test regarding matters of faith and religious sites.",
+          "title": "‘Slip of tongue’: Congress’s Rajendra Pal Gautam apologises after invoking Jinnah alongside Gandhi, Nehru",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZFVuOXZZU3h6SkNsc3FBa0pEWVp1RjJWVFBsWXlVelJONGtkekF6c2FBWGRoQl9MX040d0s1TldLaHBfSVNHN1hnWVNlbE9QMEpVa3Zqcjd2eHQzQXdQNURzTVBGOTNfODRhOXNyWmNkSmFBbzQtcEthdlo0ZHQwY1ctYW1WSXVFVGFjS1VxX0pxeG1kRjNtSjVLQXBHNjFVRnpUeklCVEE4bkhVRV9FNjVZZ1dTX2J2ZUVvd1luU0pLaldVdUxHRlFOeXFublZUc2VwMnplZnZQeTYyeHp0UkNzeVA2cnQycDhWeWN2bE5KdGdiOTQ2YzVKZU9tSUQwdGF1azdjZEtPRjlMc2VteXl5ODZOeWhEbEowS9IBogJBVV95cUxONW5ydkpwQlFRRTNkdFptZ2tBb3JpS2Z5bWU1UUxMbGhDNmFhWHBJeW1oRW5aZWxuVU9qT2xaS0hLRDdmWUE0ZFBOUW50NmpuLVNoNXRWVm5PU2hTWmFobU9rMjBtbF9CbGM1LUFGMmRWZ2V6Q1ZZQnV6V3FvM0VPLXREeFh6cnk5TFFVRGlNVDZHUWFhamFFUW9GNTFralpaZ1ExYTlSSzgzd0gwLS1XMjd5MDc0OGJJX0ZGQ3Rhb1JhM19QNGJRVGIyTnB1bHA5ODJOUnRXU2RlS1IyZTAzRGZuRUViYUtlSU9yRkFNck44MTRka3oyTFZKZUFSUmJydGJoZ0U4WjdHU1duTEFKcGZZVWFtV2FUdUduM3FSeU1GQQ?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Congress leader Rajendra Pal Gautam issued an apology after mistakenly mentioning Jinnah alongside Gandhi and Nehru, attributing the reference to a slip of the tongue.",
           "about_india": true
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "Harvard University resumes elective CPT approvals for international students after US court ruling",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMFo4T3dZa3BuSDNObmtmVWsyZnJMeFhIWExmdVlSRXl6VWtpOHFpM0k2b0FteTZobGc0UnlkeUNRWTdkMGRqSWRkWnZzb0VpcG1SWFFmU3hVdk85SXc1aXJNNGJ2N2VtcU96ZFE1MzA2OFZsMTByQ1NqU1A3VnJMblJseTBtMzlRaEZxakVJOUY1ZmttNzhueVNvckFwampaMTZ5MTRmMkhsLTFFZWVmdERHM3pxdVM1aEU3SVZkRFFmczl0WEt6aDBGbXFfRzNpUzJmNkFCVV9DYVhHR1hFUExZOHp1LTc1SlVCbkVPU2xRdFhk0gH6AUFVX3lxTE03dkFnM0R5TURidlZGa3NOUGl6dzlZSUhma3lJYlp1S0RFSGVZeHgxcm1TSjBZdm9vV2VrTUhuNjcxRnp4OW1KajhUMEZrTlh2RFlBYXpsYWNlSk00MDE3TnJnUm1xUjRSdTJRRFhtSkZJVTdoY1phbDB0ekx2N2tESUZoaGtwSjZ2QUFPZDhKZ3JBOVlWRzg4WEJ6NEJYakNkTWU4TC1lU3hxN0djSnlrNWNIQ2p1NXZLMG53WldXbDR1TUxJa2RVVXQ2SVdZOUVSc1lFOU5GRUVvNVVjU0VTbndFQnRvaV9IUWFySURPOFBLWjhOcGNFbGc?oc=5",
-          "outlet": "The Economic Times",
-          "summary": "Following a United States court ruling, Harvard University has started approving elective Curricular Practical Training again for international students.",
+          "title": "US finalises historic prevailing wage rule, raises salary thresholds for H-1B and green card visas",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQjN6TFQydF93Rnd3LW04eVVRejdBXzNXUWk0TGhaMExrTE5kdTNXYVEyREtwZnNsTTZJMUpTOHc3V3BoaUpNZE9GbnNMSXRVNlNrLTFOaVl3WE1EeGRKOVU0TDltYzN1SGZaM3VaUFNtR0dVbUx5WlNqa1ctTjNZb1gySEE1aG1ydDMwbGsxYXNMajFmVlpSMmozWTZtbnRZNTQ5T29uS1BXSld2QkNpY1ZCaU5KdXFjQ3ZlNjdQbmFiSkQtR1diRDlNR05sbkZfYkpR0gHYAUFVX3lxTE9lYUxQTFZiZnRyU0tnUWRJb1l6SlhvV2JPdndpV211ZXNmdUJqdzU4WjNDWG9uaEhKaDNQYmtpWHRuZW5WcHFuQzRXNTVubW5LRlVfSV9qWlFqcFlJYml3Wlo0dzVHb2dvNE5naVlaMWoyS2xYLXJ4VXNsd0FuaFBXamtBSWdnVXNBZzNaOVBwTWRJSjZTd2xVOUtMLXFoRlNldnNhZU05dXMzQlcxS25sb0NnZ1Rsc2U1YjdrcmNPNGVXVWVQanJ4eG8tRFJnRnpJTFJtdF93Wg?oc=5",
+          "outlet": "CNBC TV18",
+          "summary": "The United States has concluded a significant new wage regulation that increases the required salary minimums for green card and H-1B visas. This update alters compensation standards for foreign worker programs.",
           "about_india": false
         },
         {
-          "title": "H-1B workers may see higher salary requirements as wage rule clears White House review | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTHJtQkx5OFQ0QXI4RndxdUE2a09lSWpHc0tKRlpGYURmNVpVc0xHdGtBTkg4aG5GWmFOSHl6cGgwbE52Y1JMTVo0RUJSUFpObTFxWWNyZjBoVHJZakVocExjYlpfRWk4X01Kb0tuMUg1SC1wZDRmbWRKVEs3SHNDUlFRWWpLeG1FeGVMOWJQWmxqSEFLT0h0aGNHalFLM2JXQ3FWZlViV2ZsSHBtQ0tnZ25OMHZjMWNTUkhGanBzcDV3T3IwRnIzNWk0WG5YTTNZQ3JQNVN6WTRLa3dIaDZnWmd6MFZTRHlZUzltWkVB0gHzAUFVX3lxTE5zdldsdG5zLUcybTgtZzN5ZEN1ZEpsQW8yQl9ZMS1XMUIzbXJQb2xVTlVKT3I3UTVsVnAxWE93Vk5PcFFDc2pzOUZ0OFZ1Zmd0ZlUzS1pTdEpRNEllcGUxYmppZ2M4eUpueEhxckpRQUpGYWxkNjNSTURFbGJidFhZaUJMQzA4a045Rk9pNDlJVllocnlyQmZjNVJrTlNwMm1JMTh6Vk9xT1JaSWlyaTdvYzU5YzlYc2h3bnNueXBkSGpTdFFrY3RBOURwY1BpSkFJMjk5amJFbDRRTkdHYVNRTTlQaTdxcm1qTEU2VTRFbm95NA?oc=5",
-          "outlet": "Hindustan Times",
-          "summary": "A new wage rule for H-1B workers has passed White House review, which could result in increased salary minimums for these employees.",
+          "title": "Northeastern Chancellor Urges DHS and ICE to Drop Proposed $100,000 OPT Fee Rule",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlRPSXZhN3BuLUhTeXVYenhCcFhKYUJ6OVp2M1J6d0ZVdDhkZGcyQTlrX1NHOVR1NVdZVmZDcTRuWjRabGVycHgxQlJMNlZzRVhEV0xwOXFHZ0tCcjVfUlhHSjBHV2NWQURkUzNUWHhLdkdNRzB1OV9lS0pvazBIYklhbTR3bVpLOVRrdkg3TQ?oc=5",
+          "outlet": "Wisevoter",
+          "summary": "The chancellor of Northeastern has asked DHS and ICE to abandon a suggested fee of $100,000 concerning the OPT program. This request aims to prevent the implementation of the costly fee.",
           "about_india": false
         },
         {
-          "title": "USCIS Updated Guidance on Address Reporting Requirements",
-          "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
-          "outlet": "USCIS",
-          "summary": "U.S. Citizenship and Immigration Services issued revised policy instructions detailing address change notification rules for foreign nationals. The guidance also outlines the penalties for not following these requirements.",
+          "title": "D.D.C.: USCIS Can’t Require Three Years of H-1B Work Assignments",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3FVYXNQVm9EQkNEUWxmaUcyR0U0bGNYVjNSWHpPSGw0VEE2U3JTY3NtUTI2c0JUbDJfSGw1ZUJtaUpKcDFzUWVuTGhzZ0VzZUJXZ2UwcXlXSUVDcjFpd2ZpSDMwaGxZVjg3NGhRUWNQSXFyUzcwM2RNZVBrQUpoQ25Od2xsUVZfUi1GRE95cmwwQVphT2ZDeG1kMXJpRjhvZ0N5ZVVn?oc=5",
+          "outlet": "immigration-analytics.com",
+          "summary": "A court ruling determined that USCIS lacks the authority to mandate three years of specific work assignments for H-1B applicants. The decision prevents immigration authorities from enforcing this particular duration requirement.",
           "about_india": false
         },
         {
-          "title": "US Bill Seeks to End H-4 Work Permits, Tighten H-1B Visa Regulations",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdC1KQ24xcVk0WGxmeHFqWmtvdlotekc4LWtCT0dOYjBQOTBIcmNoMXdxYWRzN1JIVHFScG1CcV9jc3J0Rjk4M3lJY0UwTGNiMUo3Nmd4R0NVcm9vR0NVX2JwLW5aMV9DUnNfYVJUOEc3R2lLRlpRanpyMU5SRXNLNjMwbG1kQXpzU2t3dWhVOVJlYkI5c0t3blZvcFk?oc=5",
-          "outlet": "INDIA New England News",
-          "summary": "Proposed U.S. legislation aims to terminate work permits for H-4 visa holders and implement stricter regulations for H-1B visas.",
+          "title": "Home Office Revokes Buckinghamshire New University's Licence to Sponsor International Students",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGlaNVI1OHFlRXVfWFd1R3pTYWN6LWRFU3JSQWdXVWJoVUs1eUFCUEd6TG1wQ2FNcmNKLUlrekRnMEp5UEJnSWg5cjlqU3BOMG1PdXMyazE5Q19mOHFvNFUyQ0ZZakdCZUZaSnhrSE5IRlNxRFBmb0tfalBBWlU0UUlsaEFjNE4wR1hZbTN5NFZNY3E4NDJhMHV0Z0hhblhrbnpQQ3YwSWlacXVuVVNFM3RNX0pzb0U?oc=5",
+          "outlet": "Wisevoter",
+          "summary": "The Home Office took away the license that allowed Buckinghamshire New University to sponsor international students. As a result, the institution can no longer bring in overseas students under that authorization.",
           "about_india": false
         },
         {
-          "title": "Indian students protest after UK revokes Buckinghamshire New University's licence to admit international students",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQR094NzNOUFNSX19UVF9tdWY5S2VBTmJ3X0NVODhUSmQyRGhZWEhLak9UQndJTEh0NDFiQW9SU0w0OUo0VGFlSHA3U0M0NTAwZjZKUk1tUm1XdFZHWl9RRXQtLURRajBJN0k1eTJoYzBuUVFzSW9xbExhbnM0dlBLandKWkh5YjBNNVZrSWNLV1VVNnlqZ0szZU85OUNZOFdkbWFDWlYzX3l4NENYVEs4X29oNVptc1JPNG9PU0o2T09PR1NRazBFTU9OMDR3TWdqQ2E5SEJIeUFlUFhzWnBzcWhDSWpxeEYxc0xDQ2ZaRElmYUh4OFhjWmV3?oc=5",
-          "outlet": "India Today",
-          "summary": "Indian students demonstrated after the United Kingdom withdrew Buckinghamshire New University's permission to enroll international students.",
+          "title": "H-1B Revocation for Employer Fraud Upheld by Ninth Circuit Panel",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnVZSjJhb1h4ZllrLVZOZ0VtdnJiSUd6X0owbkRyWUk5SjBkd09ueGNnblRiX3ZXVDlwSU9hR09tZWs3c09tYk5PX3UzbXJnMDUzbzN1MFZDZ1ZnUGRqVzdyQ2pEdldEcDhOdXdYM1ZYYXg4NWp1Rm5Xa0ZnQ2hwbGtlUGdVdlNXWnRTQjIzRk55OEw3R0hXLW9XYTdrRWl2ZFFKWHY1cXpBT3dfUHk4?oc=5",
+          "outlet": "immigration-analytics.com",
+          "summary": "A Ninth Circuit panel confirmed the decision to revoke an H-1B visa due to employer fraud. This ruling supports the cancellation of the visa following fraudulent activity by the sponsoring company.",
           "about_india": false
         }
       ]
