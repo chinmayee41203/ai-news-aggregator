@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-17T13:39:13+00:00",
+  "generated_at": "2026-12-18T13:38:54+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "OpenAI, Anthropic, Google And Meta Sued By US States Over AI Safety Concerns: All You Need To Know",
-          "url": "https://www.timesnownews.com/technology-science/openai-anthropic-google-and-meta-sued-by-us-states-over-ai-safety-concerns-all-you-need-to-know-article-156684420",
-          "outlet": "Times Now",
-          "summary": "Four states have initiated legal action against major artificial intelligence firms regarding safety concerns. This lawsuit highlights growing regulatory scrutiny over the development and deployment of advanced artificial intelligence technologies.",
+          "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+          "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+          "outlet": "The New York Times",
+          "summary": "During Senate testimony, the commerce secretary deflected blame and stated he expects a former executive connected to an Nvidia official to face indictment soon. This testimony addressed key questions involving Nvidia and Megaspeed.",
           "about_india": false
         },
         {
-          "title": "Google Penalised For Rolling Out Controversial AI Features For Children, To Pay $1 Bn Fine",
-          "url": "https://www.timesnownews.com/technology-science/google-penalised-for-rolling-out-controversial-ai-features-for-children-to-pay-1-bn-fine-article-156686012",
+          "title": "OpenAI Stops AI Releases This Year, Says Keeping Humans In Control Is A Challenge",
+          "url": "https://www.timesnownews.com/technology-science/openai-stops-ai-releases-this-year-says-keeping-humans-in-control-is-a-challenge-article-156694084",
           "outlet": "Times Now",
-          "summary": "Google agreed to a $1 billion settlement to resolve allegations concerning children's data privacy and safety measures. Additionally, the company will provide options for schools and families to use search services without certain artificial intelligence features.",
+          "summary": "OpenAI has paused its AI training sessions twice and delayed a model release this year due to safety concerns. The organization cited the ongoing challenge of maintaining human control over artificial intelligence.",
           "about_india": false
         },
         {
-          "title": "Google launches Gemini Titanium, CEO Sundar Pichai calls it ‘cybersecurity model built for the hardest se",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPRzAxaEl4TjZ5X1FBWl9FdVRrX2RSYXJzNE13cTZNRW1XWnhtaE5YWVNTckg1SHdJWnU2S0tabnltd1FIX0FPNmtrOG1ZU1haWTRWcmJZVDZsYzhkQ1dkVnRpTkU3M0RJc05WVGhUVTY0TkJmZ1NjbHl5MXBPTEFWNlI5aTFlMmg5QzlnWUhGeTNpLUZmc3NZZUNUNVE2LVd4aUJCZ3V0eWg4UWtrR3ZwS2FUR0thTWQ4WGlyNnZLcHNydTFZRncxdWh1QnVncXFBc2xfMmJnVktMYXo5TTBmYS1vN0JLNVRRcEFWaHBQMkUyVmIzNGgtTWZEckx0TXhtcUVGU1pvT2FzcWQyQkctNXU5UE5JVWNDaWNvdHZtNHBkb2Jm0gGqAkFVX3lxTE5nMFVwRC1ObVFwWG5yX3M4TVp5MnBNTDA0T0FDYURUWFVKendhT2dNMVBaS3RiS0ltY0VwZXJsNEpXZ09oYlFaUFprRzd6c2tjS0RPMmFFNUxsd0pWY0VZMFZvREhUMGJDVk43SXdpUE14cjg5YUhjVkNBdk9MbUU4bTlfRjFzR0g2dWRVaFJHUTZVRnFwZ01Nc2VIYVdWSW5TV3ROVmJDcWNDcEdrY012VFRMcmxzUmRQWURPZFpQSk91Q2loTUtVTkxReHR2VlUtSUZnRW5YWG54dGFxLVJEX3l5SFBndHVFQktNQkF1VHRoS3dtOTVWSUhOeHdIRWlqSlNHZ25RTjBwcVU0aXB5REloNmVudW5zb3E2bDYyTHVjTGdZNUEzc1E?oc=5",
+          "title": "Foxconn subsidiary that makes AI servers fires employees over theft of hundreds of Nvidia B200 AI chips,",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPbjFvaDlTTHVtOS1fSmh4d0FKbGI1UG9QRGRrQUVnc1BBcEZKR0NCeVhHTktjNHFHTkdGb2pka2xiMk9naTY5UGoyQ2ZWTWhYZFRSaVRmNTBNcEVCbEhRbVVtQ25qVDhiUG94ZTRqaW9vcnQtVzJ5dEoxRHBHYTFpUnBwZGhZbWNqOEtEQVVPYkxRRWw1T1FSZTVlZ0QyelY3cm5OSm1hckp5R2toN1U1Ui1GQU1Dejl3NTdDUG54Zko1V25XZTd1bTNhcU5KSExkX09MaGVnS3J5R2lkNDlxcGNFR0FqbzVMeDhuSEhOUi1lcHdFM1lwT0I5eWJnMlRTeldFT3ZSeWdpWjNROEhzOW9QUGE3NjVkUzEybFlMVUdfUGZmdUJiQ2NZNFFJMjdK0gG2AkFVX3lxTE5lQ1h3MXEwS0dkYUo3eGtsb0thaXhuYndtRWxzRjctSV8teUx5d3Y2MjBtdTBOdE83d1Npd3FMdFNuRm5jbTRjY3dNNzlKdG04bVAtM1lDUlFUR0JvYmNIRjdmQW5wOEFxbk5LaXJRX3habG1kNllHYXNYbldlQ2pFWmVveGRSUzBRTlpVQXlXWS1JbjZuSDZnWEp5YXVFUEJDWFo5dlFQeV9KcWp6THVnZ2luMUIwdnMzNWpIbnlQLThxSFFzeUZMc3RiUmh3NE1oeTlwazZPbkR6Ujg0QVpnSl9aZmhoMHR2Qmx1ZXhFbW9HY1NYbHlCODE1STg5SWt2bi15cjdUdjJZLXJTR2NlNmNzQ1l2Nm92elZLb3RleTZXWDFXU2swbGV3TjNoSEpFU20xNVE?oc=5",
           "outlet": "The Times of India",
-          "summary": "Google has launched a new cybersecurity model called Gemini Titanium.",
-          "about_india": false
-        },
-        {
-          "title": "Apple Launches Self-Service Repair In India: Check Supported Devices And How It Works",
-          "url": "https://www.timesnownews.com/technology-science/apple-launches-self-service-repair-in-india-check-supported-devices-and-how-it-works-article-156689344",
-          "outlet": "Times Now",
-          "summary": "Apple has introduced its Self Service Repair program in India, allowing users to obtain official tools, manuals, and genuine components for select devices. This gives customers the ability to independently fix their hardware using authorized resources.",
+          "summary": "A Foxconn subsidiary responsible for manufacturing AI servers has terminated employees following the theft of hundreds of Nvidia B200 AI chips.",
           "about_india": true
         },
         {
-          "title": "Vivo V80 FE Launched In India With 7,000mAh Battery: Check Pricing, Specifications And Features",
-          "url": "https://www.timesnownews.com/technology-science/vivo-v80-fe-launched-in-india-with-7000mah-battery-check-pricing-specifications-and-features-article-156687669",
+          "title": "Anthropic brings new voice features to Claude: Users can now dictate emails, translate conversations and",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNVlBvRlVaRlZMT052SW9wcjluTElxNEtLeTNxNU5BdWxIUkc2VGw4U1RNaW8zVTR6Q1ZCcEtHS1kyWk9tdjlPYS1TMWlqamZZMzZpTTJ1V01vZnNCLXdUWHdseEtZZG1PNXk1X3VnZi1uMER5NE9oZTdkOU81WWxPUm8wN3RGXzdDZzdEY1Z5Mk5CTGdlMmU3aTB2MTJMU2N1bUN0RTUwTUtSSHNBRXQ0RlE4R1FmV09kdGMtcFBaMW9rcS1BQmpZbGZWNWZZOHE3WDV4YkFQaENyTXh4SXNxZTYyV0pwZ3c4eWU0WjUwVU53cHgxRlpzSm9tUDdMY2RYSlhGMnlZVzJ1dmpFQXFJY3g0NDJkaTBJOGfSAZ8CQVVfeXFMTjRuVFVOWWtYdXpLODBRVmFTdEJiemx2RmJuLTV5eXlUUVlnZVN3cTdScUVWbjRwTkx1SlhHZk1EdHJTZUF5WXhmN1Ztb1MyVWE1SktqNzh6TUQ3SEZ3dkxTREJ6Z2FxaEZhSHprcW5MSFdXNEQwXzJhQVFSNlJSMm90RjVLUkVzZ09RdmlzU196d0dUS2dtNlNkRWphRUZGWi1iVTlLTmR6X0RJMzRuRjAzdFdTS21lUzc1eXdJY0JDZVdUMFVGcE5lVkVQRG9KcDhaVkpnODZ1Q3ZsVDR0SHNlZ0xOZjY5SklzM1RaMUlST2lKdmZET3ZLMml1WnQxQlY4dkxDdDdwaTZrR1V6YmxKODJJcDdsX0xzZ0x1dWM?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Anthropic has introduced new voice capabilities to Claude, allowing users to dictate emails and translate conversations.",
+          "about_india": false
+        },
+        {
+          "title": "Sony, Warner, Universal And T-Series Join Hands Against OpenAI In India, Say AI Training Could Hurt Music Industry",
+          "url": "https://www.timesnownews.com/technology-science/sony-warner-universal-and-t-series-join-hands-against-openai-in-india-say-ai-training-could-hurt-music-industry-article-156689705",
           "outlet": "Times Now",
-          "summary": "Vivo has introduced the V80 FE in India, featuring a large battery, fast charging capabilities, and high-end display and camera specifications. The release provides local consumers with a new option in the smartphone market.",
+          "summary": "Major music companies, including Sony, Warner, Universal, and T-Series, have united against OpenAI in India over copyright concerns. They argue that using music for AI training could negatively impact the music industry.",
           "about_india": true
         }
       ]
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "'Mother Of All Deals' Signed: India-EU Free Trade Agreement Sealed In Brussels In PM Modi's Presence",
-          "url": "https://www.timesnownews.com/business-economy/mother-of-all-deals-signed-india-eu-free-trade-agreement-sealed-in-brussels-in-pm-modis-presence-article-156684800",
-          "outlet": "Times Now",
-          "summary": "India and the European Union signed a major Free Trade Agreement in Brussels in the presence of Prime Minister Narendra Modi. The accord is designed to strengthen economic and strategic relations between the regions.",
-          "about_india": true
+          "title": "Nvidia, US stocks climb after Lutnick hearing provides ‘no smoking gun’",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWtxYVFUTEFCbFBtTk9VWUJsQ3h1WE9HeFZIdDUtVTRWV2M1M2Q1d0JXdkg3Rl8taTV5eUFQUDhXZml2b0ZZbTlsbkFPVHJGX0ZYem1nMDk3N2NMM2xRUFEyODh3c2FYWkVjOE9zellYaF9pOTVwTnRINmsxeHYzUjNLdDBPbTlnZWZtYWJn?oc=5",
+          "outlet": "CNN",
+          "summary": "Nvidia and United States equities rose following a hearing for Lutnick that revealed no major damaging findings.",
+          "about_india": false
         },
         {
-          "title": "Howard Lutnick in the Hot Seat",
-          "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
+          "title": "Japan Declares Its Deflationary Days Over",
+          "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
           "outlet": "The New York Times",
-          "summary": "Commerce Secretary Howard Lutnick is facing questions from senators from both major political parties. The scrutiny largely centers on export restrictions concerning advanced artificial intelligence processors.",
+          "summary": "The Bank of Japan increased interest rates on Friday after a persistent period of rising prices concluded the nation's extended era of deflation. This step signifies an official end to deflationary conditions in the country.",
           "about_india": false
         },
         {
-          "title": "TikTok Fined $2 Billion As EU Targets Features That Keep Users Scrolling",
-          "url": "https://www.timesnownews.com/business-economy/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling-article-156689139",
+          "title": "Reliance, ONGC Videsh Partner With Repsol For Venezuela Oil Project; Sign Agreement With PDVSA",
+          "url": "https://www.timesnownews.com/business-economy/companies/reliance-ongc-videsh-partner-with-repsol-for-venezuela-oil-project-sign-agreement-with-pdvsa-article-156692024",
           "outlet": "Times Now",
-          "summary": "The European Union fined TikTok two billion dollars due to design features like infinite scrolling and autoplay that pose risks to users and children. Investigators found the platform failed to properly address the dangers associated with these addictive elements.",
-          "about_india": false
-        },
-        {
-          "title": "'It's a hat-trick': How India sealed trade pacts with EU, Canada and US in four days",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/its-a-hat-trick-how-india-sealed-trade-pacts-with-eu-canada-and-us-in-four-days/articleshow/136798777.cms",
-          "outlet": "The Times of India",
-          "summary": "During a December tour, India secured trade agreements with the European Union, Canada, and the United States. These pacts aim to increase market access, reduce tariffs, and boost bilateral trade.",
+          "summary": "Reliance Industries, ONGC Videsh, and Spain's Repsol formed a partnership for the Carabobo 1 Centro Norte oil project in Venezuela. They also finalized an agreement with the state-owned company PDVSA.",
           "about_india": true
         },
         {
-          "title": "Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMUlVS1o0THN2ekp2Y0YyeGhxQ0w4eHl2di15LTJja2duUG1KaV9oX3V0bzJQakVGeDlpcDd1TjlHc3NpU0c5cVE4NGZNX2I0dzF1aE1TNzMyVUhiMXJWa0RRSkh1WU5sU1diV1Q2bjdQYnh6S3BMMEEzOEZQeVFUQTE5cURDamlVbWZkbjQwdEpBZ2tNOEZyZ3A3RFBiYXZFS0hCb25fd2JycHZDb0tKakh3eWxwVkVaZjY1SnBPVzJwU2ZDclVzcXBlTzJRTWRVelp3bHowem5wSXc1dW5yaW02a0tkbTdkMnVaUjF3QjNIYmpWcTJjd0xzenkxcE5XdExMekhfd2FLeUFI0gGSAkFVX3lxTE5uQldYcVFnbVpEa0t2RzFRVFB6UEQ5Q0RwWWRIdGJqRkZlbFJERmVuY2RDTHBOQl92bF9FUW9ib2N0c3Jic1owdklLX0l5R3pnYmZ2NDVjYkxRalFZVTctYzhxWmZaaDQ5cFFZR3A3cmh3cUJwM0J3TnBpUTN5N3kyNHBOOW85dXdiV2hoZDF6djUycFVvdjN0SFZndm5kRlZXRUZibGdPZW5pSzVRdndhcTgxNlVJYzR4b1I5YTlHQTVOMGFJaFN3aVhHV0tjM3dSYzBlcE1QalppZ3lhd0lBRkd5Vm5YZWplRjdBWmdsV1hLeUZpTV9KMWFCcEJ0Z0xUT3lfcEJyZDlZQkNCQmdkMnc?oc=5",
-          "outlet": "Livemint",
-          "summary": "This headline reports on the reasons behind the recent eight percent sell-off in Nifty IT stocks over six sessions.",
+          "title": "Trump’s H-1B visa paywall: Why getting a US job will get harder for Indian techies",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/trumps-new-h-1b-wage-rule-explained-the-road-to-a-us-job-gets-steep-for-indian-techies/articleshow/136822876.cms",
+          "outlet": "The Times of India",
+          "summary": "The United States Department of Labor estimates that prevailing wages for H-1B visa holders could increase significantly due to higher wage benchmarks. This shift makes securing a job in the United States more difficult for Indian technology professionals.",
+          "about_india": true
+        },
+        {
+          "title": "Banks face worst cash crunch in 21 months",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/banks-face-worst-cash-crunch-in-21-months/articleshow/136833459.cms",
+          "outlet": "The Times of India",
+          "summary": "Indian banks experienced their most severe liquidity deficit in 21 months due to advance-tax transfers and heavy withdrawals. This cash crunch pushed interbank funding costs above the policy rate and raised certificate of deposit rates.",
           "about_india": true
         }
       ]
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-          "outlet": "The New York Times",
-          "summary": "The president announced a veto of legislation that would require the release of additional files related to the Jeffrey Epstein investigation. Members of the legislature stated their intention to quickly override the decision.",
+          "title": "Congress votes to override Trump veto of Epstein files bill in major act of defiance",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DTnhnTlNTZG5uc0cxNEhxb282SDBVMnEtU0c1UVNIemxaaXc0cWtVaFlmTUoxQWdFS05melU3dTdLZVJCS08weDgxdE5Xa1hzZEZ5RUwzcjVqckhRdnp6cW1BQjkxRm5ud2hEQ3hOQVNCcHlvc2N6SUFwcE8?oc=5",
+          "outlet": "CNN",
+          "summary": "Congress voted to override a presidential veto on legislation regarding Epstein files. This action marked a significant moment of defiance against the administration.",
           "about_india": false
         },
         {
-          "title": "World Leaders Push Back on Trump Policies at G20 Summit",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+          "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
           "outlet": "The New York Times",
-          "summary": "Global leaders at the G20 summit expressed disagreement with the policies of the United States. Attendees made it evident that they felt the country was pursuing an incorrect direction.",
+          "summary": "Lawmakers overrode a veto, questioned the commerce secretary, and derailed a loyalist nominee, indicating a weakening of the president's influence over the party. Members showed little concern regarding potential political consequences from the administration.",
           "about_india": false
         },
         {
-          "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
-          "outlet": "The New York Times",
-          "summary": "The commerce secretary is expected to face harsh questioning from lawmakers, including members of his own party who typically defer to administration advisers but hold a negative view of him. This level of scrutiny exceeds what other administration officials have encountered.",
-          "about_india": false
-        },
-        {
-          "title": "India-Belgium Ink 8 Pacts To Boost Consular Affairs, Help Researchers, Fight Terrorism",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ3VBd2hTMV9nM1FLMlpFNTA5a1RMeEt0SmhxY3VITzljZVp6Q3JYYUtLbXZGaDJleVlfVmF1cTVMOXZlcnNGNFZfUzNTXzBXSzFJUjc5YXhSTlMwUkxCT0V3d09STFlUSnlzS0hKVlhiZGh3WlRMTUhXRk1ONUlKd2FKVDNQRjE1YUFGRS1wUlZHeXdKYWFaYWEzbWo1NnQxdG9fQnJuMHpNYzF1VF9sQzBVN1d1MVRzUzJqMkpsejVHNFNvRFc4YUVqN1BTc2ZKbUtMYUZRelhtSHdG0gHiAUFVX3lxTFA0M0pCTHgyMjduYmZRNjBENU1HWkM2cTJqc0tncHVRRXJINzFaeDlsaUZTRzJxbFRjTVJIZzdBUi1LZndFd2FDS3l5NG56SXpmMmowMExuNWZXekVuRGNaanJCTndXTlJCYXdlQ3BfQ1EtOUdTUEtZNXZKSWs3RHhNalBHUXg5NkwxRGlua1FldHJ1Q0E3Xzh5QjB2NnJZSGxPaWZWa3hZYWdfQkxhc0pxYWpuaGJnaldKclVpelJ0TnpXTUk0Y29RakY4TGQyYXpzY09rRWdwZUtBLVc5VFJEbkE?oc=5",
-          "outlet": "Times Now",
-          "summary": "India and Belgium signed eight agreements aimed at improving consular relations, supporting researchers, and combating terrorism.",
+          "title": "'Those corrupt bowed down': Rahul's broadside against Sharad Pawar, DMK amid tussle with Akhilesh over seat-sharing for UP assembly elections",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONVZKQzB6MWkzVG50N1BFUTNxTmhpTFJhOW83eGQwRkJTWElqa2RXNnZ4RnlRUDZpcEhyQnlXLTV1c1hIVmxUM2NDRGEtQ0pSX1FBeG5XWWRoalpBaFQ5TnZuOTlvRlJwTHZfU2ZXWGN0dVliZ2pjSXFNTXd2azZHa09VU1hTZGpzaGg4UkRzRUZyamE2NVpETUd5bG80VXVXMmJwdDFwbUdmbkhsbkwzYWVQQXpOT0dGbjR0V3lqR0MyNHNsWEpxenlMOUZWbjhJY2otVWFkS0F4MGdDZTVKYzhqTGVMNlFKNjJvcDdpMUd0WEM1QlN2ZTN0bGpMUXhZLUI5WQ?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Rahul directed sharp criticism toward Sharad Pawar and the DMK while simultaneously experiencing a seat-sharing dispute with Akhilesh concerning upcoming assembly elections.",
           "about_india": true
         },
         {
-          "title": "No talks, no trade, no Indus Waters Treaty: How India maintained pressure on Pakistan in 2026",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVkFGdjIxbDlYVDBzTFItSnFFV3FhTFdwSnpvRmVaaTNfcTBiemtadlIxMDdEMkthUms2N0UxRzNLYjBPLXVmTHh1ajZGR3pXeDdlTTBrV2NKT0VVU2ZUeXNlQ3dnYnZHcmJ5ZGN1ZVk3WnVjRDJnZWUxNWw5OEhxNFBrYk9FaGgwaUpySGxuT1JJWUE2ZGEwd0Z2YmlVemlxMnBEMWV2Q0E5Zm1HdnlzNnQzUmpDczJIQkVoWjlzNjA4MGNRUmY3RUdKUHhSaGJ3Wmg2U3llNl9YNV9KNXNhR3E3N0RTRzJBalRqZ1ZMZw?oc=5",
+          "title": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOU1IOFJKamVHSG5VU2Qwd0ZwVDBKNVFsSllMZTkxT2ZTTllacjY5U1MtNmNCMFFLcS1UZW9TOWp6WXhCdDJBWmo2RFNmQTAxdXVLbUMxWTJhLWJsbFNJSk5RaTRUZlQ4aW5nS0ZzaWdSNHk2SGFYMGJjS2ZKbG1GQ24yR1RESTBTUUNJMXBUUlY0NE5CNlNEMFRCRnFQaXlLRXptY3ZCTk8tOHR6c1dMMzNpRHM4OTVJWEkxWlMxWjBoUDZ5THR2bFY0c1JWVEZZN0NtNGF6NkxZMkF3XzQzdjNIaS1GakhybjlpbWVrVGVYREUySGVjaVh3eDFkZDA?oc=5",
+          "outlet": "CNN",
+          "summary": "The British prime minister presented a proposal to substitute the long-standing House of Lords with an elected senate. This initiative aims to reform the centuries-old legislative body.",
+          "about_india": false
+        },
+        {
+          "title": "ED raids residences of several AAP leaders in Punjab; party claims political vendetta ahead of 2027 polls",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOR3hQczBiU0JDQzJuVHZJbl9mTmhOQ1NEcTNwcW5adFgyZzVvbVFfMV80UWhlOTNIRlpGeG9DeTczY2FBVzQ4REg0VEluZDF4bm9jY1dBaFBNUEM2WlJnMlRqTWZGTmJHbHE4QlFhU21WWGlod3N3THhLWTdOSlNvZ3RtUWx0X0FJbkcwZFk2c0pKaVBzdW5GQ2N2YXp3TnFvcHVZNzktWnRvSFV6aWFMbDZkdGROQ2FrQkZwbWRiT0o0dHRIMGpkdjJZMFZSWm15RnpLT1F4eUhQVmE2M2RiTzdZdVFRUHVVX2RkdVlwdnNoOXJqVUgtWmI1SDdmVzlCTWfSAYcCQVVfeXFMT3BLQllKNWplNVQweUQydHFjSkQtcWN6MW5vZXlpVTBzNGxYWVRKQjdib1lkTWlMZGdTbWVleUU3ZFhSeTdlX0VVTENrUmR0aEhKT19UMkxvQXl1V3dWZF9MOTZ6N05USEhESWVpaTQwV19jbmFDYVRqVXdQXzJwdmVPa0xsY1hXb19HWThTa3NuRHFBUmJrcXpVbTlKVk9zdDFWSEJ2TEN2SkdhMXNCZldISTJsVHJ6VTY5R1RTbnlPSkNLTkRsWW5IZDk3YmtBNjRiZVlYajJDaUVzRGVYbElHcjIzMkFLZmdfV2R4MVhMeVBXV2ZFN1A3S0dobUFQZVIyeG1BNFU?oc=5",
           "outlet": "The Times of India",
-          "summary": "India sustained pressure on Pakistan throughout 2026 by halting talks, trade, and the Indus Waters Treaty.",
+          "summary": "Enforcement Directorate officials searched the homes of multiple Aam Aadmi Party figures in Punjab. The party asserted that these actions constituted politically motivated retaliation ahead of the upcoming elections.",
           "about_india": true
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "US senators introduce new bill to protect OPT permanently and grant dual intent to F-1 students, offering",
-          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOVDZEVnVBRFJiTktxYXc1c2plckZrbm9XMTRPUXVwNHBzMDdMb2xROTFLWE42R0EtSm5MYVdrd1RJZUdEenBINU1qdE5RLUg2akFxQ0pJRk9KUHZuRGMwZnYtaFpJcjJpWEhzQ0VGeWRWNXAyV3F4bVZ3MGhtQ3NzZm9vdVVWNEtYUS1LT3BOMnJUQkxvMkRSSHNwWENCalhaUWdqZ19IQ1VEbDhQcDVDOEhzXzJiVXFkcmdkcjgxQ2N3WTBYOHA4b3BPN0JtSGloNm1qYVg5dWhsbTVxVW45STFobEg5aWV3TkFaMDd2cnl4ekRTRXZvSEM3bFh4dFFXbTdXWUk2cmtpbndPSm9zVmxmdC1SQTM2ZkVfODNvLXJqMlRuS3RfWDE5c29IMktlYkJuUHhkMUFOeFVRS2NhWFJTQWpFU0hsdXRpUUtTU3pvMHFhazd1c2wzQzF3dFNJWGFBdVRFM3XSAe4CQVVfeXFMT0FxYW9xc1gzSXY2OTdlSGtldTFKRVVaNjNTOF9vb1ZtVjlFbHMtc3g2Q01oTnB0OXh4RGpGaFJ2RkFUY2xRdl9MY2VEcVVvWER3M3VvZzk0VVB6U3BDTmNIaHc0NVBwRVB1TUFQOTB6MUhhNTlhSkNZQmFnNjJ3SFZXb3J6ZWRNeTdPQVVkREk1ZDlJNTktSWJoSHpmUGlfWmJQMTFPckhTYVV4Nzl0MVlVUXlSQVhmZjR0QmcwUklvaDVJYWVrNU9KNUlLbU51RGcySEZtNUotTllkb1Z6cmZmN1pOa3R3SEN2U2N2VFJDaXhpVnE4MW5hTEljSVZkNVlXbm53ai1lVy1NeE9nMjVPeDdCekM5WHJ2UnpVVHRreURla0g5a25DcUNGRHpkVkJnVFoyWWFWOXgxeHVfTk1lQ25FUFdfbUxjS190N1NTOW0yazRvX3kzV1Q5M1FEdWFrd3FXS01TLVZmWUpR?oc=5",
+          "title": "US senators introduce bill to protect OPT programme, allow F-1 visa students to pursue green cards",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMGNjVTNpQzVpMTYyNWh5R2J6TFdRNnB3aTUwdnlvYUZqUVpvX05VMTdYMjAzeVhTVG5wOHJ0VUpMVXRWRGxMRjNyMWliQTBDV0lLOHp5d2JpaXQwRk02SjFVZWM2cjQ1bDYtQTNRcnpnRmRpY2VjREt4d1JBRDdRSWxQY2VMTWlmSnY4eFVmTVdBZXJpN3BOMkRtNFVkVmEtbWl4SEVQSVFyaldCbmVaUVVNT0pIYWNCd3VpT0Q4dWdISkF3STdPaFd6TzdfUlF4cm15SzgycXhjSkplYkpWTlZOT09zWWtKbEtfNGYzcm83MlNRcEHSAfYBQVVfeXFMTzBjY1UzaUM1aTE2MjVoeUdiekxXUTZwd2k1MHZ5b2FGalFab19OVTE3WDIwM3lYU1RucDhydFVKTFV0VkRsTEYzcjFpYkEwQ1dJSzh6eXdiaWl0MEZNNkoxVWVjNnI0NWw2LUEzUXJ6Z0ZkaWNlY0RLeHdSQUQ3UUlsUGNlTE1pZkp2OHhVZk1XQWVyaTdwTjJEbTRVZFZhLW1peEhFUElRcmpXQm5lWlFVTU9KSGFjQnd1aU9EOHVnSEpBd0k3T2hXek83X1JReHJteUs4MnF4Y0pKZWJKVk5WTk9Pc1lrSmxLXzRmM3JvNzJTUXBB?oc=5",
+          "outlet": "Business Today",
+          "summary": "United States senators have introduced legislation designed to safeguard the optional practical training programme. The bill also permits students holding F-1 visas to pursue permanent residency.",
+          "about_india": false
+        },
+        {
+          "title": "Trump raises H-1B wage benchmarks: How will it affect Indian professionals seeking US jobs? 5 key questions answered",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcG12ZmZXdU1zckZycENxRFpXUEc4WC16UkxTUzJ6S245dUNfQ3JfRnhKX2Y0cmhKd2x4b0hJazJEenNYWFV5ZjFVQmJYMWp4VU9MN1g0U3VYQ3RfX2dvMWdsMWF2dkN0cms1X2lOTHRDdTBzY080TjE0b1ZJQXQwQjVTMlNRemh1bm54NlZHWFhHcDJuOVRWSWQxeXNSUFNxNnhybUtKTjNOeEVoSXFVN2JsXzh1Y29xcmxEWFAxYWp1czZsV3JCVkd2T1cyM18zbTFmUVdwaGNTQVZkem9TU0ZraHNOSzhLcmowZG9QdWZma0pCbFdmanF2aDlWTEnSAYQCQVVfeXFMUGZPSzZPMmFNVkFxdk0xdncyWTRrQnhqOGdabWRLR3dpWFlDREtMbTdNYzdReW1uUWR2T2FKZXFjWkJkdWdSU3BVMmVOWE9wRW1lT1BnT1o3dFJXMlIwemxJVUNaTlFES25ZcTJGSFZtZy1INUF3WVJYYWNHNXdVSnJxRk1kNlIzUENxNjduOEhia3lUU2pvbjNvb1RtUmtCc0pQY0tmdk5nU0xmcW5ubDNZNm1uUVhHQmdjUHpFTFJtNy1LZnlXOUszMjVaTmd2bW1xc0xQS0xhd1kyeUc3WUpBbC1BR05SWWgxa1QzUlpPZ1N1SkNEWHBpeXlkV2VPU1BBaHI?oc=5",
+          "outlet": "Livemint",
+          "summary": "Donald Trump increased wage benchmarks for H-1B visas, raising questions about the impact on Indian professionals looking for employment in the United States. An analysis addresses five key aspects of these changes.",
+          "about_india": false
+        },
+        {
+          "title": "Indian H-1B worker accuses US staffing firm of labour trafficking and wage exploitation | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFlFemdRekRqWXJneGxmUHpfYVpoVFdlTWxyNnk4bUhuRW0zMS1qam9yRFZTLTl0TE1EaEQ2UWNoX05LWUhTUG1zLXRrQVp4eXRjZUc0OW5ia3JKR2RNWUFZWjBwSTVpZnlHZUNKV1hRU01VNk1Wd2FIdW11YTFvZzdlZURXY0tlQXJBR0oyOUxTSlhKTlJsWmNTbWJ4b3lEMzVWSWhfalRGYlFOQTZyLVR2LU52ZEVhckJQYVZPUWVKdi1TMFdTc2tGeTBOa2lXNzhuVEN0ZEZWVE3SAeABQVVfeXFMTURvQllWUWVPWDRKcWNHZGJjLTY3dlhuVlF3SldZYnZveXBkX0Rjc1l0cHc1eXAwWkRQWGI4NjJCeGp2TDJhRm1CSzlUR3VoX3ZCTlU0eWxIb2NKVV94d3lEMVRfUG5GU01saVNCUjhRZjFTaUdXQy1BaUpES2ltaW12R1cxZ001VEdhV29abE1KUUFXa0p5ZUMydG95UThPWmhtYTJhUGpvTzZ6RTNaTWhKX0hpRXJUb1hSaEI4WkRDNW1YakNWNFhPY1ROZGtoSjNvaGVwMWwtTkI0V0Y4eDM?oc=5",
+          "outlet": "Hindustan Times",
+          "summary": "An Indian worker holding an H-1B visa has filed allegations against a United States staffing company for labor trafficking and exploiting wages. The report highlights severe workplace grievances raised by the employee.",
+          "about_india": true
+        },
+        {
+          "title": "Indian H-1B professionals and F-1 students exempt from new US military draft registration",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObnpwNWRCX0M4Sk9TYU40VXBPZG5JQXlqaERqZ1VubW9UNEtHTUZMR3A5SjRncFFfWmhvem04YXJOT3NPRWFUYVRQZ3RKMHJXdU4xZUFCdElsWVd6cXpUM3FjdnNZMHdpQ2ViWGR2a0NrXzZDS05BZl81SGhhcHllcTNiRlVuOU9yWHZhNnBsVDM0cjBYQnk0M0xUV21adHhpQ19NLUF6MWRSeXpUbXcwRWlVSDBCRzg?oc=5",
+          "outlet": "Telangana Today",
+          "summary": "Indian professionals on H-1B visas and students with F-1 visas do not have to register for the new United States military draft. This exemption removes mandatory draft requirements for these specific groups.",
+          "about_india": false
+        },
+        {
+          "title": "USCIS adds new citizenship form for Green Card applicants; will collect additional information, including",
+          "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPS2pPWk5NdjdPWnYyeGYzdVVEWW4tV0RSbHVzbUpybzVxTUtOV0VXMkcxZ3FNR08wSGVWUm5uTHp4RDlfWXJ2YlJVZzlYSzF3ZVRTZ3lUcndVOXJHSXFQeWRmUC1pSGNOM0E3c2FfQV9uaTBHTVotSW9IMDIyUC16ZHNmNEtRU1ZScEVfZWNZOFEyWGlMVHFJVmVjeVdwaU95bE94dUFrYlZSb1E0MjBJOHdOU0FBU21kcWZndC1BWDI3N0oySEpia1dWUExDVzliRXpySUlnRXZ1OFRjRkFXZmNwWGp3UzBCYUQ0eklXWV9fS0FIY0ttUWxld2NEY1M2WF9PcFlEc1VqR2lNNjNTc2E2MEh3S0lnUnF1Sk1lbHBwRUY5NUN1MlhNU0VaX1gzZmRHM0FHS3gyU2NfdHlhT19HaVJ3MWZoalRYMTZSUVh2T1dOY2FMOUVOc2F2cHpkOENORUZxbFdCUmxXNHhQWi1DMlAzemlWS0dKSUd6cG5JUUF5MFF0SzNGRndnUm5LeGJ1ZDlsQmwtNWtKMmxZREZ0ZEhnQWE4blpfdG5NazdZMWhNNW5jVUVWRlIwYlhxVGxMREVOUTRXVkgwYWJQcDNCX2Z6VWx30gHeA0FVX3lxTFBjc0lHX1l3LXBMNTVQVjl4bHVQS1dCdlRXZzZ1Nk1BRDMycWdldmpreU1WLWs5UDZGUnZtVktFZkgwcUJ6QTJxams1My1Bcm1tSmZzMUdOeHVXaHBIcVlXdENTYmdLLXBmMlMtXzMxbzVXVnNaT000RFJwSmZEYmVHQjU3ekxtQzg3ejFLSDhwa3FVdmc1X0hvMEVxOW1XR0paRnZGeE9SMEdFUFhjdXppb2R4M05HNnY0X1VYcHpFXzgybHlVaUxkQ25Rcm1MS3ExNFhaTlV2Y1BXSVhORGo1UlcxdFJHUHphOUdZNkhyUmM1aF9uaWJ4TkRYak1OMmNVaDNiLUJzY2l1QkQ3aGRJd3FuMjI2Y2VJYjVjRkVWVi1kTEE4bDhpMkRtWHRpbmptVTVtWW1SaXRqZ1BCZ0l5dGlrZzBfcHRWZUowbEJCaVZ5MGZkZTJYc29FX2VXVk9wLUpKeE1nanduQUVXTHIzeVdRZ0ZRRi1IQ2tBY2VvblFHVmxDX05UU29BbmRyeVgwY3lGMW5jd2d4Ym9xWDNuempKbHU1WGMybzJFTlo5MXJLRkJIXzZKVHFYc1drNldKNGZ4eWdjc0NZTDFMTFdGODBXQl9nbkJXMXVZbHc?oc=5",
           "outlet": "The Times of India",
-          "summary": "United States senators have introduced legislation designed to permanently safeguard the Optional Practical Training program and allow dual intent for international students on F-1 visas.",
-          "about_india": false
-        },
-        {
-          "title": "U.S. Department of Labor Finalizes New Prevailing Wage Calculations, Increases to Take Effect February 9, 2027",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNanBUN21jdTUyMWNlM0YyRWsxbDlIbmpQd1F3UFFheGNOUlNIejlQZEhVV1c4cXhvZ0ZoWlBUbC11ZjB5VDNkS0dYSDdjbmdTejlIVm1QNHZSdUxCMWk3MGtwZy1PVE5nYkJMTTlXRzU5NnVOUEZIcDZGVWZGWVpXZ25NZ2FKenNrUlNDN2Rxb3d3Z1hoeUxjMnU2T1VNUlAxcGtBSGVESmV5cGFoalhQeWxIME5oUU1fWjZ0cjRBTmNnc1ZUS2tjdzBRZHJMZGdNSUVHMFdOT2o?oc=5",
-          "outlet": "Vorys",
-          "summary": "The Department of Labor has finalized adjustments to prevailing wage calculations. These updated wage increases are scheduled to become effective on February 9, 2027.",
-          "about_india": false
-        },
-        {
-          "title": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzZVUG16UHBRc3N1dFJseXNrc0swbGZmcjNtVzJucmJFXzZRaG1pdmZNU1dNY0ZkaUd3WkdscktYZUZvUUY0NkNRbXY0bWlmSlFEekZfeW1UcUw2MGozZmpMbG5hNjMzUUdJVUgtLThOem1JMDhNNW5tQ2RWQnRQSXhZUENSYnNwa1hTdEV5QS15V2hQQU1KU08tVzlFQlkwRkwyc2NvWkRZa2ZwNVYzZVBaNDN0aFZNVGp0TzhmN1g1ZzNRQmFBS2dB?oc=5",
-          "outlet": "Legal 500",
-          "summary": "United States Citizenship and Immigration Services has released important announcements regarding the upcoming H-1B cap season. These updates provide guidance for applicants preparing for the lottery and filing process.",
-          "about_india": false
-        },
-        {
-          "title": "US Changes Foreign Degree Rules In Green Card Paperwork; What Indian Applicants Need To Know",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjVxR2JFZEV4ZEJWUFloenpyNkJCcDFkcGtKb1pjRmVFMllhZkpmNXd3YkNnZWNka0dISm0yRGJQeExwUnY5YTE0X1NDOU16WlNsMkNaQWs5OU50alZwMkFVZUVTR3FuUjdPdE01TDUwVUNxMmFZR1g2cktLX1FpbW9mLXg5elZpNjZjeUJWRDJBWW9GS1FsSFNfS3pONFgzTG11N0pxZzZmcWhYSHI1VGE2QUpvUmMwaVMtaUxWeDJVSmdqTHBQdkVvQS1pQ0hCTmtJa1pCRnQ4WU5tVjlDNlZEMng1QdIB7AFBVV95cUxQSTl4aDNBYUZLX1NLVnIwbS04b2ZGY00xLVVyUHV3cGcyM29MbVBGcmZyeWZCTUFNS3ZiRlZieXoxd05POXJsay1hQmd1dkZvQnhRcV9URUNqLWw5UG5VSHZiei1YYnYtZ29qWEJ6RTlmU25hY3NsdXNXN2VqRGN6c1llcG4zMXo1QW1zbmRjUG1CX1hNanN2NlFTeVFUMUUwVmZIeEVuY2NTMEk1SExtVnBmY1QtMnd2cmNnYjFXbFZHalpvY2FjQjlQcnRvYWxvemwxN0NabUE0bS1aUHJGOWpQTkppMUU0Zzc4bg?oc=5",
-          "outlet": "The Daily Jagran",
-          "summary": "The United States has updated regulations concerning foreign degrees on green card documentation. Indian applicants need to understand these policy modifications for their paperwork.",
-          "about_india": false
-        },
-        {
-          "title": "US State Department warns international students of longer visa processing times as Trump's new vetting o",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNbXJRV2FvUGJwYzl6NXhpMUxqVG9MTG9DV19tZlp3LWc2X2ViRU5kWHkyOEt1enMzYVREQVZ2Qi04bU1ReHotODRRejhIS3l2NUR0Y09BZGxyZjNER3RUc0d6RjB6ZERabUQ5TDVUQTBZX2pZeldCN2l5QTJ3MEdscjVuVE1DR2JLWmpjVWE1MTkwdjdlUkVUOGlrNHZNZ1UzbFpPME1faklFVjRhZHhfX3ZyaEY5dzgtYmlocGdUSjIzNTYwZzBJT1d5SW5fcXNWbklSa3VYOGpOYjB2X3psOWw2VmU1ZlJkN24zaVFCbWxib2E1M3BZNFFvWTByOHlDMVlPRjhhVFNPUHJrb05zNTgtTXRsX2V5ZVNYNkJ6dDNYZ1ZxUnA0LTdfWVhpbHlYaHpCdUN6Q3JSbnpMUVZYVXhzbjRJaFFjX09XZFBfdE10LUxzRlhaM3VtVEk3aWljQmdaVldzQVpqM291M2lqb00xTkV4TGPSAfwCQVVfeXFMUGIwaGE4YmtRVUQyWTJxVDI4SnlPYUs3VDRuNC1ibzR0VF9kcE9wZFhSZ0o5dmN5c01XbzdDNjM2OFF0NW1yM0poTkdXYmdYa2kxekRYbG11Z2FWSGR4eVluYmkzcm1ST01KLWJzSkhGUDZESGlsNHYyaTItbkk5Q2c2Q2JFOUF5V2hEV2poRHdmU2pvcnhuTTdqY0tnN3RBMFFPWjVwY19lMV9SRDZOLXJTZWhtZklmOHNKY3lzLThZMW5aNk1TdjVLeEhmcGFXem4xcU1Db09nWllNREJHNkpsT1c0MS1iZVVocUpBZUt3Qk1BY2dnd1BRdlFmZ2xZQVJzYktnQWw5cG5yTXBoUElMYldQdFRudXNoWnhteVRyUUNEUG94SElkd0pZSmhkWC11VlFkd0oxV0F2Q3c3RDR6eG5yd240bGpoSU15Rnh6bXRFNzBtc0hUMFNlMVhzT0syZGJ1R0hua3JORVVIUlQ4ejYwTFpVOUNpRFE?oc=5",
-          "outlet": "The Times of India",
-          "summary": "International students have been cautioned by the State Department about extended visa processing durations. This delay stems from new vetting procedures implemented under the Trump administration.",
+          "summary": "United States Citizenship and Immigration Services has introduced a new citizenship form for individuals applying for a Green Card. This document gathers additional details from applicants during the process.",
           "about_india": false
         }
       ]
