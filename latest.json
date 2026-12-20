@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-19T13:33:28+00:00",
+  "generated_at": "2026-12-20T13:33:16+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "OpenAI launches GPT-Live-1.2: ChatGPT can now see, listen and speak at the same time, gets 15 new voices",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUWlRMTg4aWJPaDRIZENva3czTHJUb0VRMVVKN2tmSHdIM1RVLW5xX0hKQ0ZnLWtNMF9WTmRrWEQxM2U2eHBuclNwc0h5QlVQQndrRlZ4TUlrRFdPS2xDWHBPOHZaajVGdlAwODNsekFCOVRpdHlFWTB3c25WS2ZpNXhwUVE5MV9wVGNjdWZOelFtUHBFeGFmcFY3M0p3cXZyMDhiTF9Od1IzRHFSYTU0QmNTQkVjcmtRMTkyUGJiSjZSY2k4NmxRU2R2VDBrTjd0RGxlZHFGU19MNUZ6MVZSWkJtRXdTQ0x5NnlFY1pMaTV0V3RSdlhNWVIzNzVUMzFJMURTM1JrbjRPREU5d09ZLVpB0gGXAkFVX3lxTFBRZDREMUplaGM1MU9kV1pSekMwa1BxNXB5M3FKa05SV01nQTktQml0djR1YkVDOExWc2tOVlg4YmNidnlwV0pBVEFhU3plX2lpN2puMldwN1VFbThXQ3BLX0lLaVBPeEgyWFFMVGxoWXVjQTFhVGloM201b0piWU1FVU9oWV9KSmlEXzVqYTJyMmxXUmZ0NGtTd0c1VHMySGh4T3F6ZTRlQkVlVG9SYTNzV2pWdFl1VVN2U3FLMFR1NVZSeVB1dzZHejZSVW1vSzRjRUpnWEh3S3Exbjl0QWVIRFY2QWlzQW1HN3lVMWJ1dHdjZzFMaFIwSDd3RW9VOXFfU2FsVDF6aG9jSkpJQjJEd2NfN3BvTQ?oc=5",
+          "title": "OpenAI just admitted what can be AI industry's biggest problem; says our researchers too often do not kno",
+          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPTlpuRmVyTnZaVDk0TmF1Y2hWZkIzQk9UVXhlT0tWWWhkaVlaaXhoYkJDZm5LM0M0S2tkaXI3QlUxbHlJVjZleHVkXzNjVllUUnczYXVzT2lqWTduQ2dDYnkyeTQ2a0hLN096cFJIdHhTQ3BpWnBWTkViYV9xNnV6MmZ3V0oyaFA4b1dkQXFKVjdGVmhjWTVYU3djTXY2Q2lHR2F2NjlHWGVLSzJ3QWlpQThDaUFuSjhKZGhSdGZPM0VsdF9vQ3pBMW5tWVFSTmc3M2IxRk5ESHd4U0pmQTA2ai1SbUFiZlAwb001SGxlNFdoeGZsaThHZ1hTUUJjX2NGdVE1TThxX3NVZUUydXZnTGltNXRyZ0xERlpjcExCTUhYbl9MWEZ3VFhRN2ZMbXNudXM2S2tXM0phWG9kNFo3NTFPYTZjME15YTZDNzdlMlNsQUJRaFZENm9NUnVGOWRFM2xpX1ZXYlNOT2NEQ1BrNHpGbDE4STlWbk9iaGtfT3BhSVl1THNlUWwxZWxqUXBUSUlTN3Y2MNIBnANBVV95cUxPbWhEZlZGU0NLX2lQZktEbnV5RFV0QTl1SXFhUnJRSGxfNy1mbnNMV3lwM0Z1UVowYVM4eU1weFN0VmNoOC1QdmJ2d3N0Z04wdkVXVDhHR2t4UXB1b2ZMSDltUm5mVllfaTZDejlrOFI5RjkwSXJudW9Uc2pMWlNFM3B6cVhsbmVXb0tSdWdXWl8xRk9wX3hLV2JfSFBnS2Y0dzdwdVZ3NzMwRk5YYzdCSHhkcExQa09nS2luWjZVYnRIMnhJRDFVeUJLQlRkZ1ZIU0xlYzF4aUhnYVk0b19RNE4yUjJkUUR4eDd1bF9mdWxfcWVPUXFUYVlpc3pEVGY1d1dGWVdjZXl4SVYzdVdmR1BtUWlfdFlSRFB0RnRSdl9FNzNPRFBpNEVZUVcxUnp1b1RhdzVNa2dobWo4OGU4Z3A2Qy10M01YVV9ISnVDbDFYYy1pRzlITklNUm40WXhuTWRuYXJWc241Ym9na2lBdXAxcENzSnk5ZXVOMTNWVW5HS1djUDdGazdOWmJ4bVRSYldOMjZkVE9xYU5r?oc=5",
           "outlet": "The Times of India",
-          "summary": "OpenAI has introduced a new version of its technology that allows ChatGPT to process visual, auditory, and verbal inputs simultaneously. The update also includes fifteen additional voice options.",
+          "summary": "OpenAI acknowledged a significant issue within the artificial intelligence industry, stating that its researchers frequently do not understand certain aspects of their work.",
           "about_india": false
         },
         {
-          "title": "Google DeepMind's AI 'mind-reader' Neel Nanda quits; says: This is not just about Google, and warns AI ma",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUnlXX0kxczlDN2tseFluVUhQN0tLZDVzWXFUSzN1ZnFCQlBHNTVKOTRwdERVbTg3eVBfWmRrN0M4b0xvdjZONmM2VUVpSVB4RWRheXhwSzdSN1p1akpzenhUTGZqMnlaWG9KS09nb2loczNmVTZabzhyblUtT1d5YmwzcFBkYUM0c0p1Y0p0bzhqYktrWFdRMDZvWEY0QWEzd2hoRWFnR3c4WnZoVnNOcGhNZGkwamtyb1ZXZHJXRzgydlVaNXVxVWhwTGZzQlpTR3BpZTNQYnNZTXVMdkdPMGJvYWE1TFgtMGRBWXc2MzYxZU52QUc1N2JITmRzSzd4UFNXMzBWY3R3T0cyQjM0cS1BdWJMa01aVkF0bThxVVNIY3U3OF9MQzVSc2g0TjNhZ1dDdzBZT05VSG5fS1BlUtIBxgJBVV95cUxOZnk3Rm9JZUg4ODlIX3Nmc0Z6eFROUDJtdmd0dlBIM053TzkzSzJDSmJVQWVHSHhBUTJ5bHlDOVR0eHUtUDNKUk5fNXpsNFRraWM4NEc0cW5lMlN0S1NTR3JpUy1PN2Q3Y0lUeWxIQmJ1bGhFd2dMNENFMjAwUThrdjdSb1otNmZ3N3hMMExPUVMwMG4zNDEyVzdUMG9VYjJ3bDFHdnRqYnVZUTVRRzgwb1cxemFmTTREaXZPNDFEVldLcFVXTWJJWnRjWXpYLWhvOF91VmhnVGhRZEhLVTd1T3V0bkV3U1U5aEhsUHZWbFJraGNSWHlBalpHa0trYVBCemRGMTZWb0VnQzg3M0JOZ0dubS1QcVJiOHZPQ2o3dzA1T3pqR280OFI2Y2FXUWxfXzFBa3ktR2NOR3JzTkFwZjlXV1Nsdw?oc=5",
+          "title": "When Google co-founder Sergey Brin found Gemini banned for internal coding, he had a ‘big fight’ and turned to CEO Sundar Pichai and told him: ‘You need to …’",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQNXJXbVVTTXJ0LUxvaFBKSVVZWTZLcFNfLUlSc2JfSHFCZFJKaFkzMHlhX3pkX0NFQ19RYzY0MVdxbmJOOF8yU01VdFpTNWpnOGhUd0E0M2gxdUZTSmxvdnJza2NzMEdnSlVlb0VDdl9OS1RPY2FpdmM5Y2FjVVlfQXFPZklzekRiR2lqZmFOSnlzUEhZWVAyQlk5WGpCcWY1cDNEUnp6bndiOEt5RGQyQ2d3RWdiQ0lqbU9EU3J5aDlJbDBOLXRSMUxKS0UzR05NbjlveTdhREN4aTZmVUlBYy1uRmRzbmRHcDlFQUNRZnY5RFZadzlQNmp4b1BvMXNHNGRaTUpKTHZTb0NMckh2RFR3ZGFTbXFuSlJXYUlNanJZamFJYVRxR0ZUQ1B6WkJibGx0Wjk2bVFMTll2b0NmVXpTYy01ZWo4Ymk4QlZFUEYxSDRy?oc=5",
           "outlet": "The Times of India",
-          "summary": "A prominent researcher at Google DeepMind has resigned and issued warnings regarding artificial intelligence. The departure highlights ongoing concerns within the AI research community.",
+          "summary": "Google co-founder Sergey Brin had a major dispute after Gemini was banned from internal coding use. He subsequently addressed the situation directly with CEO Sundar Pichai.",
           "about_india": false
         },
         {
-          "title": "Claude AI May Have Found New DNA Clues: Anthropic Offers $100 Million To Scientists",
-          "url": "https://www.timesnownews.com/technology-science/claude-ai-may-have-found-new-dna-clues-anthropic-offers-100-million-to-scientists-article-156695244",
+          "title": "Nvidia CEO Jensen Huang is not on Anthropic side on 'Claude ban'; and gets support from Elon Musk, who sa",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWWgtckgwaDh6VVNKQ1Z1UHlQaWVTaTU3VGo0T0ZCN1lkU09wMUNvUDdFZVRkTDQ2SldmVG5yc2M0Y2pWWDZxd2p3LUFha2RjS2xza21SRnBicEtjb1dYTmVyUTAyODNKYlZOWFVBRHU5TW9yV0Q1a1N0SlJfaVYxMzJZTHNqWVpuOUZ0N2NoZFpZMUs5M0U1a3QyRHd3QzE0bTVSUDZnTFVxYV9tYkVoamZTREdjX3NwUjBRWF9icWFrOUNhNWs4OURRbWhvWjdmdVBnTEZuaElMeUdPaERqM05KR2w1NkZSc2N4NUdmVkdDODA1R1c1TTFJTUE3ODFMMHZQLWdkU1dNM3hodUVtYXg2QjJQUWViYkJudlM2aXZXTjA5a0hjQnhvRjM4d9IBswJBVV95cUxOSjFKekk4ak9mYmhPM2JlSmliaHdKa25HU3JDaTFFZmZSMjNjTEVwZzM3cjgxUkItbGVWVXZST0dwRWpIS2JkaUxxWWRqR0FNc0hjSExOaW4wT3BvNlNOX3hTQjU0ZWJGdzZnMVdPTnBtQWlsYmludUdSdW4zc3dMaklyVmpDTktkZ09LeG1ZZmhyMEdsVW9sRlQzOTliMjVsRmNLLVdxQTBtNmYxRWJSX2lmaGc3MGliMDZxLWEyV3I4cGd2eXRsRGxLV1BDZW95d01iNUkydWtuSFlTejZpbUNGcmtvRnNvWDhGNDAtcUxMbjdzaE1NcDZIRW80QVVuY0R6akNuampZTDA5V1FDbW9JM3JWM0paeG93RGpjMkhXU05Ddk5HbW1TelMtNm1vb0NJ?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Nvidia CEO Jensen Huang disagreed with Anthropic regarding a Claude ban, receiving support from Elon Musk. The disagreement highlights ongoing debates within the artificial intelligence sector.",
+          "about_india": false
+        },
+        {
+          "title": "Rs 92-Crore Cyber Fraud Hits Bank of Maharashtra, BCCI and Maharashtra Govt Accounts Targeted",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnFwZmowalpfTjZoZ2NLNHZQcEU4S1QzbjBkbjduWEhIVEIzMXMyWlNWTTRrRmk4UXZiV2pVTFdtdHVKOVB3RmhOQm1yaXVMVVMzWG5uUW5vU21IM3k2ejE0M2s4YkNoSG8xZnJkTms3VjNXYk1Galhnelh0Sl9qY2RpVWtBcVBHNzFjTF8zV3VYcDZrb1Z5TTNNYlBtOG01Tjg3OTRLMzY2VklpY2llc0tGeGFpSGRrSVRTdl9LTThpcGw5cDlXR1pnR0dSR2PSAdQBQVVfeXFMT01MWk02ZVhJZDBOYzFyY19uV1Z6TjJkT1J6X0g4ZUVhMlhqb1JWR3RmZ1Z3Rm42cEt0dUFveFBOdHc1UVVuZDFWcFJtZE9kTGREVkc4azdlUWstZ25jSlRrcXc2aHRCbjlhcU5iVVp0UTlRRTJ6MDZ3X2loTnRSWGhhbEtCUHJpeXlSRHBFdWFFald1bnc2bWFhQk9SN0pCT0FmMkJfOUlhQ3VBZU50MUlCWWhMY205aW9uQS1xNGpSZlI1VnlmOE5tcUFxSmdHa3FUVzg?oc=5",
           "outlet": "Times Now",
-          "summary": "Anthropic has introduced an initiative providing substantial funding to researchers who can validate biological discoveries generated by its Claude models. This effort aims to bridge the gap between artificial intelligence capabilities and biological research.",
-          "about_india": false
+          "summary": "Cyber fraud affected accounts belonging to the Bank of Maharashtra, the BCCI, and the Maharashtra government. The fraudulent activity involved a total amount of Rs 92 crore.",
+          "about_india": true
         },
         {
-          "title": "Google to pay record $1 billion over children's privacy violations; parents and schools can disable Gemin",
-          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPZkdFYS1ieEw3YmhzbXA1ak10Rkl6TG84YV9rcnpGRXZVb3dqT1NBWEhkcXBNa3VYT3hGVGlockFYOVdiZnV5SE5HT2taZE9sek5KaHl0VDVUTEl5OHRwdlJmWml3R2UySUVLdFY3dGhwZ3pNXy1vcWFpMF9SZ2oyQktmaE1TQjVNWjJOQS1tQWZzRUwtdE1tY2N6dEdYT2hHQWZzVTU4R1c1WnY1MXJkcDN0LS1ROEczaHNSeVVyZ0JycEs3bkFtOGNmNDZLaWJub2VSMXNWOGpoQU1lWnFsakR6YnFEUmRqWGo4d19NX3pMN0IwMFJDY0hXNUNhTlRKcG93Nm10bk4zdkNUdHhfS3lwajhtbTBDLUpqU2VqRmxFaWwwQWtPMDVFczE5RW1kaWQyanI1Vmo0MFRKN3pFdTNLQ0doRDJmUmpGTHYwcWc2LXlOdUFVelVR0gHfAkFVX3lxTFBoQk4wdFliYXktMGlPV1VzOEFDZzJrb3B5WllPZ1Z0UW1FM2JReUlFQXVMOFJTbFdWNFVoTkgzZ0tPakhsSFp2SmpHV3J6YlVKbDluamFyWDNKclpVRWx0bWp2VXEyTmhIVlhvVVpNclVrSWRsS25mU01IY3ZwdnNTc1NoM1N5ODdrX2wxaV9nUk9IWmpYUXk1Q2pNWlpaUW11V0oxNXdlek1FcXFON1NtNDIzcTFLTHBXTFdGcXZ5RDJoYnhJZzJ0aGZ6Z1hsdElXVXNsal81STl5aFJEQks4QjJNLXlRV05nV3ktT1FNVGhlQW5IU245MjlQeXZ0MGpWUmdBOHBQQUcxVVBOSUJIZGdoRmtUR213a2pFYlVycmxjWXk4NHQzZUtkLThiWTZQd3FPN1RzTUFCY2hVNnk4bTFOekdxUHhuWUdNbThZYXVGaFJMMUNRdU90WEs1RQ?oc=5",
+          "title": "TCS CTO Harrick Vin calls it Indian IT industry's 'year-to-quantum moment'; sees demand skyrocketing, as",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQNHN5ZnhUYUxZOEJNckdFYUx1S25fSnZBejF5NWtOM1VqelVnZHRPUFF6OXk5c3RCd3EzTDJWZG1TODRjb1J5ZTRlRnBNRlhrcVNpeUw0VDJudHA0dEpBbXItSzZkcFNHbnpCWnRmelo5TWRjWHM1OU9iNW13TWs3a3A5SnBsVk54MEhmMVhIbzhxMHdTSDcwUml5Zktzclk4Wkg4OWlGSUY4RmRxb1VuU1Z2S0ZBMmdhTy1kSmVrYm1UVU9lVmUtb2dNM284by0xeVpFMnZYM242RTF2OEVWUkRCUVl5eS1HZGNrS2VIaTl0cWlNMHhLTGxNNllUY0hXZmhlTk0xVFRSLUlmVFJXeW16clBoa3FhVGJ6Z0JBNW9XSXYxVERhY21SVWFES29BNnZVel95NWFBQm1ycUlodF90b1BWVVp6bEhMZWZ2eTF3WHpsYUdBY2RreU01TG83Q01LQjFTTDBmYlhtRGfSAfMCQVVfeXFMUGlsRFJvNmVQdEU4d2s2eEVLclRoTzZfdW5IaHNnX0JvVnZPbmNZMlp4bWdwR2gyNXVVNUY5blU5RFRtcGM5NVZkQ0NuUXlWVXJEZlhLYkk5VldWSGxWTW51Rl9Lb0NYN3Y2azkyWVJ4QXIwZksyV0xkVmZnV3NSTkM5WXVlcWNkYTRrZVBlMkFqa1B3cDJKRTg1bnRKMFVNcVRrVHd4YUQtTjM0VjVCMTUwMVh0ZEZvZzBINkhNeXdMSEs5TWlENTdKOGl4eDUtcEJPckE1UjRycTJnSW5zRU9abGtyX2hRdVpJZncxS0pJUnZ3SGQtUjVvQTlIWG9PNnRFMGxLQ1NBSXZoSXZCaWxvbWR3TzVmWTYzM1NfdDNUbTFyTXJDd21FdWhwVGZHeXZ2Wk1KUTFkLXZiWmJ6ZXdTSjRncU9fMXJnVFZLZnpjVEtPb3dKU0VaOGM2Zlg4YnlOYUtOSVhYQjNoZVdJMUs0NGc?oc=5",
           "outlet": "The Times of India",
-          "summary": "Google faces a record penalty for violating children's privacy regulations. As part of the response, schools and parents will be given the option to disable Gemini.",
-          "about_india": false
-        },
-        {
-          "title": "82% of Indian organisations report higher storage costs amid NAND flash price hikes: Dell-IDC study",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOME5ZbWN3dklFbVRGZjQ2MnRVYkVpaW5ta0lsaDg4dU5uTDdKQXRiSFN2U0sya0paS1dsNTdVSDlKMlBBZVBuOWt5Um1FalFTTW40bmxaclZWMTY4OWFhWi04WE5USURfLUlkMWJiblRMWkNVOHRuWHlLSVJTNUlKckdfd2tOMGVFUkVkc2pZcENtNW5iZWpDYjVwSmhjdXJ5bDUza2lqQ2lWbGFDc0M3ejllUG92d0ZCVmZGTm5hVk1LNDhHVlE5ZTcxRHdWWEJteDROS3RQWGxCamRFTEVOQXR5V2k4Y1pIQTZFVldkdkl5LWtpWkVKdDJJVE13V2NvOWNsblVuZG95RDlD0gGSAkFVX3lxTFA0czBDc0VBSEF6NEFtUFlsbjg4cHB2X0h5WUpxX2R4WUI0eGtwSy1jVmRwR1ZiUWpyYVpWTHh1enJvVC1qTzNoOEpSWnd0c1VCaUNVeUUtcHRvRDUtYldxSG4yU3lfdFZWWkM2SVZCTzZSNWJ4OXNIRXlqVmZqMDNzRWtkTnpRTDdXSWJVQi16SkJrQzN5MnJlZlQwaVNiZWFFMGd3Sk1DZVQtdDJTZGJQTGdLcXplX01sWTl2UWJFQTBxelhlb09pTEQ1MjBHaUxXLTI1cHktRzh6aXgwVFg4YzZoNE92OWh0bW90QkRxOGhKVkt2ZmhIYjBRUlFCOXNEQjRNTHlWMGpBX005SWcwUmc?oc=5",
-          "outlet": "The Times of India",
-          "summary": "A recent study indicates that a large majority of Indian organizations are experiencing increased storage expenses due to rising NAND flash prices. This highlights the financial impact of hardware cost trends on businesses in the region.",
+          "summary": "TCS CTO Harrick Vin described the current period as a major turning point for the Indian IT industry. He anticipates a significant surge in demand driven by quantum technology trends.",
           "about_india": true
         }
       ]
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mUVZJY2p2UHBYTHVhUVA0LWx3SXVSTGlHTmVld1VOY0E5YkFhZ2Z3bERsNDBsY0tuZFdkb2dNVHAwMGJST2gxTFRvMm4xZW8zMHdQS3FKRXFtNVQyN09KblNQbHAtT3NaUGZPRXpmLWxHWWdmWHV3?oc=5",
-          "outlet": "CNN",
-          "summary": "Nvidia's board consulted senior officials in the Trump administration prior to choosing to bring back Jensen Huang as CEO. This highlights the administration's involvement in major corporate leadership decisions.",
-          "about_india": false
-        },
-        {
-          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-          "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-          "outlet": "The New York Times",
-          "summary": "The Trump administration placed 47 additional companies on a trade blacklist following criticism regarding the enforcement of artificial intelligence exports. The newly restricted entities feature businesses connected to a firm implicated in an Nvidia controversy.",
-          "about_india": false
-        },
-        {
-          "title": "CAS chaos: Sensex gyrates nearly 1,300 pts in minutes",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/cas-chaos-sensex-gyrates-nearly-1300-pts-in-minutes/articleshow/136862548.cms",
+          "title": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-crude-oil-fii-activity-and-us-data-to-drive-trade-this-week/articleshow/136893697.cms",
           "outlet": "The Times of India",
-          "summary": "Indian markets experienced sharp volatility during the closing auction due to recent revisions to the auction process, global uncertainty, and other economic pressures. Despite dropping significantly in minutes, major indices ultimately recovered and closed higher.",
+          "summary": "Indian markets are expected to trade sideways as investors monitor crude oil prices, foreign and domestic institutional activity, and upcoming international economic releases. These global and domestic indicators will likely influence market sentiment and expectations regarding central bank policies.",
           "about_india": true
         },
         {
-          "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
-          "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-          "outlet": "The New York Times",
-          "summary": "A Federal Reserve vote resulted in relaxed capital requirements for major financial institutions. This decision emphasized the growing impact of the executive branch on regulatory rule-making.",
-          "about_india": false
+          "title": "Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/zero-duties-fresh-investments-how-india-eu-fta-could-reshape-trade-for-indian-exporters/articleshow/136892927.cms",
+          "outlet": "The Times of India",
+          "summary": "The upcoming India-EU trade agreement aims to eliminate tariffs and boost exports for various Indian manufacturing sectors starting in 2027. Businesses must meet strict quality and compliance standards to benefit from the pact, which is also expected to attract foreign investment and technology.",
+          "about_india": true
         },
         {
-          "title": "PSB foreign investment ceiling may rise to 49%",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/psb-foreign-investment-ceiling-may-rise-to-49/articleshow/136862185.cms",
+          "title": "Maharashtra Electricity Discom Targets March 2027 For Rs 10,000 Crore IPO; Proceeds For Debt Repayment",
+          "url": "https://www.timesnownews.com/business-economy/companies/maharashtra-electricity-discom-targets-march-2027-for-rs-10000-crore-ipo-proceeds-for-debt-repayment-article-156702687",
+          "outlet": "Times Now",
+          "summary": "Maharashtra's electricity distribution company plans to launch a ten thousand crore rupee initial public offering by March 2027 to repay its debts. The state government intends to keep its holding intact, meaning the share sale will not involve an offer for sale.",
+          "about_india": true
+        },
+        {
+          "title": "India's Term Insurance Gap: 6 In 10 Know About It, But Just 1 In 15 Own A Policy",
+          "url": "https://www.timesnownews.com/business-economy/personal-finance/indias-term-insurance-gap-6-in-10-know-about-it-but-just-1-in-15-own-a-policy-article-156703563",
+          "outlet": "Times Now",
+          "summary": "A recent study highlights a significant gap in India regarding term insurance, where a large majority of people know about the product but very few actually hold a policy.",
+          "about_india": true
+        },
+        {
+          "title": "Ethanol makers face shutdown risk as maize prices rise and govt procurement rates fall",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/ethanol-makers-face-shutdown-risk-as-maize-prices-rise-and-government-procurement-rates-fall/articleshow/136896631.cms",
           "outlet": "The Times of India",
-          "summary": "The Indian government is considering raising the foreign investment limit in public sector banks from 20 percent to 49 percent to attract international capital. This proposal is part of broader economic goals and is slated for consideration during Parliament's winter session.",
+          "summary": "Grain-based ethanol producers are facing severe financial strain due to rising maize costs and lower government procurement rates. This squeeze on operating margins increases working capital needs, threatening potential plant closures and loan defaults across the industry.",
           "about_india": true
         }
       ]
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
-          "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
           "outlet": "The New York Times",
-          "summary": "Congress overrode a presidential veto on the Epstein Files Transparency Act by historic margins in both the House and the Senate. This rare and overwhelming bipartisan action highlights a broad rejection of the administration's stance on the matter.",
+          "summary": "During a speech at Turning Point USA's annual gathering, Vice President JD Vance faced frequent interruptions from the audience. He responded directly to criticism coming from fellow Republicans.",
           "about_india": false
         },
         {
-          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-          "outlet": "The New York Times",
-          "summary": "The State Department is initiating efforts to deport thousands of Somali refugees who lack green cards, designating them as a threat. Over 4,400 individuals face potential forced removal from the country.",
+          "title": "Cuba vows ‘hell on Earth’ for invaders as US plans potential military operation",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzQ1MFFnN1VMN0NfS1h0WWJkcEJFTUZxTkFYUkkwNWY1NU8ybzZUYkR2VG1QN3h5VTR1ZHhBaVpfUk1nR3ZvbVNhNlJ5VmJfOWNGWGFWOFhkNVVRSkxVLUhFRTZnQllXTXlSaTF2Zkp0M18wdlpmS2Q0WVN6dmZaQk00UC1tWkt1MFJJaVg4STlDdXh1NFE?oc=5",
+          "outlet": "CNN",
+          "summary": "Cuba stated it would create severe resistance against any invaders as the United States considers a potential military operation.",
           "about_india": false
         },
         {
-          "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-          "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
-          "outlet": "The New York Times",
-          "summary": "A scandal involving Nvidia has prompted congressional Republicans to take a more assertive approach to oversight. This shift marks a notable change after two years of largely yielding authority to the president as their term nears its end.",
-          "about_india": false
-        },
-        {
-          "title": "Amit Shah meets NCP (SP) chief Sharad Pawar at his Mumbai residence, fuels talks of political rapprocheme",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYWpZQlp0Sm5CbHMtUWI1bVh5LWJCWTFYb3RNUUhIelBGWl9DVGhJTFl2anpZZEt5bDVjR3BEcHloVTFScl91RXUxdi1vbmxYalJMQkFJN1BUNDB0MmhaaWNpTFkyZUg5dFNMczNxcDVleDVUTlRCd3hsZ3ZRYUp5dmlXYWdFeDRycWhGaWFHRlFGZHhkdDAzUFdpWDNWc19LNGFCN1JnU0NSQjRSSW14emlaMkg5Y3NYZUJtVlV1Y0t6NmZLMXJSc2NKemZBYjFERm1jVTNiUHJhb3lCRkVCRXB3TmprbjRTdGhnZkdjQWx6eVZaMjFGUGJQVkhWZEdsbFNtYWNJY2hOd9IBjwJBVV95cUxOZlEtYTE3bWZoMHNGbWpid19La01MRjYxU0p3bngzazNqaGRiZnR0SEszUmJCaGhIN0Y5MUM4XzE5NDhwUnhLTk5TbnduUmVJdkxtTmxmVHd2OXRUZzF6SDZmYnhsaU9yQzI2eGdhRjRIZXNiRUUyU1NvZWs5Q3NhWkZsZEp1UkprNm1yQkFIZVJxMGt6ZDloMEFMRXcxUW5BZk1kclRQdFhWNmRDYWVSVGVwdVBKMFhpeERscmdZbjJPRlJ1R2VOYzlHUjhKY01ZMXJJaXdCcGVCQ3dhVzdyNXYzSmtwM1NWYzB2NmRCWVh5Z1pKZzVTZXVEdG1pVFB1dXh4OUFqMEFlSXIwaldN?oc=5",
+          "title": "Melania Forced To Break Silence On Epstein Files After Massie's Explosive Charge; Demands Apology",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMVFvb1NGVWtJcVdtbkd5ZTRFU2psSWlJSHl5bU5DLXlNVFZ6OGVueHpJbDZWRGtEandKS21hUkdOSk1iRk11OUFHbWJjY3NoTXprVGNMbV9vTVM5aWFCYnFONFFlZnE5U2JJTFY4cG1PZGozcFZhTHV2Wl9lRXZfMDZ0LTdlSXhqa1J4cmUxbUQ2MXRQMlhjenl1RTRvOWd5Z0pTcU1PYWhMRE5wWjZGVklQYkZWUThsUFF1eEFZREVRVFRPaTJQb0ttUE51Q042X09xaWdlX0VfbGlLQVo2Wnl4VENOS2xpQWNLY1NxQkJCck9xeTVjVDNyekpsWnprckFBTUN0QdIBjAJBVV95cUxQR2tkQVliZXp1S2tKSGl1eHd1Q0MzVG9PdENMTGM0Q1FIV0U1bEpzcElFdzRWWU1KdnFFQUl6aWtteFA0NEFZdlYxalM3SXNfOS01OXdvOUVsRmNiQmp4S1NSSUxGUGREcHFiT25pajdrNnpPUTFWSFYyUnZpVEJTWFo2WUFpNlhFaERrOGpYRV96ai1fUW1KS1RPVUxnWms1X0E1RDVDdlFFR0hLOEFjZ2lVVF9VWXViZHhzdm9YVDZESnlLRFdEMWFXX3ZhN3QxbnYzOFdTNnYzajdGdG1kUGZpUzhyeFMxZDUwS0ZmNzRheUJZUlBHYVlxRWJZWl9IakRMcTZzTGRfWlNm?oc=5",
           "outlet": "The Times of India",
-          "summary": "Amit Shah met with NCP leader Sharad Pawar in Mumbai, sparking discussions about potential political realignment.",
+          "summary": "Melania addressed the Epstein files following a charge by Massie and demanded an apology.",
+          "about_india": false
+        },
+        {
+          "title": "Sonia Faces FIR Over 1980 Voter Roll Row, BJP-Congress Clash Escalates Ahead Of Parliament Meet |NH9",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWtEUnNhazBoaEhOalFGNF9xaXhMLThNZEs3RnBzX29SSUtMdGZkTVE1ZURrUnFlUThkWVZMWTdmc1Y5YV95ZlN0a2hQQjFSX2ZPUWpnYlVRemlGY29DQnpnZTliTGplajZJN3daVlYyX09RT1o5MUtiVHMxVjJ1ajRUOGdWWmY4OU52dVFBQlN1ZEN4U1FncGVoSTFDN0FCUlFiOXI3YVVlSHhYdXFHamc5clptMzdpdUpZVnFqdHpCaXc?oc=5",
+          "outlet": "Times Now",
+          "summary": "An FIR related to a 1980 voter roll controversy involves Sonia, leading to an escalating clash between the BJP and Congress prior to a parliament meeting.",
           "about_india": true
         },
         {
-          "title": "Delhi Court Orders FIR Against Sonia Gandhi In Voter List Inclusion Before Citizenship Case",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRmc19aSzlNVXNNdnZKQlJ2WnFnVDRkb3ZqMXh3NEZXQ2pUNUJiZkRFT1RvakV0d0NjdUtaUjJxV3h4ck81ZDBWOEZqUDZmdkltWllJQXlpd1N1VFdiRmpYekxoUGdyTDNvTXlkemtQY1BBWHpUZ0w2OWt1TTNhMU9Wd1VSb0dfRXBJalFaQk5NaEVkSkVZdGhvR0Q5ejdnQjhGbU90dkRLNHplN25IN1pnazBVQV9vZTBnWNIBwgFBVV95cUxPMlFXWThlTGtSVUg0UTVJSzdfb09sbjVnSS14MWVhQ3E2eXlYX3AxWW5CNnZiaFhWQzdQLVd0NUstM0xTTHBQTnJvczcyTGhvMGF4dXNiMnJFbjRnVkdjSTI1dHUtclJsRTVNcnpySm1iRkRrYmNaQ2czMzFya2ViR3JqNWF6aVRGRnBYMnF0cWhCMlNRYjhvRUtMaFp6RUYxZENLQjZ2d2tna3VjTkUtZmpUUzdUeURyQmtUczFraGI1Zw?oc=5",
-          "outlet": "Times Now",
-          "summary": "A Delhi court directed the filing of an FIR against Sonia Gandhi regarding voter list inclusion prior to a citizenship case.",
+          "title": "'New chapter in Tamil Nadu politics': Annamalai to turn outfit into political party after Pongal",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQWDJxQ3BOVk1YRnQ5ZjNOM2ZYU0dDalVVdkhfU0FQYldfX2NpcmVwTC1XclBiOXNoUm9fbVZPdTdZNkRFSjU0QVA1VVhyVGdQRF9ZUkhDTWZDU2Z4M3ZEcDZRX0wxRkk1VW9DSG1LSVdBWmNiNGFkMkZLRWVmMGZqRG9OS015SklVT2dmdlV5ZFRmcEpQMDVrQjU1dGQwVVhjUTNNakhPSzZ6RWFtUWZxdVNqS1AtcXhWWmMwY3AtX2JvRDloVThkcDREaTBnYVMtWDd6VnhiaS1iWGpIbGNiTHR3b2I4T2owY3c5NEtWSm9kOWt5VlR5ZGkzX1hodl9NaE52TDRMVlhZMUFaeUdjXzBLRkdtSElpNVowVUxUU0NicVoyQnNpaUg0RlFPd2ZmWjdJMXoxR19sV0MyWUQxZWpxUQ?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Annamalai plans to transform his organization into a political party following Pongal, marking a new phase in Tamil Nadu politics.",
           "about_india": true
         }
       ]
@@ -131,39 +131,39 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "DOL Final Rule Raises H-1B, H-1B1, E-3, And PERM Prevailing Wage Levels",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQmZhSlBuQ001ZmpmX2dmYWxuZHpLa1dWVU1xZTltZEVKbmdYS2Z3QUhYaGo4VnVfYXFDdVNEaXJlNEJELV9wTTdpZDloNS1UR3pMM1JLX2dxOVRyV2hfVjQ0THVDeVJKTFRNSTZxZUdyN1NfSjRDUHRZaG1CNXRvajVQYWhta2VQcTctOV9DazBDZTluWVN3ekVtTnI4SXY5d1E5YnVNZGc4N0daOXowVkJmel8tWXMwM1dRcE15NE9vaFlqdl9xcWNxUmk?oc=5",
-          "outlet": "Legal 500",
-          "summary": "The Department of Labor issued a final rule that increases prevailing wage levels for specific visa categories, including H-1B, H-1B1, E-3, and PERM. This adjustment affects the minimum compensation employers must pay to foreign workers.",
+          "title": "US audits 16 employers in STEM OPT compliance operation",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemx5bF9CVi1NV0dTQkRaNjVLY1JtUjBQSWRFbk5yNEZ4cjZ6eGh2REw5d3hWSDVXY05pbi1mM01aM0dpN1BuNlNaRjVwa3ZlY1lrT3VtbFNfZkVIQkdqZHBBeG1TZmFoZFhHMVZZUG1lci00V2RXM21tRFJFYzlrOHlRR0cxaV9tYTNWc3RCeFNadElqZnFTdXdoT1dDUnlp?oc=5",
+          "outlet": "New India Abroad",
+          "summary": "United States authorities audited 16 employers as part of a compliance operation focused on the STEM Optional Practical Training program. Such audits ensure that participating companies adhere to federal employment regulations.",
           "about_india": false
         },
         {
-          "title": "US ICE audits 16 STEM OPT employers, collects nearly 700 forms: What Indian F-1 students need to check ab",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOemh1U3d5ZjRqQXIzRm1pN3JIbUpocnk2cDhpNVdDOFhVU1FBM2M3TDFGclJVc1dWM05qeG1EeFc0TF9KbDAwZmZkdFNrSWxIalFGdHhmMVd5ci1rLXg1NFMyUUM4Skhvbl84T2d0R2pVeTVNYmhrMUFWQi0wSUF6S282cjR6dEczQlZWZTJqVHJHaVhEVWw5aW1YN041LTVmWHVUYkhTdGVGRE9sdUtjVXBGVTJGc2ZxYko5RkNlSjltaHZ2aTBxZ3liX3VpZjJfWF80Ulk3cWtHSjF3V0N6ZVpDNjVPT3loS1AwNEc3MTJxOTg3R1pNT1ZYVkM4TTRyNG00UmthVExCWVR3VU5VQjQ4UF9VQWJkVzV6QtIBogJBVV95cUxPbEhac08waklzbFJEazlOUUNOLVlzVEVpMjNGbDNkYlpWRTJUM2tpYmlfRklZaWRPT1F5Y0VRZTMwNWczb2V5dVNFVWNVQ2JTNlJ6N01veHVvdmJEMUlIM0FucjNJbTlXQVlyVFphalF6RmdqMFQ4RWwzYi1ydm9QTjU3QnBCQW1jY042V213S0xfU0RKNGxhc1JubjJmVlBfN0t6WWlkUHdDTnQ4WWNTamNSNTRrUmE1NDF1T3VGcmpzNXVfb0ZibWhnNnZqcW1tb0lOSFota1JKeUxFV18tZ1dsQXpVMHh1VFNtUjBoVHhwT1Raci02dWh2MHBhVE1uTXFianhyWGV3alpVcmYwbFVfRWhQaFFON3NNTk9yeTY4Zw?oc=5",
+          "title": "Who would pay Washington’s proposed $70,000 OPT fee?",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzRYY29EdkMzUnlzSl9PYnJMSHRYVlpLVy01cElubC1CVVJERmpCbUZBdzk5dUFQOE9uNVFfc3ByMGF0MHM3aG9GdDFyMmRCb1g4RlprRTNxeldUbEQtNGRhQmNjMWoxeUpaQThKRFp3eERfa0RBVG1qdUU1VnR1M1JmekZ6aVVRY1BKVDhOcGtTVnBNcERTMHJ5NnI1c2pJemN1elJ1b9IBrAFBVV95cUxQN2VYNW9UM1VmSkJZamlQckctZGRwYlZVR01HeUJCYVV4ZWdLb3Q0Z2pWZGVGUWN4MDJ3aEpoQWNYVzMyRjd2bl9QOXY1akRPTHYyczFOeXlPTFd2SkJleDNqdHVnUXRpS3k0UFZsUF9jZHlWVFI5clQ1QVd4RGIwOTZTOFB4SmFPcjFYOGxlQmRDNFFkTWYzNUJpaVN1akZEU1hkdzI2bUJlckRZ?oc=5",
+          "outlet": "The Hans India",
+          "summary": "The headline questions who will be responsible for paying a proposed fee for the Optional Practical Training program in Washington. This fee proposal raises financial considerations for participants and employers.",
+          "about_india": false
+        },
+        {
+          "title": "Federal judge restores elective CPT approvals, NU continues authorizations",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTk4xaWtQcE55SjRFa25RWnpNQXl6YXdjQW5rZnh2MFVjZ19PMEhFdjh6Z1BuSklUZTBzcnI4TWEwR2dGNXhlcVZPUllkcHBacVE0Yjd4STI5T1lCdVd4dV9TbmtNT0hCTkROLXc5dmE2QUducWlBX0NTc0ZRZWNFM2MxZVJDWlZtUGJmMlpGWi1WV0k5YVNtTkt2SC01YWRmNjZ2VW8tZFAtYWJrb0w0Y29kdnNTZ3c2SGZUOA?oc=5",
+          "outlet": "The Huntington News",
+          "summary": "A federal judge reinstated the ability to approve elective Curricular Practical Training, and a university is continuing its authorization process. This legal update ensures students can resume these practical training opportunities.",
+          "about_india": false
+        },
+        {
+          "title": "US appeals court dismisses Trump administration's challenge to Harvard student ban",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2UwQ3pPaTNVdktUaTBBZzRpZ2NkTG0xcnJteDRaeHB4RENzaTNSTXdPaDVENEJ6QTQ4ZlRjaU1rc3RpRG9HSjV4X0E5S0p0OUM1WEdfQ2N2bnFXbGpLZFNlWWFyQ0tfaGxLbV9Hd3dYRHRHdDhaNlNOUUF5YmVmcW8xOXltelRERzl1YWdYTEREdlhPV1RtRmN2eWZ5M3lTOVFLT2I4WnZhWFk3M3lvLU1B0gG_AUFVX3lxTE4yWGs2akRBLVcwZlp5c3MtVkRUQV81LVZHWktvTVVoZE9IRlhlYTVtZlRKaXFSRzFCak8xOU0tNWl0LXNSbDZNcXZfamt3YnR4aDNtSG5ZQjBMWDFLeWx2RDB2cWNwd0ZNSUpyMG1FMUw2dW1XRkZSY0tyM3FmRElZclJFeEFhTVllaDlhQkhEYlBmMnZhc1g5SW1lYkRCVjA1WGtuUktHYUtLTVVJbFpPczQ1Z2dOZWNhbklHa2JJ?oc=5",
+          "outlet": "The Pioneer",
+          "summary": "A United States appeals court dismissed a challenge brought by the administration regarding a ban on certain students at Harvard. This decision allows the previous legal stance regarding student access to remain in place.",
+          "about_india": false
+        },
+        {
+          "title": "Thousands of Indian tech professionals returned from US in 2026 amid H-1B visa uncertainty",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3hlTEh2OUhpTFV6bkNJTXpiMWJGNUs2eFNGdjhGQlpEdzJNclZtZktKNVpJdDJYOGZfX213c3NvR1Q1cWNHOTdHNnBRX2ozeFBFUFBGcVF6VTN0MlBEOE90M2daZDk3UUJDZy1FMzF4emtFbndTZ2J1X2NjSGZ2MEY0ZWFTamk3ZXpLaVUtVzZrWmJ6anl0YjlSSWNqLU1ERnVnQkpqMnlBQ1NLcFZNZkJkZzBjMG9RdGtXaTNuemtuQmhqNE42RXI2amVoNFZmdTYwblZPTmZOeUNsd0p2QnlJM2h6R2pBdW1OVGJCVGo2ZEVleFd6Tlhn?oc=5",
           "outlet": "The Times of India",
-          "summary": "United States Immigration and Customs Enforcement audited 16 employers participating in the STEM Optional Practical Training program and collected nearly 700 forms. Indian F-1 students are advised to review their documentation to ensure compliance.",
-          "about_india": false
-        },
-        {
-          "title": "New Senate Bill Seeks to Protect OPT, Allow International Students to Pursue Green Cards",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0JhM2s1T3NGTnczRzd4RUtaZ2tvazNtQTcyT0xfR1RCcngyRFlfRXZmTEt1VnJ0Y2tIcFpjS2psblJreERxdFVOWUl0QmNFVFBTMU5Wc2lhSWdSUUdzaGdMR1RST2xQSzhOZUp1MktsTHJIVzFtWUtuNzdveXBSRXJCRkE0SlFwNjFNa0FidGJWVmhMNDV5Z3pKOWk1eWljSmdvMFU1Q1A5aDhTS2c?oc=5",
-          "outlet": "NRI Pulse",
-          "summary": "A newly introduced Senate bill aims to safeguard the Optional Practical Training program and permit international students to pursue permanent residency. The legislation seeks to provide greater stability for foreign students studying in the United States.",
-          "about_india": false
-        },
-        {
-          "title": "Trump's Harvard Foreign Student Ban Remains Blocked As Court Dismisses Appeal",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUUxNT0JXYU5EVnVKQV8ycFhucTQ4SjdORHBvU1dpU0N1Yld1em03OElJckNPdEJ3ZUVHMmRjTXdpSDFlY2R3RVlfNG5EMHNWVEt1Z2dkaGZRdE5yUUFSdzR6Nm0yaDkzWXhvZnU4Z2kzT09fc1FNcy12cmV4YmpKbzRRajA3YWNwN1htREgta1BJbG5Zc3hlcVlyeTZWRlpUdFZsQVppdm94NmdsU3NPeDhvYXJCeDIyakVLUXlLemhYZ2YtWjNVeW8xbVpoVnMtZU9WcTl1cE9pV29rNHhZbzh30gHqAUFVX3lxTFB2cjQ3ZkpieFlfV21fcnE4cHVKZkFIZkxQNDdZa0NzdEI3OE85Nkh2cGpnMDRGNDQ1SmtKTk82Mjg4MlVOWktLMzVTMkk5aGd5ZDNBRW9nZUw3TGwzUVRULWJTN204V2Q0bEViVFUwWFkzM1B0WjVEWVdRNUVxRWhMQVFtSlEtVDR4dTdVblZYenJMNFdPWEkwNEc1UWM5T0pSdUFsejZZZ3VHS0FMNDkwejlhZm5qRW9ObW1VX2NCdUYxN1pjNFZqQ3ppVlJPQ0RqR1Z5SnAtWGozNGN3R1V3TUpJZkMybENoQQ?oc=5",
-          "outlet": "NDTV",
-          "summary": "A court dismissed an appeal, leaving the block on Harvard's foreign student ban in place. This ruling maintains the current status of international students enrolled at the institution.",
-          "about_india": false
-        },
-        {
-          "title": "Democrats propose higher visa quotas, green card access for temporary foreign workers in new Congress age",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNTJBeWRuQWh6WkhzZjRNenk5MWRBbjdveWJyWEdoQ3RrSjVCaU9Fc01iQi1XWHdXMXdOUlN2emc3NUhnTFExTmR4NzB0MExlcm1Zc0gzUUxPbEMzb1lVNVZzcmd2X19MZXZpTE9zWGxUNVVyOFUxSFJXck5Vbjd5aXl1V0lsU3pFUGVPeXVORVQ5X2YxeWQwd1dPakhPSzlHaENHdWxKTldKSGZ3R1RldGh3UlluZlpTWDVGLVBjdEFDYTRUTnBhalhBcTIxMXRMcDZScXlvRGtQd21JT054Wk1lQk93WkNmQm1RRFJPdFBsSTVkLWR5N1lDeVJ1QW5kRU9GaUdFQzhxZ9IBjwJBVV95cUxPTlVESjczY284MzBCdXMzVll1LW1FVXBnbG1DSmY3VFNkalJLYWxEdlBjR0JlOGNWcS1sV2tVVnJVeUxaNmdQV0VjM19WZWpES2tXMzdnVWpSYUY1UFlsMWgzZkJ4TVZJN3lycWhxRXQ1eFA4b093QjlGN1NfUjBtOTRBUnZ0eTN3ZTRfQ1ZUWE1Gdl9aTUZfYjJrRUd4c3A1YldKemVlWHhWRS14Wm1IZTNPN1hTVTR3Q3dseVpLWDVLdGFqeWl1ZHFyZWtKR0tJaFM1NFNrNUY4OWZ2ME03enFhMWxxdlREUjBnUkctMTNVa3U5R0tlczJsRnVVdkJNcmdTZG9CY0d3OThLN1Bn?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Democratic lawmakers introduced an agenda proposing increased visa quotas and pathways to green cards for temporary foreign workers. This initiative aims to address labor demands and reform current immigration policies.",
-          "about_india": false
+          "summary": "Thousands of Indian technology professionals returned to their home country from the United States amid ongoing uncertainty surrounding H-1B visas. This movement highlights the impact of immigration policy challenges on skilled international workers.",
+          "about_india": true
         }
       ]
     }
