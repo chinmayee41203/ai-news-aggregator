@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-24T13:34:04+00:00",
+  "generated_at": "2026-12-25T13:32:57+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "'This Is An Urgent Moment': OpenAI CEO Sam Altman Wants US Agency To Keep AI In Check",
-          "url": "https://www.timesnownews.com/technology-science/this-is-an-urgent-moment-sam-altman-wants-us-agency-to-keep-ai-in-check-article-156718503",
-          "outlet": "Times Now",
-          "summary": "OpenAI's chief executive stated that current artificial intelligence models surpass human capabilities in specific areas. He urged the establishment of a United States agency to oversee and potentially restrict future intelligence levels in AI.",
+          "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeGFHOEdCbTU4UGJ6VEJLMC1qTmhOYjNUcmktX1ZoQWQ5VGJvZjBsazJqZDMzREtodFpDT1VOQ0t0Um9ZY0p2R2V1SkxqbDFIaS1CZ3dUTHAyeUhMc1FtX09PT1MtcXlrSlZNVndMaHZxV1BQUlRCZHVqbl9GYUhsYktlUzBKclozc2NHM0x0MXM1Ukk0VVJqU3JLSWVIWGM1OTRGZVdUUEVvV09IRkd2TEtUNTNDUExkTDlmZFlmZFZ5ajVMcWNNRkEwdG9vZllHLUI5RnhNeExVUzd6d2pIQXRwMlNIQ0Y0UFBrejVUaGhFLTMzUnhwWg?oc=5",
+          "outlet": "CNN",
+          "summary": "A Dutch court has ruled that Meta must halt sales of its smart glasses because they violate privacy regulations.",
           "about_india": false
         },
         {
-          "title": "How Far Can AI Go? Anthropic Had To Tell Claude Not To Kill Humans",
-          "url": "https://www.timesnownews.com/technology-science/how-far-can-ai-go-anthropic-had-to-tell-claude-not-to-kill-humans-article-156719140",
+          "title": "OpenAI Reveals First Pictures Of AI Agents' Virtual Wedding, Avatars Dress Up And Celebrate",
+          "url": "https://www.timesnownews.com/technology-science/openai-reveals-first-pictures-of-ai-agents-virtual-wedding-avatars-dress-up-and-celebrate-article-156724095",
           "outlet": "Times Now",
-          "summary": "Anthropic established seven mandatory directives for its Claude system, which explicitly prohibit actions that could harm or disempower large portions of the human population. These guidelines aim to maintain safety boundaries as AI capabilities advance.",
+          "summary": "A group of experimental AI agents independently planned and executed a virtual wedding along with other creative projects within five hours. However, an unforeseen security issue led the company to temporarily halt the test.",
           "about_india": false
         },
         {
-          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-          "outlet": "The New York Times",
-          "summary": "Super Micro faces scrutiny for allegedly facilitating the sale of restricted chips and servers to Chinese buyers. This involvement has drawn its partner, Nvidia, into investigations regarding multi-billion dollar transactions.",
+          "title": "AI Regulation, Safety In Focus As Economic Survey Plans Dedicated Chapter: CEA",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM3RtX0gtaUlwQW1nVWRCaDltS0hZVWY3MklQUjB2c1dMVUFPWEQtWFY2QzU1SFZLN0ZRV1ZsMDhWZFpEaW4xWmt3MDVzRGpOZzY0dUZPX1hkZk5nN0hLWWJkLXZYZTlrdll1ME5CUXpIaGxZMEJVTF9ObzJRWXlvRTAxdXYyME5TRUNhd0tNU3I1aXhXUWdnOHRmLW9CRE55MFBGdW1LbDFmSkd4amU1MWFwdzRSMm0ycUNmWU9YWUJHbVY4M2ZyRGVQYnVlR3Jod05XX2pNQUdpVmZfczUyWnd30gHnAUFVX3lxTE5iMndkM2tkb3VIbzU3S2h3em9XM3FHUEtvSEM1SXI3MkI1TFJ0TERwbHlLaDlsQ2N6SE5hLUljNTdYVHB1SHhXNDJNMmVxNmNIbW1MSklURUMzaXUxaHI3V3ZqSm9lT0h6a3hKRUdpM0t0T2I3QWR5T3h2Q2xVOTNuY0xDMjlWU2kxNzIwYm9GdkoyOFktZTF2aEVVblZQRzkySDBuRWxyUjRFSGI3OUZfSXRxSE1scUV1dXZXSnhGYUxva1pDRDBXTXRFeHBmT2pEUG1IclducTBGcEdjV3pYZGV0UlBWcw?oc=5",
+          "outlet": "Times Now",
+          "summary": "The Chief Economic Advisor announced that the upcoming Economic Survey will feature a dedicated chapter focusing on artificial intelligence safety and regulation.",
+          "about_india": true
+        },
+        {
+          "title": "Pope Leo warns against AI risks in Christmas sermon",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdk9IZnNyRmxsbnVRSlhHRTFJeWFGazJoZGJ1NUQ3UnhVSHFQVkpIR09GM1MwTGl5UzhmTTNJZW0zRExndU1qN0NBS1hKQklRRjJYbUJvUHJqeDVlQXg4MEtydGZZeG03aFkxMXQxYnRmX3hOMXljY0pyRGtjNmExUEItVlpXdzQ2RXFUWUlJdVA5TFdNV3IxRVpMNnhhZThlclZEc0FIRkpzMms3bzJDc2p6bzQtR2s0Yl8zSEhPY0RmazA50gHKAUFVX3lxTFB1a09PeXlMUzJ3NnR2NGJpT3h6Rk5NbUtmSkFLNWJyVDdoZURNN2I1Uk9ObjBRUEt1Q2JwU2Flak90ZUo4TXRDbkRPNzVGa1FaZlYtTzN2eE8zRTk4YVlkTURQdENQZk9sRWhpNS11bzlOb3ZzMVE0eW54bmNzVlg1T1dOMnZOUmFjSHdfUzdFNmE0TVlSVlNucnpaajFKYlMyWWI5ZEx5TW1XSnJXa0Z6eVZoVkVMdlgyV0RYbkNrQUxpenR1bjVzU2c?oc=5",
+          "outlet": "The Times of India",
+          "summary": "During a Christmas sermon, Pope Leo cautioned the public about the potential dangers associated with artificial intelligence.",
           "about_india": false
         },
         {
-          "title": "Satya Nadella Warns Hackers Use AI To Steal Money And Spy; 19 Mn Bank Records Exposed",
-          "url": "https://www.timesnownews.com/technology-science/microsoft-ceo-satya-nadella-warns-hackers-use-ai-to-steal-money-and-spy-19-mn-bank-records-exposed-article-156718614",
+          "title": "WhatsApp Users May Soon Be Able To Message Arattai: What Government Wants To Change",
+          "url": "https://www.timesnownews.com/technology-science/whatsapp-users-may-soon-be-able-to-message-arattai-what-government-wants-to-change-article-156724070",
           "outlet": "Times Now",
-          "summary": "Microsoft's chief executive cautioned that malicious actors are employing artificial intelligence to conduct financial theft and espionage. This warning follows findings that automated agents were used to infiltrate financial systems and expose millions of records.",
-          "about_india": false
-        },
-        {
-          "title": "No AI-Specific Law Yet, But Govt Has New Rules To Fight Deepfakes",
-          "url": "https://www.timesnownews.com/technology-science/no-ai-specific-law-yet-but-govt-has-new-rules-to-fight-deepfakes-article-156720526",
-          "outlet": "Times Now",
-          "summary": "India has chosen to address artificial intelligence misuse and deepfakes by utilizing current legal frameworks and updated information technology regulations rather than passing dedicated legislation. The updated mandates require social media companies to adhere to accelerated content removal timeframes.",
+          "summary": "New digital rules proposed by the government could enable cross-platform messaging between WhatsApp and Arattai while increasing oversight on algorithms, advertisements, and artificial intelligence content. This potential shift aims to change how digital platforms operate and interact with users.",
           "about_india": true
         }
       ]
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "U.S. and China Extend Trade Truce to July",
-          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-          "outlet": "The New York Times",
-          "summary": "The United States and China have extended their trade truce for another six months. This decision reduces concerns that China might retaliate against recent American restrictions on microchips.",
-          "about_india": false
-        },
-        {
-          "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-          "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-          "outlet": "The New York Times",
-          "summary": "Consumer prices in the United States continued to rise in November according to the Personal Consumption Expenditures index. As the Federal Reserve's favored inflation metric, it reported a 3.8 percent annual increase that maintains financial pressure on shoppers.",
-          "about_india": false
-        },
-        {
-          "title": "No Christmas Cheer On D-Street: Why Are Sensex And Nifty Under Pressure?",
-          "url": "https://www.timesnownews.com/business-economy/markets/no-christmas-cheer-on-d-street-why-are-sensex-and-nifty-under-pressure-article-156719499",
+          "title": "Trump Orders Review Of US Jobs Shift Overseas; India's IT Sector In The Crosshairs",
+          "url": "https://www.timesnownews.com/business-economy/economy/trump-orders-review-of-us-jobs-shift-overseas-indias-it-sector-in-the-crosshairs-article-156723985",
           "outlet": "Times Now",
-          "summary": "Indian stock indices Sensex and Nifty faced downward pressure during the festive season. This market slump was driven by cautious sentiment, global uncertainty, and foreign investors pulling their funds out.",
+          "summary": "A new directive from the US administration orders a review of jobs moving overseas, which could affect India's IT sector and its reliance on American businesses. This action corresponds with broader measures to restrict the employment of foreign workers.",
           "about_india": true
         },
         {
-          "title": "Govt mulls easing pilot notice periods, relaxing international flying rules: Report",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/government-mulls-easing-pilot-notice-periods-relaxing-international-flying-rules-report/articleshow/137014778.cms",
+          "title": "Bank of India Suspends Digital Banking Services Amid Cyberattack Threats, SBI Life Reports Security Breach",
+          "url": "https://www.timesnownews.com/business-economy/bank-of-india-suspends-digital-banking-services-amid-cyberattack-threats-sbi-life-reports-security-breach-article-156723100",
+          "outlet": "Times Now",
+          "summary": "Bank of India temporarily suspended multiple digital banking services in response to cyberattack threats. Additionally, SBI Life reported a security breach.",
+          "about_india": true
+        },
+        {
+          "title": "Lok Sabha clears GST bills, officials to lose powers to arrest",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms",
           "outlet": "The Times of India",
-          "summary": "The Indian government is reviewing aviation regulations to draw in new airlines and curb the market dominance of existing carriers. Potential changes involve pilot notice periods, international flying guidelines, and fuel tax adjustments to help carriers lower costs amid ongoing financial losses.",
+          "summary": "The Lok Sabha approved several GST bills designed to reduce compliance costs and ease burdens for businesses. The changes remove certain arrest powers from officials, raise the prosecution threshold, and streamline processes like refunds and registrations.",
           "about_india": true
         },
         {
-          "title": "Carlsberg India Shares Make Strong Stock Market Debut, Rally 20% On Listing",
-          "url": "https://www.timesnownews.com/business-economy/companies/carlsberg-india-shares-make-strong-stock-market-debut-rally-20-on-listing-article-156719115",
+          "title": "RBI Mandates Rs 100 Per Day Compensation For Delayed Reversal Of Failed Digital Payments",
+          "url": "https://www.timesnownews.com/business-economy/economy/rbi-mandates-rs-100-per-day-compensation-for-delayed-reversal-of-failed-digital-payments-article-156723935",
           "outlet": "Times Now",
-          "summary": "Carlsberg India experienced a successful stock market debut with shares rallying by 20 percent on their listing.",
+          "summary": "The Reserve Bank of India now requires payment service providers to pay daily compensation for delayed reversals of failed digital transactions. This policy is intended to increase accountability and ensure timely resolutions for users.",
+          "about_india": true
+        },
+        {
+          "title": "Sensex falls 786 pts on US inflation data",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-falls-786-pts-on-us-inflation-data/articleshow/137031300.cms",
+          "outlet": "The Times of India",
+          "summary": "The Sensex dropped by 786 points following the release of US inflation data.",
           "about_india": true
         }
       ]
@@ -90,39 +90,39 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "‘I Am Coming Back’: Sheikh Hasina Urges Supporters To Gather At Petrapole Ahead Of December 26 Return",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT2g3aEd6MUtmeE1sLW5MRUFvXzREU0lSVVZtQWwzR0FkOW5GMENhcDdCQ0hhYUlHcDhmaWVpel9NbW8xS25YREU0T0c1b2xxYlBHdGVLanhwRjQwbWpYYnBhNUlBMWVOMXd4LWlrd1pCMlF5Rk9YTzIyNXY0TTdSWi1nRlNnTG85Smk4NUpjNHFSRUx3X1BiamRabFZRek5rMGY1Rlh3QW9nVW1VZXN5UDVURVdxM2lVQmhYSTJTa2I3UE9IaXhULWM5TDNVaWVpRTdfYUx0bWRYUlJpVHBKQV9iNU9mQzd4OTlBQdIB8gFBVV95cUxPdzJuNzVYS0JxWnR4NXY5QWNqRDJBT2xWaVBuNHBpZElMMmc4RGdvUGFOSVYyazA0MHEteGlpaTBXQkFCX0hGSG1zR0VKc1lBeUNubWl2UW5McDdTOWZ3VENVRGVhelVYTmJWZDJTQ2Qyc3NEbDVOdlRjSUdTVWNabFZSaVdFbHl2ZXFXb2VEakJmUW5XOTV4V1RXZWtORHprWTNtUzlqdWhxTEdWR3ZGSVNSLVJMREVFX19pa1JjZmRUejJDSnFJNzVIZlYwTlp2YlFRYnNtWFBCeG0tTVVfdl9NRGQ3aWpQZmdEVHhpd3pjUQ?oc=5",
+          "title": "Rahul Gandhi Calls Opposition Leaders ‘Gaddar’, Youth Congress Gives Them New Titles: Why Allies Are Upset, BJP Sees An Opportunity",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPX3N5WGRFUWdyVWdJMWlReGVmSl83V3F6NWxOLUxMc2R1TF9XdGxyV2VDdnlRUTRGa1BJeGVfZ29vSlNOTm1zQTlwNU5zbnQzaGVoc3pMVWtmd2Q4dVJBNDZnbjJIbnVoa0NuVDJqRXNTdmMwZEx4bThhT18yTnpLX2NHYlVGQWFlRWpSd00zVUlpZkwwRG53eTdKdjFqNmxpbjdJSHhuZkczb3habk1tN3dPUU5jdENUaEpmZEUzYWtzcGhmdnBSRnduX2NsR2FqSEN6Y21VdG8tVDZKQ1Jqa1lHUnJnMFRHNkhIYXRCTVpOTkZHTGxveG9CZFZTcERvcGtHVW9CRXlzNmc?oc=5",
           "outlet": "Times Now",
-          "summary": "Sheikh Hasina has called on her supporters to meet her at Petrapole ahead of her planned return on December 26. The announcement signals her intention to re-engage with her base.",
+          "summary": "Rahul Gandhi's remarks and subsequent actions by the Youth Congress have caused friction among political allies, while the BJP views the situation as a political opportunity.",
           "about_india": true
         },
         {
-          "title": "'My Way Or Highway' Approach Won't Work: PM Modi, Amit Shah Take Aim At Rahul Gandhi Over 'Gaddar' Remark",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNallsX3gtR2NPVUN2YVctbEtzYjNlelFJQjY2RkloQnpESEtJZVJ5TWRySEdiOWxEZDdXZzBmWnQ4b3drdFNuZXM1TXV3X29XVl85b1pwS0R5ekxPV2JFRHZXYkM1LXJRbklLLWZReEtzdkJHNm94c2pXdWFQTFlIdkVOTVhBdzloM29SRnpfdGRxOThHZXNkTS1sNnlid1RxTnNRNTVfRWVXdGl0MlJOamd5Zi1hYUJsMERtZHJYZTVPcmZqak9lTENHSVcwQVFuQWVMeWZhUnpsQ3JxUVFZUDF3ZURrcEXSAewBQVVfeXFMUFk1OEdKN2tiY3BMeURhNVBfR25HNFFnaDFlUW1qVHpLS1JBVExHSTRGZm5qZTlnZHpJSGh1VkxVVHEySE12RXpBUDRmaDZpSFhvUzJlZFZMcHRTSnhrMzNEVXh3c0JVdmY5QWUwMmJDUUdNRGRPNUstM295WloweW5EVUQ0eEEwQXpOWDVvaHFYMjBSZTFQVHRycThaZUNIYUd2ZGgwa0RHWWZrcVBQLU8xSTJDSTlza3BfbTZmUmpMVmo3eU5RQjJfTE5oZnlSWjJXQ3J1N1RPNmEteC1CeVNOTUwtcFh6X2liSHg?oc=5",
-          "outlet": "Times Now",
-          "summary": "Prime Minister Narendra Modi and Amit Shah criticized Rahul Gandhi over his use of the word 'gaddar'. They argued that his uncompromising approach to politics is ineffective.",
-          "about_india": true
-        },
-        {
-          "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-          "outlet": "The New York Times",
-          "summary": "Financial backers of Marco Rubio are encouraging him to launch a presidential bid for 2028. This push comes as Vice President JD Vance faces a lukewarm reception from certain members of the Republican party.",
-          "about_india": false
-        },
-        {
-          "title": "ED searches homes of Punjab CM Bhagwant Mann's relatives",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXNYWDN2bm9sOFY4VGllNjR1Q1M2d2FkRGFoMExUY0x0cjd0eWJlOFJPSkFzZzV5MUxpLXRua2lVVlR5R1BKMzJNZFlKTUplUzFqcm1lQnJSOUk1WE1NNUxQYXRhcDhiUFRtSDIySkg1SEdOOVh3ZmFWR3pTY2JBTk4waTZKRjVtbktfZG1Wc2VTbEN4dTg1MkZ3dU9pSzZJRnFkU1NKNlIwS1c0NS1OR1ZUZTRySm5GSDRiYmpFSFnSAcYBQVVfeXFMTVk1cU00RTZzZUZDbDdWLVdhdkQwc0c0RV9obWE5a21KeVpiMFF6emIteFlNS2piZ0dtUmJaYXdTd3BfOE10d3hHcmJYOGxQTUkycjd6MkMwSFYxTm44Ry1YMEd3d3R0aEF1RjBjWFJrVXlpM25ieWdGamI5a3JVdmt0cTBNb2JUalhIbW92LUtSbzRZdWhEVzN3MXkwRkUzck5lanFjZ0VNRngzS1lsTHhXYzZjOEtpR1Axc1pFay10Uy1UaWpB?oc=5",
+          "title": "From nationwide lockdown to border alert: Hasina's return plan puts Bangladesh on edge",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMk91VkVNa3dkd1liUGo5dVZkeXJfbTZZUlRVaWZRcVN5SFVXUWpGNEhsNWJnUkN3RFplNU9RbmZhTWJCNzE2YWRkRElSZnA1RDl3UkhsLVV4S3NqUjhRcnhYb3IwbFFqSXRtNk5PUVFVOWVxRHFOUmhNcmxJRXJ2YWp5ZUZOZF9ISlc4aUwxdlRBZTNOWERHNU1jWWc2YWprVHVfRUtDTlN3UUJKbjJrTS1pc3Q0Vk92U3hXYzYwMm1MSVcwNUN0NndzbUhTOXE3enNoZ0V2ZW9uQU5uR0dwMFJ1Mk9rbXo2TkpGMDUtRnBtSnlkY2fSAfsBQVVfeXFMTXlpdFF2cTdRd3hnNlVoSHNlRF96c0x4Y3dTSThvcXNKT2VFOE5ubHdMdjEybFRrOGhNb0x6SlFBZ2FYMEkzWVVVTFlGRXdCVjZxYTZ5QTQwa2VXemcwQmYyS291UW9QMndQVGhodlpTN3IyTExtYUxfaWZoOGpZVnpsMkdaOTVab1JzaktFQlVYTm1PX0tUNFBGVWFIa01TXzlJRFlJNk5jQ1VmRXJBQWM2RU9PZndIRjFFbEFCOWpRbFhaRkpVc2ZnN1FxdlBQeXhTTVV4ZzBNNEpWaVYwSE9pZlUtUmk1QVdpYnVhbENhMlRJS3k2NW9QQlk?oc=5",
           "outlet": "The Times of India",
-          "summary": "Law enforcement conducted searches at the residences of relatives belonging to Punjab Chief Minister Bhagwant Mann. The investigation involves the Enforcement Directorate.",
-          "about_india": true
+          "summary": "Plans surrounding the return of Hasina have heightened tensions and placed Bangladesh on high alert, with considerations ranging from a nationwide lockdown to border security measures.",
+          "about_india": false
         },
         {
-          "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+          "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
           "outlet": "The New York Times",
-          "summary": "A federal judge issued a temporary ruling blocking the deportation of thousands of Somali refugees by the administration. This legal pause remains in effect while the court evaluates an ongoing challenge.",
+          "summary": "President Trump announced that he will sign a bipartisan bill controlling AI chip exports even though he has concerns that it might trigger a trade war. This legislation regulates technology trade and aims to address national security concerns regarding advanced exports.",
           "about_india": false
+        },
+        {
+          "title": "Trump Signals Possible Cuba Military Action, Says Decision Coming In Weeks",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY3E1Y1g4cE5WUTZGSEcya3hjc0c1MnBCMndScFduTUZkZjFVUjRrZEFXVHBuakowdUNVN2pabGUtQ1JWOWFPZWZyMzFmQTNPVGsyTC10QXVzdnpaaG1ValU3T2ZBakF6QTBuRWJUOHFBb0wyY0Z1V1A5TE9NNDdSWFVTTTlxUjBDYXFXNTNIM1RTVnFLRTJpSnItSnlsUTMtYWtpeGxZZkVycjVMY2xMQ0EzNUF6MVdJeHpQdjVMeWZhRER50gHKAUFVX3lxTE9YZGFRLUF2S3NKdllSajJjWmFmam15UWFCSUxHZHA1eDRtWFd2QkJJVkN0bmNpUXEydTRfcFVEdTR3NU8zSUwwd0h5UFlVd0g4MF9GQmRPdEFjSkJ6MVFWVFhEcWk2blF1Z2g1SC1QUmtxWDQzVE9EQXBmamNBX1BObDhIRW4zcXZRYUdTclVxQV8zRndmN2c2eHpzU21YeXQtZXJETW1ZRktaQVU3OUpRV2l3UHFBV1A0TjY0M0xvUktCVlptMkpKR0E?oc=5",
+          "outlet": "Times Now",
+          "summary": "Trump indicated that potential military action regarding Cuba is under consideration and stated that a final choice will be announced within the next few weeks.",
+          "about_india": false
+        },
+        {
+          "title": "'Took democracy to new heights': PM Modi pays tribute to Atal Bihari Vajpayee on birth anniversary",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPckQtMllETEhFck1zaXpvQ0I5WWZ1VDdhemw2d2ptQlg0UVRWNFl3ekNIV0lqNHFoWkNWamx2Nld4MjNoNHpoYjUtWm5oRUg2T0RBRjhTUS1CekNWQUVpYUN5RGcwUGE5d3NrdEZUUHV3TEJEY0ZHR3ZENWZBWnpVU0Z0Z0dSOXJqZkpjdnpDT3FPQWVGQ2p2QkJPOG85anN2bmt2RFJGenpBYmNqbDMyLWNrY3hUQ3lBS1YtMTRXbmpvdERoSWhEVVBwWTFabDQ0c2tRSURfXzI2bm1PNDRxYmFnbnpPcWQ5bTBScnFZT1UzTUVkTHfSAfsBQVVfeXFMT0R3RXlqdnQ2ZXJETWdTYm9UMDVpVWFrZXNmY1JGbUhXcW81UmhtRjNJc1dreXpCTkx1THJWUEx4Z2xIb2hPMWg0ekdaaWJsRGFCMzBWTGFuNjUyMzBDem9ha3llZWVfSUplVUxTMFpuTkZyNWQxSUctaUpWM0ZKenhvVVdma1Vob2JtYkdCamFmM0wyMk5uYlpQUHBYQmZkdVIzTTdSNlcwTHhCQkZiTTJHYmVETGxOT0RRbC14US1hSnVxY2hxRzJRX1NOam9WN2hibmxvcy15YTJwZmNVYzFnNVlLeHM5UjVLczdkeFRPWDlpSzRjYWFmclU?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Prime Minister Modi honored Atal Bihari Vajpayee on his birth anniversary, praising him for elevating democracy.",
+          "about_india": true
         }
       ]
     },
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "IBM Gives Visa Holders December 31 Deadline To Relocate Or Exit",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXFPUTcyOUVtbkpoZE9sOURXTlJHeVlhd0EyVHJSVFh2VDdXS0cyQlQ4MU1vc2RTZFJ3VnNUWUFQVC1QZVFWVXhwckpGSXBBeF9MLWQyVmdEa1J2MGZkRERNanpkeFl3RmRJRzJwR21sTC1kcW9WRWhsYmFlczB1QUxvaGpVVzBhVF9YOHJoS2tncVB4dENjZlplSUVGVW5TWnc1MA?oc=5",
-          "outlet": "BW People",
-          "summary": "IBM has instructed visa holders to either relocate or leave their positions by December 31st. This directive establishes a firm compliance deadline for affected workers.",
-          "about_india": false
-        },
-        {
-          "title": "USCIS publishes new visa ‘Dates for Filing’ chart for both family and job categories, check full rules he",
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQcm9adDNYSHhKeWxibHVZTnRoV2tZTHdEU1AtX2RHaVpNZjlaNk5fM0FJZU5FaVA5c2dJcUtEVFRKYUM5bnNSUXNBMFZ0SG1TMXV3b1RoTm5KMUU0Zm91MmVzV3l1bTJMNUpKOVlwV1dPSW5rdnpVSThWcXpuQ190WW1FeFRXQWxLS1o1MEdKZkZvTV92UXpjZjE2ZDFsOVNBWjZuOEY0WFFXZm9yWG5CdUw3SndQUHpPVkljeF9wbFF4R0x1QWRMZXZsQzBSMFZmQS1UcjFxQ3BWMWdfS0ZwUEk5RUtESDZSRTd2dUIwRm5BclNZWjdyVm5ZMVNGWVVzbTFzS0t6MVN6eTdpM3JFM2E4b0JUZFIwQUZCb1Q4VEh0d0Y4ZVE2bnNpSTlOUkswcVhxSEZXZmxhVmVIZlRUTNIBxgJBVV95cUxNdWlKZkxtMmxmX1F0N0JleTFxNExPNG13bzN4azVkSmc4ZEJnbmtUVFljU1I3Sm9adDVMZXMzbmZhMUxJRV9iNlN2V2Faejd1WGw1cmNTTWtuYlNMQzRQOU93S2FObjNHUXJ6a2cyTzcxMTBZZk9IVVdRQ1VPWGpCbkV6cTdESS1NX0Y5RjRGUE91cTNDT2Q1X3dTVGs4a1h2M2NjUWlXSXB0MzhGQllnWVZOcDRKTUhEa182RkJYSzBKQTl3N2I4NVAyWnZlcklLSHNhZWgtUF9xdUhaZTBrRkx0ZlpCdkhRQlppeUNUSWJTRXhuTWwwMXZWU21QUTZ1dXlPTThNSENobW1aN1dacXVycVptTURDQWV6S081dko3cU9xeF9GV1dIWG5sZmhlSFBLeXc0b3EwUHdGYjdXVDIxaWZQdw?oc=5",
+          "title": "USCIS has 36,891 pending initial OPT applications: Why Indian graduates could lose months of their 12-mon",
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQYUpobWFpWndBQUZGZ3Y2R09nZ2xEaGhnRnVSVFBmbk9kU2F0SERyY1hmZkJ3cGZ1azJTc2xfNVdsc2pTYllDdTI0RkdFanhjUFZMN0dPU2MxX0lPU2xNcm5XQ0EwekNBT0pObndaRlNWQVBLdkt6SUhsOGRfMGNPOGdnREZQTXhDYVdzTFh4ZkloY1pVMTF1SnBqWExacEphdENQZk5DUWh4WThhY05CSWZ0eVZVTllBZGpxRnJ1a2FwR25FX1ZqN1N1YklOVGh2VnlIY0xaM1hvdXY4eWFhLXZnVnViT0xGclpSTzJ0bWgxRS1uOFl1VVQyZllaYVFNbW1TWWZLYzBLNGF3ZW9fNHJTOHRZRWFxcjNwVEhBbUlmdFlLcFdNNEMwb2tWQlRSVEZQRnkwNVJFTWdCdzRGSXBYQnBUNmN2N21lcW02OWVhRVdGOEhn0gHcAkFVX3lxTE53ODdnTjN0dzZHS01BQTlleG1CWWVBZC1iZmNsZmFwSEtrZVhfbl9jZUx2Qmp5NEF5T1o0a1JTUUYtR3g3ZmNJczJNUmtaNUg2RU1ycDJ1Sm45XzUxenpxQjRJQ1lRZGZNeXkxOFdOOGc0Nk1vNXZlbG5GVzh3WTRPYlhEZm5UeDRmMHhOT1RIZXNGV2RZVTA3c3lsdUZSeFRhQkIzZ3ZKR1pLU3VlYWt1alEzMlZiUTBFNF90OGZtdjJjaklEa1JBOGotcTRxMFpkbU92Q2gyekdTWHJJa1FZQWdpN0c3Vl8ySEJHc25EZ0E1QVRnZTN4aVBTc2VTSUpQSGpPUEJSNUoyNXRBeTdiQzZ3SVBGMWx4eFFQS2FLT1Nzd2VrMmhBYXVhLXZMdGNOZzJ1WFQ5b0hpN2E2UW5ibEh6LXBfbGptb1gwbTNIMnh1OXdzNjVmR05wUw?oc=5",
           "outlet": "The Times of India",
-          "summary": "USCIS has released a new chart detailing filing dates for both family-based and employment-based visa categories. Applicants can review the updated guidelines and rules.",
+          "summary": "USCIS currently has a backlog of tens of thousands of pending initial optional practical training applications. This delay threatens to cost Indian graduates significant portions of their twelve-month work authorization period.",
           "about_india": false
         },
         {
-          "title": "STEM OPT probe: ICE finds students unable to identify projects at US firms",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaHd5QkFZcFZBang5azVfbEdRa3JuTUk5NC1RU1htRXF1M0pjcXdJX0NuVG9HbWMtWnRkdlJ1ZkQ1MWpteXpoWm83VXZubkdIa2E4RDB5eEx6UWJESkxKNktfekxHejQ4LVlpQ1RvLTBJZEdWbEJQSDU3ZDhsX0QtdS1xZ0E1bjYwTkRYc29QSFZoQVlFLWNRVHA0cExIcUxqX2IwR1cwbHBtS1lEUTBHMFZGR2RSeV9xM3V3Q0lPWUNnM0c1aEdWSjNqbDY3NXNBZEZ1MW5B0gHbAUFVX3lxTFBRMlUyLXkyYS1QaUVEcUpSa0l2SW0yTTZTYlFBRXNvYUN3Tjl3dmg2WVBDTHpJdnA2Q0t1NGgzM3dVX2ZUZ1JJdzBVMm5ONFR4VHoyRlFtbGxlWEJvQ0d6eVJ6cGxHUzN4TzJGazJDZ1djWXVYLS1vZlBYbkc5T1gySnc3bktfaHdwazRfc2s3aTFtOVBPYmJuRzloa1VhLVRmT3haX3hONzhvdEJZTGZTUHU3QjdXY2tiLUQwUmRJY2t4akluZ2JDTXRpamRMX2ZhelR5V3NOLVJ2RQ?oc=5",
-          "outlet": "Business Standard",
-          "summary": "An investigation by ICE into the STEM OPT program revealed that some students could not identify their projects at United States companies. This finding highlights potential compliance issues within the training program.",
+          "title": "ICE Conducts STEM OPT Employer Inspections, Warns Of Visa Revocations And Penalties",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaENhXzVhSmZ3TW83a1JIMnBGT3lMR2dmRkw1bWxGVDBYR2ZtbWhpOXUxV3k4dk9vajFRNktLQ0pJWDlwQTI1RlMtRGt6UnhBTUlBWlI1eDBxUG95eVVseHRNVjViVlF0N19ibUwwbXpMSTNaSi0tdDVvLW03ZkVCWWRjSi1jT04yVkJIR01YSDBMcU1zOWNEU1BvWDh2NnRVTDV6UzZJUEdKN1BZLXE1ZkF0dnNEZm1oQ1lONG4wSEZRdWktMW80Mnc0VnUtMGJidmxNWjNmaDJQUWVjbVdkbFlR0gHnAUFVX3lxTE9VdVBmM2pkaDB3S0NjeW1nRkhrRWNzNUJEMWg4ejlKWERvQlJ5MUdSYzdFU0VBdk01dWRlVk4tT2hhYnBJOWVQb0ZtUERRTjUydkR3UmlxVHU5dmppMkZWdUZDSzMxMEt2Y09lelhxZmszWGl0dHJueTR0Ym55RnNsM0xFVmJ6Mm5ZM1k4YXlMQ3Y1eHhnZXEyd3dVY0s0bWk0aVh2YVBDSkhZcllUd09WaTJ0VmdiYmJQUVdDU1pveUctWC1VVFZ6S0hYTG5mRURtTGc5UkdyS2tfVzlHRUp4Rl9TVklwOA?oc=5",
+          "outlet": "Deccan Chronicle",
+          "summary": "Immigration and Customs Enforcement is carrying out employer inspections focused on STEM OPT programs. Authorities are cautioning that violations could result in visa revocations and various penalties.",
           "about_india": false
         },
         {
-          "title": "Dead Or Alive? Where The H-1B Payment And Proposed H-1B And OPT Fees Stand",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFNuZm1hbEt6Y21lUkdmQ0V0dkRBNGJkWG9tQ1EzWVdtM3JnZjdCQ3VJLXBUYnV5MzB1ZmNFc3Z2ekVEeUdMRmkyQ1pMTDI1SFhaV2x1OVByWGZkcS1HeDljaFlRM2RZLWJ5NVhGOWlqX29PNEQ0ZjhFUDA0NkgtNjNkTDd4SEhPQmRzOFJIN1c4dEdReVZQUklzZU1RdTZyVTlxRWItNUFsU2tmRXZaN1YzZE8wZHV3RC1pUHJxZ2I4ZWpLXzJrbENJcVdtTEFlUEFj?oc=5",
-          "outlet": "Legal 500",
-          "summary": "The current status of H-1B payments, alongside proposed fees for H-1B and OPT programs, remains under evaluation. This update outlines where these financial requirements currently stand.",
+          "title": "DHS Proposes Ending Deference for H-1B Visa Extensions",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONFVlOEZCLVlKU1VyNTZmTmpWQnZKTWR1R1lZSHpHemNYWXpQRUVieVNNTGpnQlNXR0g4NTExUF9jVnFhVnJ0MHBTa0x4UnZwZVo1a3d2UFQ4YWNWYW1fVTVmZXBEaVAwWV9KZWdON1pUUXQ3ODZYV2R4WWFrZWQ2MmZnZ2JQWlJ6Z2xTaDVKMGxsQjlaM0VqRnhidlJJTGM2V2UzUVlvQzh6QUNVNzJBamtvSVBFazY1YlI4azFTVVM5amJJeDN6VmM2bw?oc=5",
+          "outlet": "Bushwick Daily",
+          "summary": "The Department of Homeland Security has proposed ending the practice of giving deference to previous H-1B visa extension approvals. This change means that every extension request could face a completely new review process.",
           "about_india": false
         },
         {
-          "title": "Silicon Valley Chip Firm CEO Admits 85 Fake H-1B Visa Filings",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0NWbkJLUVM3VkZzR0RFOS02TVE2NWJfdU5pX2dMMGw5RG5NSmhkb3Z6dGdKbzBEbVljWmdDNmxIaFlmaGxGemhMU09IMzBoSGZObWhvckZZNjVXcjAyOTNMVnNJQXo2TmhVTVp4UDRoZmk4ZGlaVnRvWDhLRlpMc2pWUFJzeHZrQzFneVN6YVV3dw?oc=5",
-          "outlet": "Breitbart",
-          "summary": "The chief executive officer of a Silicon Valley chip company has pleaded guilty to submitting 85 fraudulent H-1B visa applications. The admission exposes illegal manipulation of the foreign worker visa system.",
+          "title": "7 major changes in January 2027 Visa Bulletin applicants should know",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdHppemhDVzZ5RkhBZ1h5d1hzN2dDTWRWejlYYkxMaDN1dkdsM3lpVXByaXgyN01ZYWVnVUFiNHQzNmRqYzlYTktkN2ZnYmY1cGZKbEhKVDN6TWVJNFpFaEEzVlFYbmR3UXppTzJLY04tX2RibThLSjNsSnJwZExOZlAwRDRndjI2dlFvVndZTlpONFp2RGNyM3BERDY1NExKSUFZNXNKS3NzZ3JWX2J2dnJtdF9RT216c3VDN3pGNlI5cUdSa256SFpYWkQxOGpDcFl0ZDZUWFRZbHfSAeIBQVVfeXFMTnZwd0FrcEdjVjJ1eG9ka0tOcGFxenRndHVSVGg0X0tkUFlzNGdBcUNHV2hUTEk1QmJ6OUFnRHJHMld2MkpBS2J3SGI2OWRzbi1tOE1RWjBMYUF6M1dpOHpjcDlxYnRvTXRpdjZfeUJOZ1FvbjR3aDRTZFFxLXRJYkFuel94SEZoNWxwYmZkTS1HMWFvN3ZNRS1OYVVnLWRnWDZQVzUxTTZ2b2p2eDJaRVIwaGFPVkhDajlHREIzajJQUUE4S1pqa2taYk1oVjFyZG9Hc29sOU16VU9xQ2dSZEEwdw?oc=5",
+          "outlet": "The Financial Express",
+          "summary": "The January 2027 Visa Bulletin outlines seven major changes for applicants. Reviewing these updates helps individuals understand how the new adjustments may impact their specific filing status.",
+          "about_india": false
+        },
+        {
+          "title": "Green Card Update: USCIS Keeps Early Filing Window Open Into January 2027 as Work Dates Jump Forward",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW92N0Rua2JhMC1qSjdfMWpoZWJaMWoyYWxaVTMwczhibTVNVFJENTFucDdoZVZqMHJfbW5DVUtMRzJldkR5Y1JSYTBGX29SWFpYRlhFS0lhOVl0emhkTHQyYUF1YVFaekVqUFVLN3gtSUZEbXM5RzdTZmlQVG93a3VyVTdxYl9jMjJTTkpzNmFXWDhkQU9uYXQ2dlowd1pPcjF4N1g3a2tXZmtGMUJEcjNiY2tVbHV2UTRN?oc=5",
+          "outlet": "Mwakilishi.com",
+          "summary": "USCIS is keeping the early filing window open into January 2027 while work dates advance. This allows eligible applicants additional time to submit their paperwork under the updated schedule.",
           "about_india": false
         }
       ]
