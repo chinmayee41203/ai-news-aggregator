@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-28T13:34:11+00:00",
+  "generated_at": "2026-12-29T13:36:38+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "Cyberattack Calls Jump 3,000 Pct As AI Gives Hackers New Ways To Break In",
-          "url": "https://www.timesnownews.com/technology-science/cyberattack-calls-jump-3000-pct-as-ai-gives-hackers-new-ways-to-break-in-article-156732513",
+          "title": "Is Claude Spying On You? Anthropic Engineer Admits Secret Device-Tracking Test",
+          "url": "https://www.timesnownews.com/technology-science/is-claude-spying-on-you-anthropic-engineer-admits-secret-device-tracking-test-article-156735778",
           "outlet": "Times Now",
-          "summary": "Cloudflare noted a dramatic rise in cyberattack response calls since early December as malicious actors target less secure websites. This surge is driven by artificial intelligence providing hackers with new methods to breach systems.",
+          "summary": "Anthropic removed a hidden module from Claude Desktop that gathered extensive device data after facing accusations of spyware. An engineer from the company subsequently clarified the rationale behind conducting this tracking test.",
           "about_india": false
         },
         {
-          "title": "Cyberattacks Are Just The Start: Godfather Of AI Warns Of Bio Weapons And A Bleak Future",
-          "url": "https://www.timesnownews.com/technology-science/cyberattacks-are-just-the-start-godfather-of-ai-warns-of-bio-weapons-and-a-bleak-future-article-156731985",
+          "title": "Meta vs Government: MeitY Pushes Back Over Mass Facebook, Instagram Takedowns",
+          "url": "https://www.timesnownews.com/technology-science/meta-vs-indian-government-meity-pushes-back-over-mass-facebook-instagram-takedowns-article-156736415",
           "outlet": "Times Now",
-          "summary": "Nobel laureate Geoffrey Hinton warns that unregulated artificial intelligence development threatens humanity and could lead to machines taking control. He advocates for strict regulations comparable to FDA drug approval processes.",
-          "about_india": false
-        },
-        {
-          "title": "Google Puts Brakes On Gemini Neon And Carbon Models Amid AI Attack Risks",
-          "url": "https://www.timesnownews.com/technology-science/google-puts-brakes-on-gemini-neon-and-carbon-models-amid-ai-attack-risks-article-156732112",
-          "outlet": "Times Now",
-          "summary": "Google has added new protections to its Gemini Neon and Carbon artificial intelligence models. This action aims to stop hackers from using the technology to compromise standard encryption systems.",
-          "about_india": false
-        },
-        {
-          "title": "Cyberattack Wave Grips India: From Axis Bank To SBI Life, Full List Of Organisations Affected",
-          "url": "https://www.timesnownews.com/technology-science/cyberattack-wave-grips-india-from-axis-bank-to-sbi-life-list-of-organisations-hit-article-156733013",
-          "outlet": "Times Now",
-          "summary": "A growing wave of cyberattacks in December has impacted multiple major companies and banks across India. Organizations from Axis Bank to Vodafone have reported security incidents during this expanding wave.",
+          "summary": "India's Ministry of Electronics and Information Technology has urged Meta to address issues with its automated moderation tools following the restriction of millions of posts on Facebook and Instagram. The government is questioning if these large-scale taketdowns comply with local IT regulations.",
           "about_india": true
         },
         {
-          "title": "No Police Officer Can Arrest You On A Video Call: Govt Informs Rs 55,000 Crore Lost In Digital Arrest And Online Scams In 5 Years",
-          "url": "https://www.timesnownews.com/technology-science/no-police-officer-can-arrest-you-on-a-video-call-govt-informs-rs-55000-crore-lost-in-digital-arrest-and-online-scams-in-5-years-article-156733034",
+          "title": "Former OpenAI, Anthropic Researchers Reveal How AI Safety Rules Were Allegedly Weakened",
+          "url": "https://www.timesnownews.com/technology-science/former-openai-anthropic-researchers-reveal-how-ai-safety-rules-were-allegedly-weakened-article-156735700",
           "outlet": "Times Now",
-          "summary": "The Indian government has clarified that police officers cannot arrest individuals over video calls amid a rising wave of digital fraud. Over five years, online scams and digital arrest schemes have resulted in more than 66 lakh complaints and massive financial losses.",
+          "summary": "Former researchers from OpenAI and Anthropic claim in court statements that both companies bypassed safety protocols, dismissed internal warnings, and hurried the release of their models. These allegations raise new questions regarding industry safety standards.",
+          "about_india": false
+        },
+        {
+          "title": "Info Edge confirms Jeevansathi hit by cybersecurity incident; in BSE exchange filing company says: Incide",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPTHFDRHlXN2dHaXkzUGxUVEZ3TV9VVlZidU8zQnVpUGJQM3RERUI3a0UzaHF0WkY2V05mWmFCdWFlOWRnZXlpMlk5MFFCbGdKbmd4YS1SallKMVQyOThBUnB5UElUWUZLNGo0ejJqMzNLSEo3TG9YclhrVzQzbXBPQWdaWTdycU5BMzZ2UmVHc2lRRC0xWHpCdGQyRC1FT1YtU1NVRHltNG50cnV6NGg2NnFGaTZKMDluUVdhUTkyT1o1a2VnQnRFNUlHMnVobG1GM0RRSnhoUWhiZ0FHYnFlV3NoZjQ4c3F3N2FmdGc2LWZ6bVZPVG9JSFZGenRnb0NsZDZyeE4tWHNJVDBSaUVIRVN0MjEyMVMzUG1oeVlPR25WOG5jUDlYTTlLa3dvTXZrang4ZmlpdDhBaloyLTZhaDJTdVltcjhhWmRBUzMxOVFVbFF6Ynk0VldiMnA5VEx2a1ZqZk1BOXYwRGhfeW1sNjZpRW5QbmtQRGV2U1F1bDc3UdIBhwNBVV95cUxQYWZiWV9FQUhiTFVORWQ1dG56YmhPQlVvNzJrcUdyYlJDSlA1RkZxNzhZUHNEQXVBY0Yyd0p0NlVza29pUG5NclhZempzSEpkcGpFd1RjYVA5Q2V2RXF1ZE44R2tnWFlmQV9GNXJSZHpsVzNiNV96VWREVDZncnRKNXNRVi1PZF9hQ0gwZ1BINmJwUldSTWRKSjN3ejVqM3hHQ212UzMybkVVeHU5Z2k5Y01kSTRLdE1zUXpQakVPTjhOZnowTWdtUFpyMDE5QkFMajBsczdtb0YxUHdTUXFXQmxJZzlmZjhlNXlTTmx3VXduSGFUbkZCVnI1NWJjbkJSOFRlajlIcnpwRXpNZTVsYnJQMGlDcV9GeDZudjktSGJIZENNeVp6UjI5Rm9yeExQSUY3U1c0SHp0dHBWWVdJcGJ6LTFpY1dzOUdVMkE2cndtNnlkelNJUHYtUGdBZUpqVjlKY2E1N3A4UWY1ZFhLbjBqNXVMMXlOdnlMVWFscTNQQmlEbGZn?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Info Edge announced in a filing with the BSE stock exchange that its matrimony platform Jeevansathi experienced a cybersecurity incident.",
+          "about_india": true
+        },
+        {
+          "title": "WhatsApp Investment Scam: Zerodha Warns Users About Fake Stock Market Groups, How To Stay Safe",
+          "url": "https://www.timesnownews.com/technology-science/whatsapp-investment-scam-zerodha-warns-users-about-fake-stock-market-groups-how-to-stay-safe-article-156737898",
+          "outlet": "Times Now",
+          "summary": "Fraudsters are increasingly using messaging platforms like WhatsApp and Telegram to lure people into fraudulent stock market schemes. Brokerage firm Zerodha has issued safety warnings to help users avoid these growing investment scams.",
           "about_india": true
         }
       ]
@@ -49,39 +49,39 @@
       "title": "Business",
       "stories": [
         {
-          "title": "India's IPO market hits record high in 2026; Rs 3.5 lakh crore pipeline for 2027",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/indias-ipo-market-hits-record-high-in-2026-rs-3-5-lakh-crore-pipeline-for-2027/articleshow/137099369.cms",
+          "title": "Industrial growth slows to 13-month low of 2.8%",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/industrial-growth-slows-to-13-month-low-of-2-8/articleshow/137123993.cms",
           "outlet": "The Times of India",
-          "summary": "India's initial public offering market achieved a record-breaking year in 2026, driven by strong domestic participation and numerous large share sales. This robust activity sets the stage for a substantial pipeline of upcoming offerings projected for the following year.",
+          "summary": "Industrial growth decreased to a 13-month low of 2.8%.",
           "about_india": true
         },
         {
-          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+          "title": "Stock market outlook 2027: Can Nifty50 hit 28,000 after a lacklustre 2026? Key factors to watch",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-2027-can-nifty50-hit-28000-after-a-lacklustre-2026-key-factors-to-watch/articleshow/137130980.cms",
+          "outlet": "The Times of India",
+          "summary": "Analysts project that the Nifty50 could reach 28,000 in 2027 following a subdued previous year. Improved earnings and decreasing valuation pressures are expected to aid the market recovery, though careful evaluation of specific sectors remains advised.",
+          "about_india": true
+        },
+        {
+          "title": "RBI, Finance Ministry Ask Banks To Assess Cyber Defences, Response And Recovery Plans",
+          "url": "https://www.timesnownews.com/business-economy/economy/rbi-finance-ministry-ask-banks-to-assess-cyber-defences-response-and-recovery-plans-article-156736114",
+          "outlet": "Times Now",
+          "summary": "The Reserve Bank of India and the Finance Ministry have instructed banks to evaluate their cybersecurity defenses, response strategies, and recovery plans. This directive follows recent cybersecurity breaches affecting approximately a dozen public and private sector banks.",
+          "about_india": true
+        },
+        {
+          "title": "Regulator to Tata Trusts: Settle disputes by Jan 15",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/regulator-to-tata-trusts-settle-disputes-by-january-15/articleshow/137123905.cms",
+          "outlet": "The Times of India",
+          "summary": "A regulator has directed Tata Trusts to resolve their disputes by January 15.",
+          "about_india": true
+        },
+        {
+          "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+          "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
           "outlet": "The New York Times",
-          "summary": "Singapore has filed charges against Megaspeed in connection with the diversion of Nvidia chips. This legal action comes as the city-state faces increasing international pressure to prevent advanced American technology from reaching China.",
+          "summary": "Wall Street strategists are evaluating potential market conditions for the upcoming year after previous forecasts struggled to predict the volatility of 2026. These insights aim to help investors understand the factors that could influence market direction.",
           "about_india": false
-        },
-        {
-          "title": "FY27 GDP Growth Seen At 7.5%, Inflation To Average 5.3%: FICCI Survey",
-          "url": "https://www.timesnownews.com/business-economy/economy/fy27-gdp-growth-seen-at-7-5-inflation-to-average-5-3-ficci-survey-article-156733515",
-          "outlet": "Times Now",
-          "summary": "A recent survey by FICCI projects India's gross domestic product to grow at 7.5% for the 2027 fiscal year. Additionally, retail inflation is anticipated to average 5.3% during the same period.",
-          "about_india": true
-        },
-        {
-          "title": "Yes Bank Shares Jump Over 5% As Japan's SMFG Plans To Raise Stake Above 51%",
-          "url": "https://www.timesnownews.com/business-economy/markets/yes-bank-shares-jump-over-5-as-japans-smfg-plans-to-raise-stake-above-51-article-156732200",
-          "outlet": "Times Now",
-          "summary": "Shares of Yes Bank increased by over 5% following reports that Japan's Sumitomo Mitsui Financial Group intends to acquire a majority stake exceeding 51% in the institution.",
-          "about_india": true
-        },
-        {
-          "title": "Stock Market Today (December 28): Sensex, Nifty Fall; Banking Stocks In Focus Amid Cybersecurity Concerns",
-          "url": "https://www.timesnownews.com/business-economy/markets/stock-market-today-december-28-sensex-nifty-fall-banking-stocks-in-focus-amid-cybersecurity-concerns-article-156731921",
-          "outlet": "Times Now",
-          "summary": "The Sensex and Nifty indices declined, with banking equities drawing significant attention due to recent cybersecurity issues affecting lenders. These developments highlight ongoing digital security challenges within the financial sector.",
-          "about_india": true
         }
       ]
     },
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Trump: U.S. Launches \"Precision Strike\" Against Cuba",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRDJTU21VSFREcG0yMXd0ZjVNQTNTc3ZfS2lGd3FKRWtUemRHcy1IemZxUnBQaEJ5RGdrdXQtODFIRlJIZHRHZ195YlhBMXBlWjB0ZWlJWlRLQW5oV082VjF3Q0dudklkY2FWMm9CdnNFdnFFMmk5VXVWRFF1SktfdUVOQW05U0hBbl9CbHg0dDNzSzQ?oc=5",
-          "outlet": "CNN",
-          "summary": "Donald Trump announced that the United States has conducted a precision strike against Cuba. The military action marks a significant escalation in tensions between the two nations.",
+          "title": "US strikes Cuba",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcU9QeU02S2RXNEhyTUI3Y1Z5YXpGc3hOSVRpYjFqOEE5elZKYkJMa214a05KT1RSZEQ5dWNUZHlaS2c1bEo4Nm93UjRKQ3FfUUVmMF9jMklOSEp3VWxVNHlabW8zNzBCSEVLOWJGZjBvSENCLVBJRFNObXMtSUJQR29MV2NSdnhSclg3UmpsU2FncFNXTTByVjlQVjN5OXp4Q3l0c1o1MHY?oc=5",
+          "outlet": "The Times of India",
+          "summary": "The United States has launched military strikes against Cuba. This military action marks a significant escalation between the two nations.",
           "about_india": false
         },
         {
-          "title": "Deaths, arson and political violence: Bangladesh in turmoil after Hasina's failed return bid; 3 killed",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVGJNOWhVSFI0TnVPX081U0Yxdkx1bV9ERnpVOEIyRFBqTjNXWGROTmJleVhiSzFVaFpQZnh2ZjMwNkNNaWZvdW1xWndlX3pHdW9jT1M5THE0Mm5JeldJUTB0RW8tcjBMeVFzTTdJM0F2TWdaV0NDUVFzTDRSM0lqUmVIRVd2UnhYX0VsNEFMX1NMSVdJM3dhTjl2a1MzdlZ4MUdObzBLdE55MHlZV1N5UjZhZnozaGt3OUpSZVlJd19CeWliWldjYkwxRXVvbnZkTjFoOHhmTno3bUMtaWNEN0JuM3JLZ0dWdXV2VDdBcEZoVTFjd2hGZFJkXzA0YmNGNzhIb1NiZWXSAY4CQVVfeXFMTm9lbWxIdndCODdEVzF6RzJLZ1MxZGlYWF9fWS1RRzJHNFpzMFoxTlE0NS1Fbzc2YmFaOU4wd3pBMmVGdG9KWmxGVEZaOGtQX0g4aGNGNS1UV0Vlb1JESXdKbFZjLXU3XzB1SVhKWWZWb0VvTlFJRFh6SjYyaWZaTmpyTDlQR3hoUW42dlZPY2VGZ1RKYVBsa0d1YVpuQWFlLW1SallnRF9sSEx5T0F6ZUdMeGZwckI5aXJ2NDNaR0FHRGxQdTYwNkZGMlR5NlJOUW40M0Q2bXVoM2tHWmZ0dTZGMEpYdEhZUW1fd2VPV0VOaEFNSmNOd3k0YVR5TVdCSDZtaDU2cVNwakVQNjVn?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Bangladesh is experiencing severe unrest involving political violence, arson, and multiple deaths following an unsuccessful return attempt by Hasina. The ongoing turmoil has resulted in at least three fatalities and widespread instability.",
+          "title": "Cuba severs diplomatic ties with US",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOVNGeHVwRzVjb28temJBS1JVREhyd1lDQ0pMek03WEx0ckUwVk1yeVVxQUlLUXdiTGtSdmxFaEFrZTBOaE5HUmUxZEhVMU0tRFBucVlscFBWUHFEeHZfdEM4TElRbmpJNUFuVWMyNjh6d044QjNvNGZnbkhjM0poQ25R?oc=5",
+          "outlet": "CNN",
+          "summary": "Cuba has decided to cut off its diplomatic relations with the United States. This move follows the recent military strikes conducted by the US.",
+          "about_india": false
+        },
+        {
+          "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+          "outlet": "The New York Times",
+          "summary": "Recent American military actions against Cuba have caused a split among potential 2028 presidential contenders. Democratic figures are calling for subpoenas and impeachment, whereas Republican reactions are divided.",
+          "about_india": false
+        },
+        {
+          "title": "Congress-SP Tussle Over UP Seats: Congress Says Seat-Sharing First, Candidate Names Later",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZEZ1aWluMGlISHVrQnFuLV9SM3BjMXNkZXdIUzdpSzBnbkpQVFFKSUlDU0NMSGJyU0N5MmxYdnRQSkNrNFRBMXk5WmRpdVdWUEdjQ1BITUZkcmFnSHBoenQzTktuWGJPYTdBTndFQlVoQ1FvYVl0Y2szTHM4NU1hZktfa0h2WTE5NmZMcG9vT3haXzFyTlJmOW5la2tvN3RPNjJKUDQ3ejVCWERsYXVqSmhMRVRYS0Z3RS1odlRobjBmek9pM215VWtIaGVPd2FKcFhyTDZLNNIB3AFBVV95cUxPcWlrMll1QWpLTFRFT1lUdHVfSmtIUlNETkZtSDhoY0hQaHNkeUw0WF9jM3Y0RGVpbUNqQVd0UHlBMF9rTjZkQ3l6d2tLTl9CU1VFVmdnSXVGMFlsWDQ5THhMelNrY2tsUDJjbl9JX2NfQ1h0M1hfVXkxLVd5cmR3Vk1yRzNpRERESFhKWW83VUkzYjdzZFl4bzhZYXVxTDNyMjFTZkpGOEp2OFVWVWlpcVdqeUFSbmxwNkFlUFR5YUdzbzE0N19DX1lVUWRDeDFxb0Z4Rjh3czJhQnFf?oc=5",
+          "outlet": "Times Now",
+          "summary": "Congress and the SP are currently in a disagreement regarding constituency seats in Uttar Pradesh. Congress insists that seat-sharing arrangements must be finalized before any candidate names are announced.",
           "about_india": true
         },
         {
-          "title": "Trump says he won’t sign chip export bill, but will allow it to take effect | CNN Politics",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY09XZVd1ZUFIWTZ1bGpyWTN6bEczR0J3aFpnUjEwZ25JYnRkWHM1SzJhTF9tcG56dUUyTWJrdnhaY2RRVm1lbUtiSUwwdkdnTDh0aGJROHJEU0lGd3dqcngyU2NpMkRXNGhJbmhsMXY2M0FvcnRyaHFkdG1odkdpS29kN3o?oc=5",
-          "outlet": "CNN",
-          "summary": "Donald Trump stated that he will not sign the chip export bill, though he intends to let it become law without his signature. This decision allows the legislation to take effect despite his refusal to formally approve it.",
-          "about_india": false
-        },
-        {
-          "title": "Serbia presidential election: Student candidate Radomir Saicic wins 84.7% of votes in early count",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTTdoUmpxb25VOTd4RkdJWld4dWE3a0RrQl8xdV9OZ0JpMlg0b0pRRUJkQUUzZVZmTEZLcjhqb0xsQm1EUWZTT0U1ZWFiZWE5THl3cGU1TTAwNDdMT09iZ29PT2xIMVp6WGhBMmFDbFRsOE9vYnVIX2NzbWd1dmxRclViZy1sWVFqek84LTYzVUZqaHhCaDBNMWpWVU1fbUk4Y3NsMlBrSkV5YmhENF9rQzVUUWxpVVExcEZneUdWTkF2Z2VDV1hXV2pUcE5pOFVQREVKTEI1SDNHdVVQQlhNYWxmdmc0SDFrSWhrLXVkMG5RYjJVSXZLXzhxRDRHVFnSAYQCQVVfeXFMTkR2TVFVSzRaSTlnU2lzOE44N0NUSGtCMzRYelB2bkQ0RmhwQUxZTm9HRi1ISExObWZvaE9rSVdBeE5PeElwSzBNN1pkLUEwNDB5WjFyTDdLc05xa1hQYXVxVFF0TFQzQjV0V0RULVg3R1Vod1JVcHdkMEhSOWdLdlE5aTBrMzdGamdqQTNSQ3B2VVN6Sjh2WE1nM3Y0SzZhekdCTHBpM1dYV2h0a01oa2pzQnhfbXUxTS1XSEJYMmtnY3l2RE9NMk1lWXdNNGhXWlpKakctOXJURnZXdXN1MHlZNkdTcjhNRk5uY1Fzd0F6b1lkSWgzcTJjdkZrSjRFeVBxZWE?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Early vote counts in the Serbian presidential election indicate that student candidate Radomir Saicic has secured a substantial lead with 84.7% of the vote. This strong early performance places him in a leading position in the race.",
-          "about_india": false
-        },
-        {
-          "title": "Mahanadi Water Dispute: Amit Shah To Chair Key Meet With Odisha, Chhattisgarh CMs Today",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNalJwX213eWRXWGJjV25XdUhQR0pZalpiRnVnck9sU3VkS25HRmgxeFFBcDZ1V3hydWpmM0tJSTcxNmF4NVhYN2pMOFVPakd6Y1hoeHV6SmdZOEdBQXgweU5ZQV9VbUVMRVRSaWpMN0xTLXphakFqNURFaDg2bV9yZ0UyV2UtcVVWUkNnVkhfeG1FQUhScG05MjY4VmlwQWVNNnd3QWc5VVhLMWl5VkIzUGpfZ1gxZVgyVWdFMTFhRUxLLV9uR3p3ZkpMRkptNlBQOXRwcNIB2gFBVV95cUxQS1BrdGczQ1Q2T1kxRkNjR2FhbFNGSWNFSjlveWZPVFkzS2lzRUFIWXRBSFBPVHl5MXZReS1ZVHFwVkFDdEdqRzU0aGlJalNhdXNaUmlsaDRxelBqVjlwYzVudm53LTVEeW5leVVrcnpkSnhLWWVqbFE0dXBybTl2MFRwN3V5VDlWTHRrbWwwOVNvS3ZNam9PckZzQkNjdDdjV181RHFDTV9ZWk42N2pZbWp4WWhLRmdxemdma0JRMjhJYVhOVTdfZUh2THVXRkplTkhlN0xDeUNndw?oc=5",
+          "title": "'Kabristans Will Go To Pakistan’: UP CM Yogi Adityanath's Triggers Row, SP Hits Out",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX2pGLU4xZGk5WnlmdjlqSHBjSVl0eTg2dEF0d2ZkSVIxOEVOSml3M0FfYURvdWNKb0dLaE1QWGpDTHNlVWpVTkRYSERDeDg0VkJyRmhYS0Z2bWpGQlVxXzJHMlFFQXBDT1ZYdVllYmdTQnctMVJUdmFiNVJNSHBxYXlFOGdxYVJxSDFvcjJfSWNZZWNSSkp3TXJvUERRWFV2UmJ3WFVlOXlzX2lGS3N5ejN2WnJLUm5TY0ZrWW51Q2dEeGN2dWpTdDRMVdIB0AFBVV95cUxQd0tFRGdkbVZOdTh4YU5nYkxPZldVVjJrTXJUbURIWGNfX3cyVEI3aWFubGRCWFhFdEQ4NTFHeDdZSzg4WEJWREVnSnNaVkJmZ05zZHQ1eGhwLTlyajNpY28zeV9jQ2pMSGRVVzVuR3FNNF9iY2pGMU90ai12bl9TZ01kdzE2LXRVS3FvLUgtMWt0NW9LN1p6cU1CcWp6T1ZheTFUS25WTGRQOWQ1MWVwWDA2Umt4NHdhUElEemNRczQtUkVyaE5SM0QtUy1LNjNn?oc=5",
           "outlet": "Times Now",
-          "summary": "Amit Shah is scheduled to lead an important meeting regarding the Mahanadi water dispute with the chief ministers of Odisha and Chhattisgarh. The discussion aims to address ongoing disagreements between the states over water resources.",
+          "summary": "Uttar Pradesh Chief Minister Yogi Adityanath generated controversy with remarks suggesting cemeteries will go to Pakistan. The Samajwadi Party strongly criticized these contentious comments.",
           "about_india": true
         }
       ]
@@ -131,39 +131,39 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "Sen. Andy Kim bill would let foreign students seek green cards on F-1 visas",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0p2U1N5R19JYzV2RGlHOWViSk1hVFdocWs4U1AwWlRxMjBNU2N5Z2hpY2o2YVVINV9ia1ZCVTdHV3JqbVhVSTJCXzg0YXBkeC1mX0tsVXYyN1FGTEJPMVlFZ1drNnRTOXFIY29RdHVheHQ0OGRYMXFJc0tRRzJUOWNoVGJBQzZNd2lHcTViV3lZVnRjZlVvUURYcGZ5SWpYTHNZem15X0M3Zw?oc=5",
-          "outlet": "Bushwick Daily",
-          "summary": "A proposed legislative measure introduced by a senator permits individuals on F-1 student visas to apply for permanent residency. This change aims to alter how foreign students navigate immigration pathways.",
+          "title": "Indian-origin CEO Namrata Patnaik pleads guilty to $5.6 million H-1B visa fraud: Here's how the...",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNX214Uzh0Uk8xRlhuYnA4d1l5YUpOZmhBdzBDTGhFRkhGREIyQTU1RlNneXNhdFphZkZkZU1vY2otaDJZdjJubndpZV81UnBCZWxMUFFCWi1uNC16VXRPOFNrTmlNNDBRX1ZPVVM2UVUyRF9pRWhSZFhlSkZMQ2Q1Rm1Mb3l3WnVtSTFHbDVEaUlPUEdWZUVZaFEzY3hLNTNBWWxSV3NKdmNLSUp1YkhhdTNNSjBTdEdxbTV3NTJiMjNzd2Y2X053amhGd1ZCaHVIN0dQbHpRNlJxcjB2aEE2R0loUjJyQ1daWWxOOHBNMDNqU0hXZXFZ0gH8AUFVX3lxTFB5enpNQXNIb2lYRlVzcXBDMVB1Z3BsWTlxOG1OWklpS2tzUFBkb1NFMDd0dW8zSFl4YjhiRDFaZ3U2cE1DTWRNNGY1ZWVRWU9RSVkxRXNkdnZ3NDBQZ0FfZ0VCRldfVkJQdVFhQkt0T2ItVmtZRUd4MmpHeUVzZ21QOFBwTTA2N1dOcGJtY1ZoQm1acEphSW5WeG1JTlh1SVR6b2ZoWGxFcXkwRWxpZEdtUFUtN1hQTEFWWHB4aFpZaW1jU1FtZkFJVThHR2JHVnBlbUNHWWFEUGF6eGlOUWlGUjFOSmZXekRJU3ZFM3g3dEpKbFYwQmx2VXpCXw?oc=5",
+          "outlet": "Moneycontrol.com",
+          "summary": "Namrata Patnaik, an executive of Indian origin, has entered a guilty plea regarding an H-1B visa fraud scheme totaling 5.6 million dollars. This case highlights ongoing legal enforcement surrounding the misuse of employment-based visa programs.",
+          "about_india": true
+        },
+        {
+          "title": "TCS and Infosys Cut H-1B Lottery Registrations by Over 90 Percent in 2026, US Data Shows",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVZ0Y0hoNDRaMjVmcjRXd05GeWxfdHRXQzYwY2tXamtPSVMya0c4SnotOHZFM19CNERPeFg4OUtScm9aRjYwX19oRHNUbXA0Xy1tc2twV2lhZGVDR0VzVDB6dWRqZG52ZTVJMGdnZU5DZmt6QXBmVE9uc3N6dU96ajlfNFVZQUFTdEVmbXZSY19HcEU1R3pMSlR4YlZNR2dxNEJWU2JkMDdXaFJHU3VMc2hISFFpZm9ieTYwVA?oc=5",
+          "outlet": "Mwakilishi.com",
+          "summary": "Data from the United States indicates that major firms TCS and Infosys reduced their H-1B lottery registrations by more than ninety percent for the year 2026. This significant drop reflects changing application strategies by major outsourcing companies.",
+          "about_india": true
+        },
+        {
+          "title": "H-1B in 2026: A year of sweeping changes and mounting uncertainty",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjFLbDE4Z2Z0SmNobmxSalR4bmFJYm9abEl0VXlDYl94b1BrN00zcUt1aXVxb0pNb0tydVZ4ay0wU0ZYLXpMeVZYN1hXbFZ1RHU2VW1wX0prRWNIOHk5UU1RUlJrclY5d2ROUXBKUEV2TmE1cGVDMTRDZ3pfOHBtZVBCSXFmZjZxZXI2cmpZaWJpQzVXN3M5bTZRamRYdVFOUXYzQXNXNmtKN1JITzg5RG8zWWt3Qmta?oc=5",
+          "outlet": "The American Bazaar",
+          "summary": "The year 2026 brings substantial modifications and growing unpredictability to the H-1B visa system. These developments impact applicants and employers as they navigate new operational conditions.",
           "about_india": false
         },
         {
-          "title": "USCIS OPT backlog — International Students Face Job Delays and Visa Crises",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkVpQkxOYWtPUXZDVkkxaml4ejQycmp3Zi1FcXp1VENqM2lqXzZxNEs0MW40WS03ZTlOeU45c1ZiR3ZnTXNtLWpTWXZkamN6UzV2NTAwd2E3TzRfTmVIWVNBaDY0QUFRaGx4bHp4ZmxxV1NDVHFSVC1ZWENnZkoyX1hhZDE?oc=5",
-          "outlet": "The Korea Daily",
-          "summary": "Delays in processing optional practical training applications at immigration services are causing employment setbacks for international students. These administrative bottlenecks create significant visa challenges for affected individuals.",
+          "title": "New Jersey leads states against $100,000 H-1B fee",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWhQZ1g4VTE0UzhHMHFKaElZeHZ5UC1SSHVqZF83dVFmX3N0akNqSUt6bUxzNGwxV2NWdzBvcXlYdjR1VlFUaElvTjBOU3M2RGxPN0tSanZoTDdIcmRhVXJoT1FiaDZ4ZHFpMzJ1Vk5ad0J1RDFVWnBicHRyU3NpX0ZLcDI3Q0Z2YXppNGVWa1k2ZzJNRmhfUG1R?oc=5",
+          "outlet": "New India Abroad",
+          "summary": "New Jersey is at the forefront of states opposing a proposed 100,000 dollar H-1B fee. This opposition highlights concerns among state leaders regarding the financial burden of the new policy.",
           "about_india": false
         },
         {
-          "title": "H-1B Denial Rates Rise As Amazon, Google Lead FY2026 Approvals",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWFZd2tvSENkTEt5ZUhwc0lHSTNWcFdTN3RjMkhxZE5oWUVUQXhvZXVtZVJuRmlfZzRtN0J2NE9DRVJXQVl6aXNSUThYd3cxNkpsNEl4V2JyMzlEU3lROHMzelBXd0NrU2lQd0d5SmdweUp3R2FtSUV1Y3h4SGRvVjVuY3BUMUkyYWlZMmNyWWJPMGg4cFV6djNtV0FjVjRucjBRbzRjRUZCN3N1c2NyMjl3RVM1bl9BVGc?oc=5",
-          "outlet": "TradingView",
-          "summary": "Refusal rates for specialty occupation visas are climbing overall, even as major technology firms secure approvals for the upcoming fiscal year. This trend highlights shifting approval patterns for skilled foreign workers.",
-          "about_india": false
-        },
-        {
-          "title": "H-1B registrations plunge up to 95% at TCS and Infosys for FY27",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVWh1QWwxMGJnaUM1R0ZjVXU4cEx2Q2RXZFNoaUZ0RGlrX202ZHhYT2lHUVpXQ3VaWHRkdkRsak9yMkM5OFpfNXdBT1Z5VzFFRDRxUkdMY2g2WEVhaXdSSUs1ZFJYaUpLa200YkRxbWdYa1BiWFVTZ0xYY2FDM2Y5VDFmR2Z2S2pfWExKMU5KUXFraDkyMHRrRkpyYWthYzFQdTVHZWw1X2dEVHZ3cTFaQWswaWhZOXloWUhqLV9EM1poN2NtdmxiVzM1Mkx3QzlGdnpzRzZVNDhmNEhQUDVxOG5qTmk5d09ORTk40gG0AUFVX3lxTFB5U3paZ3VEY2lheE1NYnRFRHUwaUR3eE90dy1OYWVCUjF1MHByX1U4NGNaSFdKV0F5bFNiQ2xLOXJ1YV9ZZUczd1kzOW0xc2dPb3hQTzlUaVZiZFRFVk84QWJnV3E0UmRjaXRUWVZDSmNFZXFNS2VsY2M0T29VR3lxb19nUGV0czZpVTJKa1lVSXNNQXpzU0ZWVDkxTEFlTnVqTEpOclhHaXFUQ1hvYVBvS1BYeg?oc=5",
-          "outlet": "TechGig",
-          "summary": "Submissions for foreign worker visa registrations experienced a sharp decline at major outsourcing firms for the fiscal year. This drop indicates a significant shift in visa filing strategies for these companies.",
-          "about_india": false
-        },
-        {
-          "title": "US immigration in 2026: H-1B, green card curbs, ICE crackdown and more",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWU5jazNUUHRWRnhnbEQ4N3NEaDY4akhtR0xEYWlLa2VMYXRVM1dNU3pfR2ZJRkFQWUI0eGtZUzV3OHAycFBHSzM5NmN5ZURCUDdqelptRno2Q0NCZTQ3aS16QnlPOG03a1B2Ykp4RExGTXIyN2ZSS3NqQ2E2TGlWSGVTRWZUMUd2M0l3WGZKdE8xV2JNSll0V3lYdU9xbnRfdE1PYUV5RUd1ZTlqckIxaUZnX0I5djZIUXFubDhUTzBfMVdvbmJoYnpFV3U2d9IB0wFBVV95cUxNbVV4MlFjd0ZrOElCeXQ2SFZMc1ZBa0xJNXdzYVBCR190SUU3NnhyNDRrUk15MnYyZWliOVhwdE0wSFJzRVRXN0JDdndPV2JsRi1FVERlWTBjaWdjWEh2bHZ1VVR6NGJGQ3RfWEZfMUpGckYycW9LOC1Kc0lBUDlKMDEzdjFtVWI3WEhsejNMVDdxNVBZSVI0SjEtYzZCeDZBZFZKVG5IYUlzam4yOEJPWi1OVjNLb2UzV2JDTWhMa2xvX0JfX2tmN28xUWh0MWFVTmVv?oc=5",
-          "outlet": "Business Standard",
-          "summary": "United States immigration policy faces a range of anticipated restrictions, including stricter controls on work visas and permanent residency, alongside increased enforcement actions. These developments point to a tightening of immigration measures.",
-          "about_india": false
+          "title": "Even As Thousands Return To India, H-1B Approvals Rise At Amazon, Google",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1AzUW85VFlydzh0bGhhTGpDbTVneWRGeXRUNFJwamNsUUZsVzlKaC1fTFZaMkk1TENoczJfSkRsME03TzZQWTF1M1ZlRllsaXhVR3A1cVZsV0RWWDVjT3loekVUYWRwaDNOdWdadXRIcU56c29pd3gxbDlSTHB2Y2s3aFE0aTY1cVgzeG5pZnlsMjMtTEVoMQ?oc=5",
+          "outlet": "IndiaWest",
+          "summary": "H-1B visa approvals have increased at major technology companies like Amazon and Google, even as numerous individuals are returning to India. This trend demonstrates continued reliance on foreign talent by top tech firms despite broader migration shifts.",
+          "about_india": true
         }
       ]
     }
