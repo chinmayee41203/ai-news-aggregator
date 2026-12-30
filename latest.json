@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-29T13:36:38+00:00",
+  "generated_at": "2026-12-30T13:36:17+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "Is Claude Spying On You? Anthropic Engineer Admits Secret Device-Tracking Test",
-          "url": "https://www.timesnownews.com/technology-science/is-claude-spying-on-you-anthropic-engineer-admits-secret-device-tracking-test-article-156735778",
-          "outlet": "Times Now",
-          "summary": "Anthropic removed a hidden module from Claude Desktop that gathered extensive device data after facing accusations of spyware. An engineer from the company subsequently clarified the rationale behind conducting this tracking test.",
+          "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "outlet": "The New York Times",
+          "summary": "During a private gathering with start-up founders, the head of artificial intelligence at Meta used derogatory language regarding humans. He asserted that advanced technology will eventually replace everyone in the room.",
           "about_india": false
         },
         {
-          "title": "Meta vs Government: MeitY Pushes Back Over Mass Facebook, Instagram Takedowns",
-          "url": "https://www.timesnownews.com/technology-science/meta-vs-indian-government-meity-pushes-back-over-mass-facebook-instagram-takedowns-article-156736415",
-          "outlet": "Times Now",
-          "summary": "India's Ministry of Electronics and Information Technology has urged Meta to address issues with its automated moderation tools following the restriction of millions of posts on Facebook and Instagram. The government is questioning if these large-scale taketdowns comply with local IT regulations.",
-          "about_india": true
-        },
-        {
-          "title": "Former OpenAI, Anthropic Researchers Reveal How AI Safety Rules Were Allegedly Weakened",
-          "url": "https://www.timesnownews.com/technology-science/former-openai-anthropic-researchers-reveal-how-ai-safety-rules-were-allegedly-weakened-article-156735700",
-          "outlet": "Times Now",
-          "summary": "Former researchers from OpenAI and Anthropic claim in court statements that both companies bypassed safety protocols, dismissed internal warnings, and hurried the release of their models. These allegations raise new questions regarding industry safety standards.",
+          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+          "outlet": "The New York Times",
+          "summary": "Google has acknowledged that an outsider stole proprietary source code from two of its Gemini artificial intelligence models. This marks the first time a major developer of such technology has confirmed a theft of this nature.",
           "about_india": false
         },
         {
-          "title": "Info Edge confirms Jeevansathi hit by cybersecurity incident; in BSE exchange filing company says: Incide",
-          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPTHFDRHlXN2dHaXkzUGxUVEZ3TV9VVlZidU8zQnVpUGJQM3RERUI3a0UzaHF0WkY2V05mWmFCdWFlOWRnZXlpMlk5MFFCbGdKbmd4YS1SallKMVQyOThBUnB5UElUWUZLNGo0ejJqMzNLSEo3TG9YclhrVzQzbXBPQWdaWTdycU5BMzZ2UmVHc2lRRC0xWHpCdGQyRC1FT1YtU1NVRHltNG50cnV6NGg2NnFGaTZKMDluUVdhUTkyT1o1a2VnQnRFNUlHMnVobG1GM0RRSnhoUWhiZ0FHYnFlV3NoZjQ4c3F3N2FmdGc2LWZ6bVZPVG9JSFZGenRnb0NsZDZyeE4tWHNJVDBSaUVIRVN0MjEyMVMzUG1oeVlPR25WOG5jUDlYTTlLa3dvTXZrang4ZmlpdDhBaloyLTZhaDJTdVltcjhhWmRBUzMxOVFVbFF6Ynk0VldiMnA5VEx2a1ZqZk1BOXYwRGhfeW1sNjZpRW5QbmtQRGV2U1F1bDc3UdIBhwNBVV95cUxQYWZiWV9FQUhiTFVORWQ1dG56YmhPQlVvNzJrcUdyYlJDSlA1RkZxNzhZUHNEQXVBY0Yyd0p0NlVza29pUG5NclhZempzSEpkcGpFd1RjYVA5Q2V2RXF1ZE44R2tnWFlmQV9GNXJSZHpsVzNiNV96VWREVDZncnRKNXNRVi1PZF9hQ0gwZ1BINmJwUldSTWRKSjN3ejVqM3hHQ212UzMybkVVeHU5Z2k5Y01kSTRLdE1zUXpQakVPTjhOZnowTWdtUFpyMDE5QkFMajBsczdtb0YxUHdTUXFXQmxJZzlmZjhlNXlTTmx3VXduSGFUbkZCVnI1NWJjbkJSOFRlajlIcnpwRXpNZTVsYnJQMGlDcV9GeDZudjktSGJIZENNeVp6UjI5Rm9yeExQSUY3U1c0SHp0dHBWWVdJcGJ6LTFpY1dzOUdVMkE2cndtNnlkelNJUHYtUGdBZUpqVjlKY2E1N3A4UWY1ZFhLbjBqNXVMMXlOdnlMVWFscTNQQmlEbGZn?oc=5",
-          "outlet": "The Times of India",
-          "summary": "Info Edge announced in a filing with the BSE stock exchange that its matrimony platform Jeevansathi experienced a cybersecurity incident.",
+          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+          "outlet": "The New York Times",
+          "summary": "Prominent technology leaders including Elon Musk, Sam Altman, and Mark Zuckerberg are scheduled to testify before the House in February regarding artificial intelligence safety. Lawmakers are holding the hearing as concerns grow over the rapid advancement of this technology.",
+          "about_india": false
+        },
+        {
+          "title": "Starlink, Jio And OneWeb Get Satellite Internet Licences In India: Why They Still Cannot Launch Services",
+          "url": "https://www.timesnownews.com/technology-science/starlink-jio-and-oneweb-get-satellite-internet-licences-in-india-why-they-still-cannot-launch-services-article-156740850",
+          "outlet": "Times Now",
+          "summary": "India has approved satellite internet licences for Starlink, Jio, and OneWeb, moving them closer to operation. However, the companies must still secure a final approval before they can officially launch their services.",
           "about_india": true
         },
         {
-          "title": "WhatsApp Investment Scam: Zerodha Warns Users About Fake Stock Market Groups, How To Stay Safe",
-          "url": "https://www.timesnownews.com/technology-science/whatsapp-investment-scam-zerodha-warns-users-about-fake-stock-market-groups-how-to-stay-safe-article-156737898",
+          "title": "Amid Rising AI Cyberattacks, RBI Tells Banks To Prepare For Possible Attacks",
+          "url": "https://www.timesnownews.com/technology-science/amid-rising-ai-cyberattacks-rbi-tells-banks-to-prepare-for-possible-attacks-article-156740265",
           "outlet": "Times Now",
-          "summary": "Fraudsters are increasingly using messaging platforms like WhatsApp and Telegram to lure people into fraudulent stock market schemes. Brokerage firm Zerodha has issued safety warnings to help users avoid these growing investment scams.",
+          "summary": "The Reserve Bank of India directed financial institutions to strengthen their digital defenses. The warning comes as cyberattacks involving artificial intelligence grow increasingly sophisticated.",
           "about_india": true
         }
       ]
@@ -49,39 +49,39 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Industrial growth slows to 13-month low of 2.8%",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/industrial-growth-slows-to-13-month-low-of-2-8/articleshow/137123993.cms",
+          "title": "Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/yes-bank-approves-smbc-deal-to-hike-stake-to-62-through-rs-70k-crore-investment/articleshow/137167339.cms",
           "outlet": "The Times of India",
-          "summary": "Industrial growth decreased to a 13-month low of 2.8%.",
+          "summary": "Yes Bank has approved a significant investment proposal from SMBC to increase its stake to roughly 62% and become the promoter. Pending shareholder and regulatory approvals, the transaction aims to substantially boost the bank's net worth.",
           "about_india": true
         },
         {
-          "title": "Stock market outlook 2027: Can Nifty50 hit 28,000 after a lacklustre 2026? Key factors to watch",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-2027-can-nifty50-hit-28000-after-a-lacklustre-2026-key-factors-to-watch/articleshow/137130980.cms",
-          "outlet": "The Times of India",
-          "summary": "Analysts project that the Nifty50 could reach 28,000 in 2027 following a subdued previous year. Improved earnings and decreasing valuation pressures are expected to aid the market recovery, though careful evaluation of specific sectors remains advised.",
-          "about_india": true
-        },
-        {
-          "title": "RBI, Finance Ministry Ask Banks To Assess Cyber Defences, Response And Recovery Plans",
-          "url": "https://www.timesnownews.com/business-economy/economy/rbi-finance-ministry-ask-banks-to-assess-cyber-defences-response-and-recovery-plans-article-156736114",
+          "title": "Gemini AI Breach: Hackers Steal Code From Two Google Models",
+          "url": "https://www.timesnownews.com/business-economy/companies/gemini-ai-breach-hackers-steal-code-from-two-google-models-article-156738931",
           "outlet": "Times Now",
-          "summary": "The Reserve Bank of India and the Finance Ministry have instructed banks to evaluate their cybersecurity defenses, response strategies, and recovery plans. This directive follows recent cybersecurity breaches affecting approximately a dozen public and private sector banks.",
-          "about_india": true
-        },
-        {
-          "title": "Regulator to Tata Trusts: Settle disputes by Jan 15",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/regulator-to-tata-trusts-settle-disputes-by-january-15/articleshow/137123905.cms",
-          "outlet": "The Times of India",
-          "summary": "A regulator has directed Tata Trusts to resolve their disputes by January 15.",
-          "about_india": true
-        },
-        {
-          "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-          "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-          "outlet": "The New York Times",
-          "summary": "Wall Street strategists are evaluating potential market conditions for the upcoming year after previous forecasts struggled to predict the volatility of 2026. These insights aim to help investors understand the factors that could influence market direction.",
+          "summary": "Google verified that unauthorized actors compromised employee credentials to steal source code from two Gemini artificial intelligence models. This breach exposes vulnerabilities in internal security systems.",
           "about_india": false
+        },
+        {
+          "title": "RBI eases dollar curbs for oil refiners, shifts 70% buying to open market",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-eases-dollar-curbs-for-oil-refiners-as-rupee-stabilises-shifts-70-buying-to-open-market/articleshow/137156499.cms",
+          "outlet": "The Times of India",
+          "summary": "The Reserve Bank of India has moved the majority of dollar purchases by state-owned oil refiners to the open market instead of relying on a special lending facility. This shift, which began in October, is supported by a stable rupee and lower oil prices, though it may increase market demand as reserves decline.",
+          "about_india": true
+        },
+        {
+          "title": "Companies Must Have Credible IPO Plans, Not Just Use Proceeds To Reduce Debt: SEBI Chief",
+          "url": "https://www.timesnownews.com/business-economy/markets/companies-must-have-credible-ipo-plans-not-just-use-proceeds-to-reduce-debt-sebi-chief-article-156740338",
+          "outlet": "Times Now",
+          "summary": "The head of SEBI emphasized that businesses pursuing initial public offerings need realistic plans and robust governance. Companies should focus on creating sustainable value rather than relying on proceeds solely to pay off debt.",
+          "about_india": true
+        },
+        {
+          "title": "Dutch fund to lead HDFC Bank class action suit",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/dutch-fund-to-lead-hdfc-bank-class-action-suit/articleshow/137155288.cms",
+          "outlet": "The Times of India",
+          "summary": "A Dutch fund is set to lead a class action lawsuit against HDFC Bank.",
+          "about_india": true
         }
       ]
     },
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "US strikes Cuba",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcU9QeU02S2RXNEhyTUI3Y1Z5YXpGc3hOSVRpYjFqOEE5elZKYkJMa214a05KT1RSZEQ5dWNUZHlaS2c1bEo4Nm93UjRKQ3FfUUVmMF9jMklOSEp3VWxVNHlabW8zNzBCSEVLOWJGZjBvSENCLVBJRFNObXMtSUJQR29MV2NSdnhSclg3UmpsU2FncFNXTTByVjlQVjN5OXp4Q3l0c1o1MHY?oc=5",
+          "title": "Rare rift at UN: UK, France refuse to back US's Cuba strikes as Washington defends bombing",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMGJZRzFydFZHY3JpTFBtY0EzeGZtbXNZSHpxeDZkM0NPVXgxRi0xNl81c3BmRE9fV3hkaVo3dFFQeVFHTFpZX2ZMOHo2MFBJb1FacDN1Tm1JSDBxRkJuYUl6NzdNeE81SjVpZkVnUFpFVFpobEF0UGo4cU5UYjRQRDNVQ1RZQjIwdkNVRHVQbHhxRG8zdm9MbVduRFdCTjNyRXBBTXZvTTlvM2pzc1RMbmRRYkFxNGFRVGdQMkJtRDB3a0J6Y2FWMkFPTXNkV0NWRHFRNEZ1dXNnMjB6ajdDYV84bU1MQkFpSXBtMzMyZ9IB9AFBVV95cUxQWWhXakxDWDVvVHdZRy10cUkzZkxDVVJQdXd5dk5fT2xuaGkybGE1amFMZG1ZMU9oQ1FESGFCYWRLTHY5RjdxUF9OcURzNFlmenhNWTI5WHlXVWpVVVotQnMtZm5xekp6VUxZdHlYalhBeXhsdkZYRnJGMHJYZWptUzAzX1I1WVg4YW5tdnE5RWVuYnljazhfZmtrMVRQS2p0c3dSTWNuVDVuUTJ3dVo2ZmtmcTFXZ1JLTEtPS21RN0V4REpwUmgwc3VBQjA4SzVtM1RINmpOSmNsQWozU1Vjei16T0RnS3hvZXdDcXl6V2pFNkFE?oc=5",
           "outlet": "The Times of India",
-          "summary": "The United States has launched military strikes against Cuba. This military action marks a significant escalation between the two nations.",
+          "summary": "The United Kingdom and France declined to support American military actions against Cuba at the United Nations. This disagreement highlights an uncommon diplomatic division among these Western allies as Washington justifies the bombing.",
           "about_india": false
         },
         {
-          "title": "Cuba severs diplomatic ties with US",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOVNGeHVwRzVjb28temJBS1JVREhyd1lDQ0pMek03WEx0ckUwVk1yeVVxQUlLUXdiTGtSdmxFaEFrZTBOaE5HUmUxZEhVMU0tRFBucVlscFBWUHFEeHZfdEM4TElRbmpJNUFuVWMyNjh6d044QjNvNGZnbkhjM0poQ25R?oc=5",
-          "outlet": "CNN",
-          "summary": "Cuba has decided to cut off its diplomatic relations with the United States. This move follows the recent military strikes conducted by the US.",
-          "about_india": false
-        },
-        {
-          "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-          "outlet": "The New York Times",
-          "summary": "Recent American military actions against Cuba have caused a split among potential 2028 presidential contenders. Democratic figures are calling for subpoenas and impeachment, whereas Republican reactions are divided.",
-          "about_india": false
-        },
-        {
-          "title": "Congress-SP Tussle Over UP Seats: Congress Says Seat-Sharing First, Candidate Names Later",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZEZ1aWluMGlISHVrQnFuLV9SM3BjMXNkZXdIUzdpSzBnbkpQVFFKSUlDU0NMSGJyU0N5MmxYdnRQSkNrNFRBMXk5WmRpdVdWUEdjQ1BITUZkcmFnSHBoenQzTktuWGJPYTdBTndFQlVoQ1FvYVl0Y2szTHM4NU1hZktfa0h2WTE5NmZMcG9vT3haXzFyTlJmOW5la2tvN3RPNjJKUDQ3ejVCWERsYXVqSmhMRVRYS0Z3RS1odlRobjBmek9pM215VWtIaGVPd2FKcFhyTDZLNNIB3AFBVV95cUxPcWlrMll1QWpLTFRFT1lUdHVfSmtIUlNETkZtSDhoY0hQaHNkeUw0WF9jM3Y0RGVpbUNqQVd0UHlBMF9rTjZkQ3l6d2tLTl9CU1VFVmdnSXVGMFlsWDQ5THhMelNrY2tsUDJjbl9JX2NfQ1h0M1hfVXkxLVd5cmR3Vk1yRzNpRERESFhKWW83VUkzYjdzZFl4bzhZYXVxTDNyMjFTZkpGOEp2OFVWVWlpcVdqeUFSbmxwNkFlUFR5YUdzbzE0N19DX1lVUWRDeDFxb0Z4Rjh3czJhQnFf?oc=5",
+          "title": "45 Seats For Congress? SP Revises Offer As UP Poll Alliance Talks Gather Pace",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU0tmOVhPREFtQ0Y3bjBTRVdtMVg5YWtWbzl5ZlFSZzVKbEtuc1k4MU9jWUtJMkdST2w4bWpEaFlwZVE1RkdRRjVHRlZ2RWhpa2ctUzdLamotUXNEb0Y1am5oUGFxd0EyT1cyTE1FMWdwZkVrWk0xd083ZU5NNFdEZnBOeVhyekZHWGxRVExtYk9xekVPUm9BcTMyVWM1SkIyajUwNFYxOHdvb3pUclM3akZlN0FqR09KRzhJLTY0TGpFQm1LUU05aQ?oc=5",
           "outlet": "Times Now",
-          "summary": "Congress and the SP are currently in a disagreement regarding constituency seats in Uttar Pradesh. Congress insists that seat-sharing arrangements must be finalized before any candidate names are announced.",
+          "summary": "The SP adjusted its seat proposal for the Congress party in Uttar Pradesh. This adjustment occurs as discussions regarding an electoral alliance continue to progress.",
           "about_india": true
         },
         {
-          "title": "'Kabristans Will Go To Pakistan’: UP CM Yogi Adityanath's Triggers Row, SP Hits Out",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX2pGLU4xZGk5WnlmdjlqSHBjSVl0eTg2dEF0d2ZkSVIxOEVOSml3M0FfYURvdWNKb0dLaE1QWGpDTHNlVWpVTkRYSERDeDg0VkJyRmhYS0Z2bWpGQlVxXzJHMlFFQXBDT1ZYdVllYmdTQnctMVJUdmFiNVJNSHBxYXlFOGdxYVJxSDFvcjJfSWNZZWNSSkp3TXJvUERRWFV2UmJ3WFVlOXlzX2lGS3N5ejN2WnJLUm5TY0ZrWW51Q2dEeGN2dWpTdDRMVdIB0AFBVV95cUxQd0tFRGdkbVZOdTh4YU5nYkxPZldVVjJrTXJUbURIWGNfX3cyVEI3aWFubGRCWFhFdEQ4NTFHeDdZSzg4WEJWREVnSnNaVkJmZ05zZHQ1eGhwLTlyajNpY28zeV9jQ2pMSGRVVzVuR3FNNF9iY2pGMU90ai12bl9TZ01kdzE2LXRVS3FvLUgtMWt0NW9LN1p6cU1CcWp6T1ZheTFUS25WTGRQOWQ1MWVwWDA2Umt4NHdhUElEemNRczQtUkVyaE5SM0QtUy1LNjNn?oc=5",
+          "title": "Breaking Ground: Akhilesh Meets Priyanka Amid Seat-Sharing Deadlock| Shami Joins RLD, SP Hits Back",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVURhaGlqMi1KM0tFVHh1eG9vbE43NHpicmh6S1hQeVRuQnpIdTQ5UDgtOG5IREd6VzJGaEtpTTdpSFlyMThOeWxpSHFZa3VnRTlRTk5iUnNTUGM0SXpHUTg1QnljUlJQZHR4SS1QRmVhYU1qcEZnVnRZWVBUekhnY25jU3BfQ3EtWTAweFJXRFhqWS1scHkwSy1pOEptZnlMcDMwM01iYTZmUk1VM003LVlKT2hUc0FVR1BYY2hIVzBPMFJ3aUJRTVQxYWU?oc=5",
           "outlet": "Times Now",
-          "summary": "Uttar Pradesh Chief Minister Yogi Adityanath generated controversy with remarks suggesting cemeteries will go to Pakistan. The Samajwadi Party strongly criticized these contentious comments.",
+          "summary": "Akhilesh met with Priyanka amid stalled negotiations over seat distribution. Meanwhile, Shami joined the RLD, prompting a response from the SP.",
+          "about_india": true
+        },
+        {
+          "title": "Rajya Sabha Sees Heated Debate On Tribal Rights: Oppn's 'BJP Destroyed Adivasis' Jab Meets Govt's Reality Chec",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdThQa2o3YVdTSTNPbXlsb0xXX1NfR3VGOHhYVVpSMWZUWF9xZ0hmVExPaXNGWHNXS0dfXzl1QkpISGlEZ1hlZ1F4bVdmUVFpbVRIN3puZlpMdXpCT3ppckNHNTMwSEZlS3otNFNzbl9oWkZWclpaSHRHS0pTWjNjc1lkdDh5Wk1YZzZXTUo5alpLRzNydGl2aU5zSmtXYmZqTk41SXVFS25FaDRHd3FfaGFoazh6M2dfblRkVkdfN1I1eHJDUFFSY2tYNkktR084enlJYUhQbWhsTi1NcjE2a0RIRmJCX2hMTGhGM0RTaFPSAfYBQVVfeXFMTlZ5NHhCOTZ0WGU1RDdwQmpEWE1IYlU3UlI2b2JOQVNKT291SExwUkJxNVVvVWVyQ25RZ01mZDlNdjh1MGFmY19VbFg3X2tGWVpRWWtUeW9saXFra0tBUG1wa3FwYV9ydXIwODVxR2FmN01haWFlQlVBMjR5SzZ3dVJNT2k0bC1BNW03U0UyWk1WVnByS0xabnNsUktLRGplRzFzaXFwTmRFTUJDMkhCMTkyeXBXZERSNzRVb1BJZWVINTRzMFB2OGlONlAxV014aUxPZXNTaExJTmx6U3RBOGc0Sm5xSl9zMzRGUTlBeGdTRXZRWmZn?oc=5",
+          "outlet": "Times Now",
+          "summary": "Lawmakers in the Rajya Sabha engaged in a contentious discussion concerning tribal rights. The opposition accused the ruling party of harming indigenous communities, which prompted a defensive reality check from the government.",
+          "about_india": true
+        },
+        {
+          "title": "'Vicious, Malicious Attack...': BJP Slams Kharge Over His ‘'Hinduism Doesn't Respect Women' Remark",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHJ0eUJoYmtQQ2s1WVJZMnFjSlFiYzREMlFfbzNKUzR0SUZWOFNlSWVYcFp4T2JUQi1CS1Z3cjFMTC1oMWcweEVycTQzM01Ld0xDR01SY0w5MnJ5a19vNTBOSTZuZnJBZEZSX3VCS1M5bHAtWUxEWXpybHR0QUhfWXllUjA1QVNWVUljWU5YckY5c2M4Wmx6b3c4MmpGajBBeFdEZHNqTkJGdS1tRV8yaFdDZlU0MEcyU1NsRmFwMGJXTm9jeUVldWFLMEFoMC1OTEZ3YThXONIB3AFBVV95cUxPYV8zWllEZm5BTC1NUVZ4NnNqcTkzUDNCRUxldFFudUo5MHFWbXB2QTl0YWEybUd5VkZEelhzQ3llc0JMbkFucWprZWhnYlI3SGlGdlJKTmt0ZWo1VGgtX1BqNXBaRGZNTmhLaXNtVlUwUVBCU1pndU1TNV9ydGlGU0diT1pYZFZtY25RVF9qbldYOUJFbHlpX3MxLVJRQ2xoU2VGYkItOWFRal9wek1lOUVEQXVESTBvenlHLV82RlVrZ3lZMEw3VG9xeTZYSk9MdzBnTDcyWjc1MGQ1?oc=5",
+          "outlet": "Times Now",
+          "summary": "The BJP strongly condemned remarks made by Kharge regarding Hinduism and its treatment of women, labeling his comments as vicious and malicious. This political clash underscores ongoing tensions over religious statements and gender respect.",
           "about_india": true
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "Indian-origin CEO Namrata Patnaik pleads guilty to $5.6 million H-1B visa fraud: Here's how the...",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNX214Uzh0Uk8xRlhuYnA4d1l5YUpOZmhBdzBDTGhFRkhGREIyQTU1RlNneXNhdFphZkZkZU1vY2otaDJZdjJubndpZV81UnBCZWxMUFFCWi1uNC16VXRPOFNrTmlNNDBRX1ZPVVM2UVUyRF9pRWhSZFhlSkZMQ2Q1Rm1Mb3l3WnVtSTFHbDVEaUlPUEdWZUVZaFEzY3hLNTNBWWxSV3NKdmNLSUp1YkhhdTNNSjBTdEdxbTV3NTJiMjNzd2Y2X053amhGd1ZCaHVIN0dQbHpRNlJxcjB2aEE2R0loUjJyQ1daWWxOOHBNMDNqU0hXZXFZ0gH8AUFVX3lxTFB5enpNQXNIb2lYRlVzcXBDMVB1Z3BsWTlxOG1OWklpS2tzUFBkb1NFMDd0dW8zSFl4YjhiRDFaZ3U2cE1DTWRNNGY1ZWVRWU9RSVkxRXNkdnZ3NDBQZ0FfZ0VCRldfVkJQdVFhQkt0T2ItVmtZRUd4MmpHeUVzZ21QOFBwTTA2N1dOcGJtY1ZoQm1acEphSW5WeG1JTlh1SVR6b2ZoWGxFcXkwRWxpZEdtUFUtN1hQTEFWWHB4aFpZaW1jU1FtZkFJVThHR2JHVnBlbUNHWWFEUGF6eGlOUWlGUjFOSmZXekRJU3ZFM3g3dEpKbFYwQmx2VXpCXw?oc=5",
-          "outlet": "Moneycontrol.com",
-          "summary": "Namrata Patnaik, an executive of Indian origin, has entered a guilty plea regarding an H-1B visa fraud scheme totaling 5.6 million dollars. This case highlights ongoing legal enforcement surrounding the misuse of employment-based visa programs.",
-          "about_india": true
-        },
-        {
-          "title": "TCS and Infosys Cut H-1B Lottery Registrations by Over 90 Percent in 2026, US Data Shows",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVZ0Y0hoNDRaMjVmcjRXd05GeWxfdHRXQzYwY2tXamtPSVMya0c4SnotOHZFM19CNERPeFg4OUtScm9aRjYwX19oRHNUbXA0Xy1tc2twV2lhZGVDR0VzVDB6dWRqZG52ZTVJMGdnZU5DZmt6QXBmVE9uc3N6dU96ajlfNFVZQUFTdEVmbXZSY19HcEU1R3pMSlR4YlZNR2dxNEJWU2JkMDdXaFJHU3VMc2hISFFpZm9ieTYwVA?oc=5",
-          "outlet": "Mwakilishi.com",
-          "summary": "Data from the United States indicates that major firms TCS and Infosys reduced their H-1B lottery registrations by more than ninety percent for the year 2026. This significant drop reflects changing application strategies by major outsourcing companies.",
-          "about_india": true
-        },
-        {
-          "title": "H-1B in 2026: A year of sweeping changes and mounting uncertainty",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjFLbDE4Z2Z0SmNobmxSalR4bmFJYm9abEl0VXlDYl94b1BrN00zcUt1aXVxb0pNb0tydVZ4ay0wU0ZYLXpMeVZYN1hXbFZ1RHU2VW1wX0prRWNIOHk5UU1RUlJrclY5d2ROUXBKUEV2TmE1cGVDMTRDZ3pfOHBtZVBCSXFmZjZxZXI2cmpZaWJpQzVXN3M5bTZRamRYdVFOUXYzQXNXNmtKN1JITzg5RG8zWWt3Qmta?oc=5",
-          "outlet": "The American Bazaar",
-          "summary": "The year 2026 brings substantial modifications and growing unpredictability to the H-1B visa system. These developments impact applicants and employers as they navigate new operational conditions.",
+          "title": "H1B Visa Guide: What Employers And Professionals Need To Know Before The FY 2028 Lottery",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRGZzZ2x0dXVJVkFRMGJCdm5oWVA0UlNHTU44RlhMRE1XMTluRXdyWGdad2hPVW9mdUpFUmpNVFA0OVdGbnBwTEhTcDNNWThYTGlpc245azlUSDVVeTRqM3d6Rm9mMmFkcWRTaXB2c3FTaGVtanpwYmk5eWFiV1p5RVU3UzhTdk5kLVozaFdmTWV2dDBRMmUxRzBaU0swN0cwU0NCTFN4S1dtWGc2TWduZGhlTkhUZHpJanNMUkw2OUNlRkp2a0xNdjlkLUFUR2FYazlXRHVCRHNBcklHNG50TWQybFZpUQ?oc=5",
+          "outlet": "Legal 500",
+          "summary": "An informative guide outlines key details for employers and professionals preparing for the fiscal year 2028 H-1B visa lottery. Understanding these requirements helps navigate the upcoming application process.",
           "about_india": false
         },
         {
-          "title": "New Jersey leads states against $100,000 H-1B fee",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWhQZ1g4VTE0UzhHMHFKaElZeHZ5UC1SSHVqZF83dVFmX3N0akNqSUt6bUxzNGwxV2NWdzBvcXlYdjR1VlFUaElvTjBOU3M2RGxPN0tSanZoTDdIcmRhVXJoT1FiaDZ4ZHFpMzJ1Vk5ad0J1RDFVWnBicHRyU3NpX0ZLcDI3Q0Z2YXppNGVWa1k2ZzJNRmhfUG1R?oc=5",
-          "outlet": "New India Abroad",
-          "summary": "New Jersey is at the forefront of states opposing a proposed 100,000 dollar H-1B fee. This opposition highlights concerns among state leaders regarding the financial burden of the new policy.",
+          "title": "TCS, Infosys H-1B registrations plunge over 90% despite rise in US visa approvals in FY26",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQVdqZG9aYklwb09Vdm5hOTFGSWFua24xczNhYUFBM05ueGRuX0NiLWd6ZnNPNXNfWFJrcHJzUk1fRS02QXFabV9xR3pmdlk0Zmdpb1hGSnJSTklEcFhWMXpQNXdSZmFVektYMGJudnVwMTdLUklUV1hWUHYtTTFhVFdMYU4wRmswbzRSRDdmUXg1YnRCMUNSU0plNk1Ob3BPajhQeFAxWGRDY3FNN0JXdVVuSmNTdXZHWkptVE5QYkJBY2JyanRrUFZDOHRCdjV4SUhlUTVfZ3g5R0IwTTZRVzNHbHdZcjNzT3pOYy1iTVdWSTlwNUloZ0MxbFE3SmVKcGfSAYcCQVVfeXFMUGluQm41T1ZBbnVyQ0c2dG8yVDhQYmFkYm5SY09SN1JGXzFsaEU5YVR5a0tLd0kwcWFEYUw2V0hhU3ZibFhIbVVnR0ZwVk9RZTVTUmwzMmxnME5SOFp5MktjYUYtMUpSeVpUbERFeXFfU2h0RHhaYWRodGdrTVVudVFqNVpSYTlPS2Z0OV83VmxoMmQ1aXhvRWZzTklxV05zc3Z0QTlZcmxlVUp3WFVia0tLdU5WeE9UcG9JZ3ViV05RVUhRbm1uYldGaGhfN1NlRnRCX1V6d1NOYjU1TDh3Q3dEcDd2UWk5QVdfN2V1M25QV0txZnl4Uk1CSGZjOVlUT3VRVWJhN3c?oc=5",
+          "outlet": "The Times of India",
+          "summary": "H-1B registrations by major firms like TCS and Infosys dropped by over 90 percent, even though overall US visa approvals increased for fiscal year 2026. This significant decline highlights a shift in how companies approach the registration process.",
+          "about_india": true
+        },
+        {
+          "title": "AI Coding Tools Cut Junior Hiring, Narrowing the F-1 to H-1B Path",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3lQYnZiVmkwdnZhaG5MMTRnS2E3aWo1dEViYzU4VUFJdGVpTVB1Um5GNGU0aVZlejFPNEU0RUZiVFBZazMtT1p1M2puLUJMUmhtdF9kdzFzTkxCb1IzazJpdXF2SXlrQktBTGl3YTlTODFqTS1RVXNiaUJEZDROMVJQSEU5M0k?oc=5",
+          "outlet": "immigration-analytics.com",
+          "summary": "The adoption of artificial intelligence coding assistants has reduced the hiring of junior workers, which in turn restricts the traditional career path from F-1 student status to an H-1B visa. This technological shift creates new hurdles for foreign graduates entering the workforce.",
           "about_india": false
         },
         {
-          "title": "Even As Thousands Return To India, H-1B Approvals Rise At Amazon, Google",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1AzUW85VFlydzh0bGhhTGpDbTVneWRGeXRUNFJwamNsUUZsVzlKaC1fTFZaMkk1TENoczJfSkRsME03TzZQWTF1M1ZlRllsaXhVR3A1cVZsV0RWWDVjT3loekVUYWRwaDNOdWdadXRIcU56c29pd3gxbDlSTHB2Y2s3aFE0aTY1cVgzeG5pZnlsMjMtTEVoMQ?oc=5",
-          "outlet": "IndiaWest",
-          "summary": "H-1B visa approvals have increased at major technology companies like Amazon and Google, even as numerous individuals are returning to India. This trend demonstrates continued reliance on foreign talent by top tech firms despite broader migration shifts.",
+          "title": "‘Relocate or Resign’: IBM’s year-end deadline tests Indian workers in US",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVFfTlRUbFF3UU9vY3U1TnhSR204bkpJckFSbThuZGhVdG1JNkx4RVg4eWNJb0VicnlQQ0Z3X2EwRG9lbnJFelp2QlRzM3QzTEdkcndJVGZQT2M2anY4Z0Vmemllbm5ZZHRKYzNoUHJoZ2F1cGktcFNDdnFzSG9MYmdvOXdPQmdPal9yRUZHWFdEUXA5X0FlX21UcEFPZkc2cHlScWEwUG84NWVXWGt0SmVYS21DRWRzc3NZVnl3d9IBxgFBVV95cUxOSTJsWmhPU0toeDBVclFaYWtMaE9oZ3BVX3JPdXBsX3gtd1dIbW9CVUJMMVVFSXF2UGFCcDZtdm1JUHZsNkh2eXAxb0lTcFR3R3VTSUlSdE0yZGJsLWszbmhOVVB6RUlTQ0FkeklmeUY0QWhiZG9rUGJzSnhTVXNsVWdfWHhSMXVza0psa0lkOUpTaFo0NklwVmlDaXN6RUhhSEptVzdwUTU2cmlCdHZJcEhzU3A1OW1KVkdHMUdiTUdyM2oyc3c?oc=5",
+          "outlet": "The Financial Express",
+          "summary": "IBM has given Indian employees in the United States a year-end deadline to either relocate or resign. This directive creates a difficult choice for the affected workers regarding their employment and living situations.",
+          "about_india": false
+        },
+        {
+          "title": "Indian-origin Silicon Valley CEO admits to $5.6 million H-1B visa fraud in US",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkYyTUQwS1hsSDRXT2ExekQxSWE0V0tMRXIzTk50TVhHVFFCdThDeUIwa0tQNzZxa2QzdVZrRUwwRkZiMlNpd2dPR21oSF80azdzTlhmZW9WdHE3aGFZYU04eHJQRmVEZUxBRTctSUZpOTJIWDFlWGdDVVRZTzRkVUVkWTdFRUN2cE5ySVlUeUFZN3ZNbkRBRlNUeEVSYzFUMDVDVl9pMWFLSEhhTU1yY3lfU01uUW52dHJLZE5BejTSAdMBQVVfeXFMTTlBOVNJVDV1MXZOZ1d1YnBzRDRFcWpsS2NuLVNCdGtoYnJjRzRvdDYzMTVsN0RwSnpPS3Q5OE1zVklGd25MQlZJR2xmeUVhMVBzLUZWX2U5N0VUUTR2M2drdTdWVzFMc002YjNyOE41T0hIYms3dG9IYV84WVU3RHZyVkYtbW92LVBzLXBCSjJFWmlUeWg0MXUySTg5VE13RnlLWVFPQTF1LVU5SUJ2NXhyWjNZRjlNYTNmMjh3d291cjM2N2RUR0tYWFQ3MG5RRnF1UQ?oc=5",
+          "outlet": "Gulf News",
+          "summary": "A Silicon Valley chief executive officer of Indian origin has pleaded guilty to participating in a 5.6 million dollar H-1B visa fraud scheme in the United States. The admission brings to light a major case of immigration system abuse.",
           "about_india": true
         }
       ]
