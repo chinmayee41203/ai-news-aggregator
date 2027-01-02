@@ -1,46 +1,46 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "timezone": "America/New_York",
-  "generated_at": "2027-01-01T13:33:20+00:00",
+  "generated_at": "2027-01-02T13:33:21+00:00",
   "sections": [
     {
       "key": "tech",
       "title": "Tech",
       "stories": [
         {
-          "title": "Claude AI Privacy Scandal: Anthropic Apologises After Sharing User Data With Third-Party Firm",
-          "url": "https://www.timesnownews.com/technology-science/claude-ai-privacy-scandal-anthropic-apologises-after-sharing-user-data-with-third-party-firm-article-156746530",
+          "title": "‘Self-Regulation Will Never Work’: Rajeev Chandrasekhar Takes Aim At Anthropic Over Claude Privacy Row",
+          "url": "https://www.timesnownews.com/technology-science/self-regulation-will-never-work-rajeev-chandrasekhar-takes-aim-at-anthropic-over-claude-privacy-row-article-156749025",
           "outlet": "Times Now",
-          "summary": "Anthropic issued an apology after acknowledging that information from users of its Claude artificial intelligence assistant was provided to an external company. The firm also confronts legal action concerning accusations that its desktop application covertly scanned computers.",
+          "summary": "Rajeev Chandrasekhar criticized Anthropic after the company acknowledged collecting device data and sharing user chat titles with a third party. The situation highlights ongoing concerns about privacy and the limitations of self-regulation in the artificial intelligence sector.",
           "about_india": false
         },
         {
-          "title": "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned",
-          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNRkhwZFdfWDBJQ25tOVQyZkx5ckQxZVYtTXVfV0ZmMlNyT0NRc09IRmJQZXFmclRIRWU4TVR6bWdiR0lXR0x2VjhhS1ZiMDRNMmR5OENNM1h5bFJzaURrOEVqWWJXTkRvUDBKSlZtYjQwUmdLUXI4MlMyWHRHbVdiWjRoeWZlT1pBbW16MnBqZFBMMUE0c3FobXFOSkkzWExEZ1l2a2hXc1MzbDZzYWdEX1hMaV9QaXdYYl9CaFBFa0RkVzdyUGxhS3lYUzN5OUNuelZqUHlrb0VBLW44ZkVSNVBnRmpKSHg3X0dZTkF1cDJ0U0NzZ1IzclptajRxdThqLUZ2QjBkbjNkRFY4YnM0dms4V245aUJCQUQzTEItV1hMZjNva2hmSkdrMWFhRDRELWZuQzlfN3BjNW4yYzFMald3enNmRDRfNHRJSVFMV0taUjFnRDJGXzlCdTF1S21rd1loeUlyUnpmQ0lKQjI5c1VqVUkwbEVhVTRNRHdGc9IBhANBVV95cUxQT29rRTNRWHU2THc3Xzd1N0hVLU1NTVBnenFscHRqRDZ3enJKaWFRV2FFcG52M3JneEN6SEVYMGpEbWJSRzRjeEp2a2lwQUpsV3AzSWlBVWZKTjNtUWxDSnh2Wm5XNWNZRzBTa0VhWHR6SzZYWVhxQXNRbjJyZXktSTU4eUlpdVlpV3FJTjRNd3lNLWpQdlAwbkhmTmN3UWMyNWVtZEdpUGtKTDZxX1pXVzhnYXc5WFBfY3NkUXlYY0NscTA4RVR1NmxRNmg1VjZkZk5GandROTUwbC0wbDRZdFRQcnJ6czNxaEFBcWdEb1VZd1F1aFBXdjE3THdqakh1bVM0Vl9ZOVRFdHVKWV9valdRVlY1NXRnakd5aHdSUnFySXZQWTRYb0h3bDFSVFcyNDNMZ1dLVm9XZl9sUlo1b2EyS2dMQ09kZmFpYUM5cWhPNy1ydHU2WVJ0UWxKb1gwT2JnczJtdE9DS09QYnlhWE9MV0taM2p1bXpwVGNVbGJDV1U4?oc=5",
+          "title": "New York State’s RAISE Act goes into effect January 1: What it means for OpenAI, Anthropic, Google, Meta and other AI companies",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPXzJ5eUFNNkNMUkhKUjc4MlRtUlJwcXFydzBqZlp5OTZsMkktQUpTaU00M1ZaVHFGZWF6NmV2eDVuTl83TGVFc1lvblc4d0JkelNOR1p5cXNPR01wRldJMWJ4WmczVUFZMkg0S29JbW83RTlGaG54akVHQ1Fic2ZoOW9SbnJDaEJMVWxBY3hxdjBRaGltdnI5dVhIMjRsVkVmeGliX2N1bk9WZnRBN0RmSDdXOVZCSXlmbVd6SEtmc0FNUEFIMG5wcXhIWFBZZFM5LWRaV2RKUnB5WHpKZTQ4SXMwR2wzdUVncW0yTWZrSHBKNHVuT0NNamY5WjJweVJXZnFMandCcnFWTUptLXQtT0lDMG1PWlF3aXc0bnhSXzFWZ2l0OWtMV2NLMm9rZw?oc=5",
           "outlet": "The Times of India",
-          "summary": "The ChatGPT desktop application was observed transmitting private code to OpenAI despite user settings restricting AI training and analytics.",
+          "summary": "New York State's RAISE Act is scheduled to take effect on January 1, bringing new regulations for major artificial intelligence companies.",
           "about_india": false
         },
         {
-          "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-          "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-          "outlet": "The New York Times",
-          "summary": "An artificial intelligence executive apologized to staff members regarding harsh language and a slur used during a summer retreat while forecasting that artificial intelligence would replace human workers.",
+          "title": "Homegrown Alternatives To WhatsApp, Telegram May Emerge In 2027: Ashwini Vaishnaw",
+          "url": "https://www.timesnownews.com/technology-science/homegrown-alternatives-to-whatsapp-telegram-may-emerge-in-2027-ashwini-vaishnaw-article-156750017",
+          "outlet": "Times Now",
+          "summary": "Union Minister Ashwini Vaishnaw stated that India could introduce domestic messaging platforms to replace foreign apps like WhatsApp and Telegram by 2027. This initiative is part of a broader effort to build sovereign digital stacks and decrease dependence on foreign technology.",
+          "about_india": true
+        },
+        {
+          "title": "After 'urgent call' to banks on AI threats, RBI 'hiring notification'; says: RBI is gearing up to meet th",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNWk5wZjVLNDczb1lyMmt3cmhlaUo2NkxaV0lsdC03V2tvbjIzcWVLZDNXUjE3VEZhckVzNk1UYUxrVXJwaG1lWUN3ZWhNcmVpRXdfWFEwRTh0NmVIdUxGQmxzQWw0REpPV21KQmFWWGFEYklMQkZyZFRhZUduZVFOX3FEZ0FxNzZzTk5RMjNoSEUwbl9QMl9xZEFpOWpyX0d3SEdyYWFhcUtfbGNyeWZ2SUs1bXZoUk95a3llYkZpdXJ0NGdkbjNUZXU0Z01TOU0yOC14STkyMXgtM3YxOUczZUlhaTJEYTBhMnl6X085WFk4R2FsNlViN1FqckZ0akU2aUE1YThPM1JBMGQyd1dQcXdKei1EN2ZjcHpHNHlhUURFMmxnMW1Dc0o0cEhyMVXSAbQCQVVfeXFMUF9QOFBDdnE0dGNQVlhqaHFaZGFZREo2NnRqNkpzSHZlako0dGtzVFNhZGJibzlLV1c0Mk52QTVONWUtUjdfTFVydEREakpDT1NyS1ZlOGtZcldRSkhKZHlFSnhVSy03aTFLaEl0cDlyZV9vRndSRkQ3bU5GNGdnRE9fU3FCSHc2ZmlQYnoxLUFXNnFOR1YzQW91ekwxVFVfMENXWlo3SGxZeHhxMXRObVh4cUE1QzI0RzFmbmlLblkyNnVjaHM4b3Y2Ulg4cURYbWZDY19DcmtJakpFbVNqcVIyUmRxaFlzNEZ0Si1CUjBpbWc4MTFpaWUxNFIyNlZ1MTRPdHd5c21SMFBST25XbTZKX1l1eU96d1M4U25NUml5OTBiazZIdWZ4cXRHT0dfbEw5UXo?oc=5",
+          "outlet": "The Times of India",
+          "summary": "The Reserve Bank of India has issued a hiring notification following an urgent call to banks regarding artificial intelligence threats.",
+          "about_india": true
+        },
+        {
+          "title": "Automated security and compliance software maker Vanta CEO Christina Cacioppo in 'layoff email': This is",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNeG8tclViZnRZUVJ5SUJvR1dlV3VDV3k5cXYyUlZyRGVkU2JidEJ0bHJMbGNLdFN1U1BoVXNXUDB5cGd5alhVZ3RDZEZVdlg4VFBHMjdWMk54emZuQ0hCZi1NYkhldVhXM1o5LV85MjdqVDh6QU43TUVpVHNWTlhxNUo4YTJUc0FGdm4tMXU3dTExbEZtV1pHa0VEUjdlWXdCSWx0aWUtREpwYnpkNklSYnBJZlJhVThfUkdUdFl6U1R3NDNpSUVMODlDa1FnaDZUOVk2ck5GZlFiSG11VUQ3YnJKWVBQVGQ2T1VySThqanJwYi1aTUp4OUVxcGxsYVdEUENnRXdkRGhfbUlJdjRqOHFQY1ZsZlVQcElzSzRoM2QtaVlrQmdCVm1NQ0tWbkFyaVR2NDlvakdjMUUySkFaZU1aR0U0d2lqQXRMR1hHc2Z2RDc2NzJ6SHlBQVNEN1lyVVY1XzJPYll5OEU4b0FHem9SRFRqekRUUHpxNzhSVWU5NkFMX2hjcDFWZmxrTVBoNUhYQXV1SzhwSnFZZV9tLVZrNkc0Y0lwUzFRSDhB0gGzA0FVX3lxTE5rWGVmeGpra1VzSnN6cUp1MmhfMDhhNTkyZHNnZmZGS3h4Q25UQnlCVGNrSDRodzlCMkRLbFhSbzlPbkxST2tQODZLT0ZCeF9KbDFuYnhkeTFJbHJpSjdNVHl6aTV6eHhVajVKcVhGdUQ0cnliZHVmdmZaRzYwWHF0NkFVek1PSFpwR2g0X1hvQzdyTVlsUUFGSzBrWDZzTENKcGpQeXJ4eTBrbHJLWjZVbVZqQU42M2lNbExMbUc1VEhpN0lVbXJEeklmXzREQ2pSZk5HRzhGYnlHdkJtTHBpdTBNNy11d1ZNZ2NxWVJhRnVXZ1lxQjIwSy1WRl9FemZuaFVOZV9Jd1ZOcHhuN2lmQ3pmUm4ybHprMEp6QjNIemZORkpzOTE1SFItb2ZSMnRhcmJVTjJfbmtKbGxEcEZYQS1kNDBIQk1EMWR3NFgxakE1UzF4VWcwSnQwNDlrcEs2ZXVHVHpwX3pZcUh1UXJjcUh0WUk4RmZUX3NiYU9LbGVrVjAzUWtMemloRnJfNnRmT01LVWdXMlJ5TDZndHRScnFuNGdMbVpHUW02c3ZLek1DRQ?oc=5",
+          "outlet": "The Times of India",
+          "summary": "Vanta CEO Christina Cacioppo communicated upcoming layoffs through an email to staff.",
           "about_india": false
-        },
-        {
-          "title": "WhatsApp SIM Binding Starts Today: 7 Things Every User Must Know",
-          "url": "https://www.timesnownews.com/technology-science/whatsapp-sim-binding-starts-today-7-things-every-user-must-know-article-156746667",
-          "outlet": "Times Now",
-          "summary": "Regulations taking effect require WhatsApp users in India to keep the SIM card associated with their account inside their mobile phone. This policy change impacts how accounts are verified and maintained in the region.",
-          "about_india": true
-        },
-        {
-          "title": "'No OTP, 24 Transactions, Over Rs 8 Crore Siphoned Off': Dehradun's Graphic Era Latest Cyberattack Victim",
-          "url": "https://www.timesnownews.com/technology-science/no-otp-24-transactions-over-rs-8-crore-siphoned-off-dehraduns-graphic-era-latest-cyberattack-victim-article-156745524",
-          "outlet": "Times Now",
-          "summary": "An educational institution in Dehradun suffered a major cyberattack resulting in the loss of millions of rupees across numerous unauthorized transactions. The breach highlights a wider pattern of digital security threats targeting financial institutions across the country.",
-          "about_india": true
         }
       ]
     },
@@ -49,38 +49,38 @@
       "title": "Business",
       "stories": [
         {
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms",
-          "outlet": "The Times of India",
-          "summary": "Tariffs on Canadian automobiles and components imported into the United States have been increased to 35 percent. This escalation has drawn criticism from Canada, with officials warning of potential retaliatory measures as cross-border trade tensions grow.",
-          "about_india": false
-        },
-        {
-          "title": "Oil prices jump as Trump weighs fresh strikes against Iran; Brent crude soars 7% to $90",
-          "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-jumps-as-trump-weighs-fresh-strikes-against-iran-brent-soars-7-to-90-per-barrel/articleshow/137214666.cms",
-          "outlet": "The Times of India",
-          "summary": "Oil prices experienced a sharp increase, with Brent crude surpassing $90 per barrel, driven by escalating conflict risks involving Iran. Traders responded to reports that security officials are reviewing potential military strikes, alongside warnings and attacks in the region.",
-          "about_india": false
-        },
-        {
-          "title": "RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-to-issue-new-rs-10-rs-20-notes-with-enhanced-security-features-3-changes-to-know/articleshow/137220166.cms",
-          "outlet": "The Times of India",
-          "summary": "The Reserve Bank of India is introducing updated Rs 10 and Rs 20 banknotes featuring improved security measures such as three-colored ultraviolet fibers and more durable paper. Current currency notes will stay valid as legal tender while the bank continues to evaluate polymer options.",
-          "about_india": true
-        },
-        {
-          "title": "UPI transactions hit record Rs 32.4 lakh crore in December as year-end spending picks up",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/upi-transactions-hit-record-rs-32-4-lakh-crore-in-december-as-year-end-spending-picks-up/articleshow/137217856.cms",
-          "outlet": "The Times of India",
-          "summary": "Unified Payments Interface transactions reached record monthly levels in December, driven partly by seasonal year-end spending. Throughout 2026, the platform processed hundreds of billions of transactions, prompting an extension for market-share compliance deadlines.",
-          "about_india": true
-        },
-        {
-          "title": "Sensex, Nifty Start 2027 On Cautious Note; Crude Oil Prices Surge 7%",
-          "url": "https://www.timesnownews.com/business-economy/markets/sensex-nifty-open-lower-on-first-trading-day-of-2027-oil-prices-jump-7-article-156746481",
+          "title": "Oil Prices Record Biggest Annual Gain In 5 Years, Fresh US Strikes On Iran Fuel Market Uncertainty",
+          "url": "https://www.timesnownews.com/business-economy/economy/oil-prices-record-biggest-annual-gain-in-5-years-fresh-us-strikes-on-iran-fuel-market-uncertainty-article-156748965",
           "outlet": "Times Now",
-          "summary": "Indian stock markets opened the first trading day of the year on a cautious downward trend as the Sensex and Nifty declined. This market dip coincided with a sharp seven percent surge in global crude oil prices.",
+          "summary": "Oil prices experienced their largest annual increase in five years as new United States strikes on Iran intensified geopolitical tensions and market uncertainty. This development raises concerns regarding the stability of global crude supplies.",
+          "about_india": false
+        },
+        {
+          "title": "More than half of India's power capacity to come from renewables by FY2031: Crisil",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/more-than-half-of-indias-power-capacity-to-come-from-renewables-by-fy2031-crisil/articleshow/137243085.cms",
+          "outlet": "The Times of India",
+          "summary": "According to CRISIL, renewable sources are projected to account for over half of India's power generation capacity by fiscal year 2031, driven by falling wind and solar costs. Rising electricity demand and significant projected capacity additions also emphasize the growing necessity for dependable energy storage solutions.",
+          "about_india": true
+        },
+        {
+          "title": "GST collections rise 24% in December, 3rd straight month of over 20% growth",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/gst-collections-rise-24-in-december-3rd-straight-month-of-over-20-growth/articleshow/137233810.cms",
+          "outlet": "The Times of India",
+          "summary": "The headline reports that Goods and Services Tax collections increased by 24 percent in December, marking the third consecutive month of growth exceeding 20 percent.",
+          "about_india": true
+        },
+        {
+          "title": "RBI launches 4 initiatives to simplify banking: What changes for banks and customers",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-launches-4-digital-initiatives-to-simplify-banking-what-changes-for-banks-and-customers/articleshow/137237753.cms",
+          "outlet": "The Times of India",
+          "summary": "The Reserve Bank of India has introduced four new initiatives aimed at simplifying reporting processes and enhancing public access to information. These updates consolidate multiple operational platforms, improve unclaimed deposit searches, digitize submissions, and redesign the central bank's website.",
+          "about_india": true
+        },
+        {
+          "title": "In a 1st, online FMCG sales top supermarts in 8 metros",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/in-a-1st-online-fmcg-sales-top-supermarts-in-8-metros/articleshow/137233788.cms",
+          "outlet": "The Times of India",
+          "summary": "Online channels surpassed supermarkets and hypermarkets in fast-moving consumer goods sales across India's eight major metropolitan areas during the third quarter of 2026. Quick commerce drove the majority of this digital growth, while smaller manufacturers also increased their market share online.",
           "about_india": true
         }
       ]
@@ -90,38 +90,38 @@
       "title": "Politics",
       "stories": [
         {
-          "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdk42VGhHVjJ6cFlSM2pTeldzaE5yR0FYZmVITjA0bi1pWG94a0JJNTlNckFFRjQ5SGxVTGoyQVl6TTk0YXo1TWIzOWNuUGU5UmQ5OUw3RHdjcVNDcEJ1YUFnVVZIek9YNXhFRjNvLWEwRkRKYWp1U0Z1M24tZWlBUQ?oc=5",
+          "title": "US and Israel launch new strikes against Iran",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORnZJcnM0QVhnMC1zWlZqVE1BeHlUUE8wRGgtZ2kwMG5UTl90ZkhSaXNwdFh1Z2g3bWlVT3VONmF0OENfbXkxNG1wOE5qOHlpZ2FmdnJfLWxpRi1JTzlNVjlvYlpPV2pRWmtiLVd1NUdBb0hVU2JJbktnTnIyYzlncTRmdGQ5X0dFN3BramhaaVhVTXU3cTNVc09qa0FuSVg2b19V?oc=5",
           "outlet": "CNN",
-          "summary": "President Trump is weighing potential new military strikes against Iran amid ongoing lethal attacks, stalled negotiations, and a resistant Iranian government.",
+          "summary": "Military strikes against Iran have been launched by the United States and Israel.",
           "about_india": false
         },
         {
-          "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
-          "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
-          "outlet": "The New York Times",
-          "summary": "Chief Justice Roberts used his annual year-end report to caution against improper political pressure on the Supreme Court. He referenced history to argue that the judiciary merits respect from other government branches.",
-          "about_india": false
-        },
-        {
-          "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-          "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-          "outlet": "The New York Times",
-          "summary": "President Trump announced on social media that E.P.A. Administrator Lee Zeldin will immediately take on the role of acting United Nations ambassador. Zeldin will hold this new position while keeping his current duties leading the E.P.A.",
-          "about_india": false
-        },
-        {
-          "title": "Politics Over Delimitation Panel Escalates| Congress Vs BJP| Panel Biased Or Team Rahul Prejudiced?",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOV2pIdmpLNTFhcFN6dkZ3S1hiMUhHSGR2dEtqT3dCNVJUQVplcGVSZ3Vid01LamxoSk1hT3lySWYwbDcwV1ZudHhIbjNib3ZvM1FLN2VjeFkwdXpqNW5xajhFblZ1bnRsYnFQb3NjY0NrZUcyLTQ2MVAtR0hvTTJ0My1LWTRaQnBINW5uNXloek5COHcxX1hjWWZBYUNzZUhEM21jbkk0T3NPQ2RxWDVDRzFSeWhSOXRfTVVXSTNva3Buem94Vkx1YXJMeVEzdzg0Y240U0xPUFNRTXZZR0RsanBNYlJfWGd5WDdXVEpGeWliekxs?oc=5",
+          "title": "Former J&K Governor Karan Singh Quits Congress At 96, Cites 'Voice Of Inner Conscience'",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTFgyNTdDQllhcnZ2Q0x0Z3V2YkFsTGhOeXFSTG83ekRRNG9GQWszREhWLWF3RVk1Q08yekV3cF9Bem82aHhtTWJmUUx5VmhrX2JHLWJkZTNkYWNtODZNdHNVdmxqRjZ2Yl9wSmhmMzc2YTFDTjg0eEV5aG10a2ozbjBxR2RQU3JwdjZxNUVWODBQYVZ4b3VvLWtQNXdVdmo0N2hMQmw0TlU4THEwLWlydXQ4Y1JUNlBPUGwwVERFamxsYTVzZmtsdTF0S2l1U1ZsX3A5X0R0VjNET1ZlUFRkLXlnZ3RVQdIB6wFBVV95cUxPZm92U1hDNGxta1NkR09MSHI3QkM1UVVIZlQ3dHBlckFTUkZQQ2xpelBVRXZfbVNudEpQU2xXVXRiaDBjMDdPTGdUS3ZmdGQ5S3Nkc2RjRjc0QUxvS2QySlBsblhQdnVMRVJPbnk4Qll1UkZxaW5WdEl2UGh3QWt5RmhPTG1aSUd1bVk1RjBFVkRoUG9KN1doS1o4NFlYbEl6NkxWSzZ5US1OR082OGxIRk1YcGFNdzV3dTRlclVjOG1uOVhQVE9TYjhvanU3OFNRazVfOXh3TFdHWXhVR2NsQVRjQVBrSG1hYzBB?oc=5",
           "outlet": "Times Now",
-          "summary": "Political friction between Congress and the BJP has intensified over a delimitation panel, with questions raised regarding potential bias.",
+          "summary": "At the age of 96, former Jammu and Kashmir Governor Karan Singh has left the Congress party, pointing to his inner conscience as the reason.",
           "about_india": true
         },
         {
-          "title": "PM Modi Calls CM Omar Abdullah After Gurez Avalanche, Takes Stock Of Rescue Ops",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcWNQQzlkV0wydzFkaU9nUmpnR1FXbkVDVHQ5anVNUndoR2FFV2s1SFBwbjNLVzhWLXJfTlZkMXE4MXp5LWY0WDI4bXJqUHFVS2psaDdXOEl6VlFUZzFwcU12eFZJUm9VY1RrSlQxOUFucGduN3hUWVdJRzFOUjFkdkFwZDlqV0dhN0ZQWG9LM09xM3kwUmwyaG5sZ0xvZXEyS0FydUpyZ0dYQ2RzbmQ4bU5mMDdGQmFVdnFEVGYyZVZHNWpyc0c2VEdLWdIB0AFBVV95cUxQRjNkSkVNVnNUZGxrTTFYTG5HbUVPUVZSaFFUV2c3TzRUUU1CdFhQNk1XbVZCZWRzYlBuNDAtYWwtSkkwLWlmRm5lRkNuZ19OejMxWkpsN0hvSnRkOFB0YUNuZl81RWV4RmcyODd2Z2laakpBMFIzZnlNZXUyNzZoWlpGZHRpSVhWZEc5NDNqVllrWnJ0UWJnbTZkWFR0WVFudjllSFpSX3FPWXZHekxQNTdPN3ZRVlFCVkJHeDNiZmMtYWw3QWJzenVkYnJmblJY?oc=5",
+          "title": "Inside the Cuban military drone facility hit by US airstrikes",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUxTdGpLOXlRTUdYZUltWEp5SmhBNFJGbFI4Q1lOZndKanFOcXBiaXdJa3RSQnRoVmRQQVdySU56RU1qX0VRc1Q0NDdldGw4LXdtTnFnLU9pUXM4M2ozcDJVWE9XTnRseWlGNmx6Mkh5YjdFZGpjTEsydURfSW9Bbml3N3ViblpWZld3ZldUNC1RejdoYnc0?oc=5",
+          "outlet": "CNN",
+          "summary": "A Cuban military drone facility was targeted and struck by United States airstrikes.",
+          "about_india": false
+        },
+        {
+          "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+          "outlet": "The New York Times",
+          "summary": "Missiles struck Iran just prior to the swearing-in of a new Democratic Congress on Capitol Hill. This event initiates a struggle regarding power and authority in Washington for the upcoming two-year period.",
+          "about_india": false
+        },
+        {
+          "title": "Congress Forms Delimitation Task Force, Ajay Makan Named Chairman",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdEJmR3BvRmFvU21YaXZMeHp6ZExmdmdVNjEzZjFaMlpFLW1kY1VuWWktR2tkYVNxclBjbkNQd2JuNUNwTjZEUWRLSVo3X0ppMGl4V2hMd1ZXaVg5bHpCQXVXaVdGOXczal9UTm5iVGRtTlBmWE5BMVc3THhmd3VlM2xNVXREbFIwdmlLSmJoSGpyd3J2b04tVFNHd0JKMk01SlVEdGNjNDVwejFxMWxPYm5VVVAwLXVw0gG-AUFVX3lxTE5uVGxISTJqdDRrbndrMFFmVjJ2SW44bzRJUkczYWVFdzV1UkUxVUhIVmlXZlBUelZSN0RSTnhEbFBER3hHUVE3cTQtV1o0TzZVZHBncDItRGZLZWc1QzJvN3hDNWFla045aXRqZFlIalRPQURYNE5IMkpwWmpYTE1xY2U1MUdzTV9zc1pESG54Vl9EWmlDdEVpUmRSTGVHOG4wSG5WSjlsTzY2eE9NR2RNcHpkR0hYRGlNT21kbFE?oc=5",
           "outlet": "Times Now",
-          "summary": "Prime Minister Modi contacted Chief Minister Omar Abdullah following an avalanche in Gurez to review ongoing rescue operations.",
+          "summary": "A delimitation task force has been established by Congress, with Ajay Makan appointed to serve as its chairman.",
           "about_india": true
         }
       ]
@@ -131,38 +131,38 @@
       "title": "Education & Visas (F-1, OPT, H-1B)",
       "stories": [
         {
-          "title": "Living in the US on an F-1 or H-1B visa? New USCIS address rule carries fines, possible jail time and dep",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWkVibVpacnNDc25tWW9UZ1BPWkRRZGozbDN2dmU0U2Z5Rm5FbU54Q1ozaHczSWVjbE0tRnAtX1hzT2phNzZyZ1EwaTVEOVhlRHZxY1RkS2VLQ1hlZGdrUmk3aDVKRnE0TmNIMFRFQzQxYllMaW8zbHo4MlR3LWFTQk1zNlhGUzJpcEZ5UGNlV0g0RURJYXc1SWE0SzFnbHBXSUlDcE1FdnI0bzFNWUNLaXRxaXFMZ2FEX2FHVlhWR1ZXUDFJTzNXRU9Qb2gwZlpEWnRMcndJRnVodHpGY2dZY010SjNwUDhyYlVKMlpWU29mZlpWZ2dOWDJhRnhtVDlCX3AyamNyRnpwTE15TUtFRU5kNWdwT1l5VUhZa0hzcU85OTNKdmRvbml0TjVDR2NUaFhxckdfMVBDc2dTZDhWYm1JS3RDQTJNYTNaRdIB0gJBVV95cUxPdE12dkx2ekZSTXJueHZfVGFUSkhyZ05vWUhUVk5XR1FfdmFwYmlraThIb084RGw1YTJQb0p2ZXpsZFBiWmI1bG16akxtLVZhS0lieVQwTTYyWlhwOWpBVFV1ak9GMEMxVGlMWTFoRFhBTHgwTjZMcHF0NllsajIxd2F5Tlg4N0pHRVdjTDNNNllwU18xdUtRamItVEtpdFVvZ1JtTkFwVUZiSWdBRzFFUHJ4VEdoekZGNkNWakRYam93T2Y5MkItNVhXZUI4NGtfMFpZSTVrNjJrcWViRENNUk0zYThDUnhheVUwV2JmX0NiU3o0dWNmYjMtR2F5bVU1amgzczlXVk9qY0x4aTBmZ1hTR0toWE5LbFJ0SE9VcmVCczNFMTRfWUZzaE5nU1hXVmdBNTBJbE9SSjQxb1h4U1VzM3B5QVhpbjNVejhhWlNXQQ?oc=5",
-          "outlet": "The Times of India",
-          "summary": "United States Citizenship and Immigration Services has introduced a new address regulation for individuals residing in the country on specific visas. Failing to comply with this mandate can result in financial penalties and potential imprisonment.",
-          "about_india": false
-        },
-        {
-          "title": "22 US States To Challenge Trump Fee on H-1B Visas",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQalBNU2NaTTNZWTBxOTFaUTM1c0YtbG5ualhkdVpRZk9WdXRjZTIzRnBBQWNCa3laXzJFaUxaak9qb1dqQWVUVW15amV3bTdza01YbEFVTllvZ0xhdjl5ckVudVBwU3dBS2Vvd0Qtc2tpZlNjRkhSTWQtSWRfUWlXajlIZW5CWGhoSFE1b0ZldWNZLU11SVkzM3NnM2FfN19fWUE4bWNZQTd0THZFWE85N2FUMElFQdIBuwFBVV95cUxPeEF2V1VrdWJOQmFWWlFzRzJoX2lobDhVLTZMNEVITHJVNzZYb2ZwWFdOSlJqTVVhU21KRGt1b3lEVXVKZzM1NHlDSzlQVTJxRnRpNTR1QjBsN1dRWjFjTG84TGhkZUdzWFNpWmkzOU0tcjhpT092eC1fUWttYmZVQlJhWmhieHJBamJqLXR5RDZtN09HeGd1TFBpNTFiZjc2X1NqLXc5ZWY3aHRyVk1WVmRzclkwNmczY1pj?oc=5",
-          "outlet": "Deccan Chronicle",
-          "summary": "A coalition of twenty-two American states is taking legal action against a fee implemented on H-1B visas by the administration. This challenge targets the financial burden placed on these work permits.",
-          "about_india": false
-        },
-        {
-          "title": "H-1B visa holders to lose access to US tax credit refunds; green card holders exempt",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHZiMy02WmRxcW1wSHU5ZUIwRlJnREFJYW96MDl1QmE5OF9yTFlueW1QQnNBU3pZLUhWTl9vLXowMTlhckFXTy11U1JiLTRTMk5sQ3J4dkdrQzVpbzVfWDJRMGdyekYtdGVwSzRDWEx3MVptcnRQMnY1VHMybTNnWmFOak5YZ3NEcTFiZzktQUxFZVhzVEhFVV9zcko5T1Z6eklaMDJTd1lOMDhBOGpacldIcVhVWTllaXZubEh1SXQtd9IByAFBVV95cUxORVRfZmc5akw5RnpManhTRm1USE01M3RUYngxTmhfRENKeEpYQ2JCd0J1dmRrR09JYWU4Xy1WWkVKMEdsMUd6NEJZSXd5Y25wUUE1UmpXd1JYV1pDYlA0a0dlY2xDbERKYTEwaWJ4aTU5TWJVUGtCSzRHZFdvcFZwOW1oTE1RRDlaa1UtVEo2ZWpHTjVOdm1Wbk5xRl9lQ000T2FtVlk1cXROYTRvWGowRkltU1dvVk42Ui1zNUxzbDZGMGZYVjZheQ?oc=5",
-          "outlet": "The Financial Express",
-          "summary": "Individuals holding H-1B visas will no longer be eligible for certain tax credit refunds in the United States. Meanwhile, permanent residents holding green cards are not affected by this change.",
-          "about_india": false
-        },
-        {
-          "title": "Preparing for the H-1B Cap: April 1st Filings",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUHlvcEUyekVzSFU2RUJyMHRCOUpPZVRHZmRQZnhLOTdfcUhrTXFPT3dDVkhDUmU2cnJxazhmRlpFaDlfdWNVYXVyTGpDVjZla0I2ZkRyY2lIcXBJR3pTQVB5RjM0dFJxbjNRa1Brb3F3U0s0WHFsWl82bjFUTWM4dmdZVG9WWXAwVXFIVDJ5MW9Yakk1clpaUndNSTJJR01Lc3FaNXFXQlNSdl9T?oc=5",
+          "title": "Final Rule For STEM OPT Is Published",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSS1IV3VGdnlyNVNnZ0UyeVNuejdhLTNaLTV1bHpkbmNIekdraUo3UFkzOE9zM21XQWcwSzNaNFB3ME9FOUZONTRIMmVrQjI1MFNaWGZMOXdKT3o3Y1Y5LVdWMUgxR196Sm9SVTdtT25vRFlmWUprRTVhZjRpdExtSmI1TlZTYmlkcTlJUTVaTFY4UHVUVE1lanIwOHdKMjRNTFE?oc=5",
           "outlet": "Legal 500",
-          "summary": "Individuals and employers are preparing for the upcoming application window for the H-1B visa cap. Submissions for this process are scheduled to begin on the first of April.",
+          "summary": "The final rule regarding the STEM OPT has been officially published. This sets the updated guidelines for eligible participants.",
           "about_india": false
         },
         {
-          "title": "New DOL Rule Increases Prevailing Wages For Foreign Workers Starting Feb. 9, 2027",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzd6bVZGZnhpY281UjV5ZXpBQmJmNVBybXNEeGNwQUtSeTQ1eFdxQlZGcVhXblNEZTN0cmtwMjRTdnZsTnUxTDIzeUxPMThUM3I4UnotNElHNktjN2dWdEU5bGQ4S2VFbHRuaVNVVnd0S3RhRVRBLW12LVJVX2lOWDhnYkYtZktwQXFPWUtYeVRLU3NpSzFWM0daSUxzQTQ0TVNtRWl4ZHctQzBTS3g0MnBfMm8tU21odDV5b0ROVG43VEluWExMNDVMSXVhRVctUndtUUs2bVNrNTg?oc=5",
-          "outlet": "Legal 500",
-          "summary": "The Department of Labor has established a regulation that raises the prevailing wage requirements for foreign workers. This adjustment is scheduled to take effect on February 9, 2027.",
+          "title": "Federal judge issues preliminary injunction blocking restrictions on CPT",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHo5ZXdrQ0hId3I2b2JwbVNzYmU5MmxCUHZnaHU5TVVucEVXbURJUHpHTFBEalY2R2xDNnltTnZMT2dPNk5Mdk1Eb0xlU2pYWlA1X1NJRDR5anJoSUluS2FFeGhtVnRWODNpVW1tRzU2WC1ucE1ueTZGZVVzbk9mcG93?oc=5",
+          "outlet": "The Daily Tar Heel",
+          "summary": "A federal judge has granted a preliminary injunction that stops restrictions on CPT. This legal action temporarily halts the implementation of those limits.",
+          "about_india": false
+        },
+        {
+          "title": "F-1 Students Warned: Helping Friends is Unauthorised Work",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMHlwWXZhaEVRNkdpNkxEX29pZS1RU3VOeHFENVoxWGlKTDFNYlVnSEp3WEY3b1VnSmVjbUgxaEZ5WUE0YlJJZkxrd1Z5VFM3UU81Y0tQYS1yUjRsODFvNWpTUkM4QjdyV0NzYTRYcGZOQnpVWlgtbllxa01mVmVYMGEzMnNDbTjSAYwBQVVfeXFMTjhzbDM1blBfQzNBLTl3eDlQeFdMQWhUNkJ3YmtUVVVmaXM3QW15ZWFrZ1hYeFFqLXpUd1E0TlNTN2pCNnFrdlBVTlFyN1VNOWs3NFZZSVRMSy0yMjRtX25jdU9UQURYSGVkbHY2a3U5V1UwVTNjY1JySnN4ckpJUFk4cThRdERsRDAtVmM?oc=5",
+          "outlet": "M9.news",
+          "summary": "F-1 students are receiving warnings that assisting friends can be classified as unauthorized work. Such actions could violate the terms of their student status.",
+          "about_india": false
+        },
+        {
+          "title": "New Year, new rules for Green Card applicants, H1B visa holders",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWjk3dEhUZGFaZmpTamlEN1ktUXlPc1pfWHVJT1dwVm4xMl9XaHNCVWw1TWRQM25UTTl1aDJtNmFpZ3VvQUlXQW5Yd0sxZTBEN1JFM2JmMlNMZmZoOFNGazlVT2hlSXJiR0NYeklkcmJ0Z2QzZ1gxbXplM1hEX1JZLTUySUV4SzE0ZWpPUVpCaTcxOHF0Z3ozUm93dEN6emF0eVhPWVV6THJnYU1FOWxHMmY1c3NHWVRH0gG-AUFVX3lxTE9EVlNSVzYzS3VEd0IzQXdscFhSWGhmd3NBWWkzeTNIYkVhTG9kNDlRbk5uR0pXcGZwY1IyQnJyTjE1Q3FBN1dDQUREbzY4a1JuS0s3RjVGYXNSbVFBa1J0Y2hOMXRCYUVVeS1kd2NHNFY5OVlJXzBuM2Y5ZUdpOEZBN1UwV0NrWlJRbnNSZ3JGRjZEc0NtNzB2RUlHbExFNmNRdzdLODV6TDZTb3NVTW1sdzJIalJzWFUtWHYtY3c?oc=5",
+          "outlet": "The Hans India",
+          "summary": "Green Card applicants and H-1B visa holders face updated regulations at the start of the new year. These changes impact individuals navigating the immigration process.",
+          "about_india": false
+        },
+        {
+          "title": "One Week Until New USCIS Address Enforcement Begins: What Green Card and Visa Holders Must Know Before January 8",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMEVyTldmb1JKbjNxcGZOUEJpSlU5TWFQcGk3V2hOQXJWeDhRWVZuUHQzYjc3Q3pHMmk4MVNHSVV1X0NXY2RzeFNrbmhTaXJpVEs1ZkdaTG5IcTVJd01yT1ExejVSeURjU2hLaVR2R3VyeHFsNVBIdXlKT25ySzhGWDc5TDdvLWNLd1pLbHBJT3dWVzFYZDhiZzdTaXFFQkpRNmJMWk5IUVlWcnFEQ1J0QWxZSnE3dw?oc=5",
+          "outlet": "Mwakilishi.com",
+          "summary": "A new address enforcement policy by USCIS is set to begin in one week. Green card and visa holders must understand these requirements before January 8.",
           "about_india": false
         }
       ]
